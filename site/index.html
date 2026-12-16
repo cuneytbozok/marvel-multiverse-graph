@@ -64,6 +64,10 @@ main{padding:18px 16px 40px}
 .chip i{width:8px;height:8px;border-radius:50%;flex:none}
 .chip small{color:var(--dim)}
 .chip:hover{border-color:#4a5380}
+.cfilter{width:100%;min-height:42px;font-size:16px;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:0 12px;margin:0 0 4px}
+.chip[hidden],.cgrp[hidden]{display:none}
+/* İngilizce adlar Türkçe büyük harfe çevrilince İ olur; bu başlıklar olduğu gibi yazılır */
+.cgrp .h,.pathlist>.h{text-transform:none;letter-spacing:0;font-size:14px}
 .intro{font-size:16px;color:#d3d7e8;margin:4px 0 0}
 .lk{background:none;border:0;padding:0;text-align:start;color:var(--ink);font-weight:600;cursor:pointer}
 .lk:hover{text-decoration:underline}
@@ -110,7 +114,7 @@ a.card:hover{background:#1a1f35;border-color:#3a4270;border-left-color:var(--cc)
 .tl::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--line);border-radius:1px}
 .tl li{position:relative;margin:0 0 10px}
 .tl li::before{content:"";position:absolute;left:-17px;top:16px;width:10px;height:10px;border-radius:50%;background:var(--cc,#666);box-shadow:0 0 0 3px var(--bg)}
-.tl .ph{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--mut);margin:18px 0 8px;text-transform:uppercase}
+.tl .ph{font-size:13.5px;font-weight:700;color:var(--mut);margin:18px 0 8px}
 .tl .ph::before{display:none}
 .tl .ph a{color:var(--mut);font-weight:700;text-decoration:none}
 .pathlist .conn{margin:0 0 0 18px;padding:6px 0 6px 14px;border-left:2px solid var(--path);color:var(--mut);font-size:13px}
@@ -213,7 +217,7 @@ const UI={
   cntUp:n=>`↑ ${n} olay bunu doğurdu`,cntDown:n=>`↓ ${n} olaya yol açtı`,isolated:'Bu olay henüz başka bir olaya bağlanmıyor.',
   cast:'Karakterler',ents:'Kurum, yer, nesne',src:'Yapım',uni:'Evren',
   story:'Hikâye hattı',inTitles:'Yer aldığı yapımlar',relations:'İlişkiler',events:'Olaylar',prods:'Yapımlar',
-  evCount:n=>`${n} olay`,showAll:n=>`${n} karakter daha`,
+  evCount:n=>`${n} olay`,allChars:n=>`Tüm karakterler · ${n}`,filter:'Listeyi süz: isim yaz…',showAll:n=>`${n} karakter daha`,
   pa:'Başlangıç: yaz ya da seç',pb:'Hedef: yaz ya da seç',go:'Zinciri bul',clrA:'Başlangıcı temizle',clrB:'Hedefi temizle',
   pickBoth:'İki ucu da açılan listeden seç.',rev:'Bu yönde zincir yok; ters yönde bağlılar (hedef başlangıca yol açmış).',indirect:'Doğrudan neden-sonuç zinciri yok; karakter, kurum ya da nesne üzerinden bağlanıyorlar.',notFound:'Bağlantı bulunamadı.',
   pathTitle:(a,b,n)=>`${a} → ${b} · ${n} adım`,
@@ -236,7 +240,7 @@ const UI={
   cntUp:n=>`↑ ${n} events led to this`,cntDown:n=>`↓ led to ${n} events`,isolated:'This event is not linked to another event yet.',
   cast:'Characters',ents:'Organizations, places, objects',src:'Title',uni:'Universe',
   story:'Story line',inTitles:'Appears in',relations:'Relations',events:'Events',prods:'Titles',
-  evCount:n=>`${n} events`,showAll:n=>`${n} more characters`,
+  evCount:n=>`${n} events`,allChars:n=>`All characters · ${n}`,filter:'Filter the list: type a name…',showAll:n=>`${n} more characters`,
   pa:'Start: type or pick',pb:'Target: type or pick',go:'Find the chain',clrA:'Clear start',clrB:'Clear target',
   pickBoth:'Pick both ends from the dropdown.',rev:'No chain in this direction; they connect the other way (the target led to the start).',indirect:'No direct cause-and-effect chain; they connect through characters, organizations or objects.',notFound:'No connection found.',
   pathTitle:(a,b,n)=>`${a} → ${b} · ${n} steps`,
@@ -311,7 +315,7 @@ function setLang(l){if(l===lang)return;lang=l;try{localStorage.setItem('mcu-lang
 
 /* ---------- YÖNLENDİRME / ROUTING ---------- */
 function parseHash(){const h=decodeURIComponent(location.hash.slice(1));
- if(h==='map')return{view:'map'};if(h.startsWith('path='))return{view:'path',a:h.slice(5).split('~')[0],b:h.slice(5).split('~')[1]};
+ if(h==='map')return{view:'map'};if(h==='chars')return{view:'chars'};if(h.startsWith('path='))return{view:'path',a:h.slice(5).split('~')[0],b:h.slice(5).split('~')[1]};
  if(h&&G.hasNode(h))return{view:'node',id:h};return{view:'home'}}
 function route(){const r=parseHash();const same=cur&&r.view==='node'&&cur.view==='node'&&cur.id===r.id;if(!same)depth={up:2,down:2};cur=r;if(r.view!=='map')lastNode=location.hash.slice(1);render(true)}
 function render(scroll){
@@ -323,6 +327,7 @@ function render(scroll){
  const m=$('#main');
  if(cur.view==='node'){const k=kindOf(cur.id);m.innerHTML=k==='event'?eventView(cur.id):k==='character'?charView(cur.id):k==='production'?prodView(cur.id):k==='universe'?uniView(cur.id):entView(cur.id)}
  else if(cur.view==='path')m.innerHTML=pathView(cur.a,cur.b);
+ else if(cur.view==='chars'){m.innerHTML=charsView();bindCharFilter()}
  else m.innerHTML=homeView();
  document.title=(cur.view==='node'?nm(cur.id)+' · ':'')+t('doc');
  if(scroll)window.scrollTo(0,0);
@@ -346,10 +351,24 @@ function homeView(){
  const nTrig=D.triggers.length,nInf=D.triggers.filter(x=>x.evidence==='inferred').length;
  return `<div class="col"><p class="intro">${esc(t('intro'))}</p>
  <p class="h">${t('start')}</p><div class="chips">${PRE.filter(x=>G.hasNode(x)).map((x,i)=>`<a class="chip" href="${href(x)}">${esc(t('pre')[i])}</a>`).join('')}</div>
- <p class="h">${t('popChars')}</p><div class="chips">${top.map(chip).join('')}</div>
+ <p class="h">${t('popChars')}</p><div class="chips">${top.map(chip).join('')}<a class="chip" href="#chars" style="border-color:var(--up);color:var(--up)">${t('allChars')(countKind('character'))}</a></div>
  <p class="h">${t('titles')}</p>${Object.entries(byPh).map(([k,ids])=>`<p style="margin:12px 0 6px;font-size:13px;color:var(--mut);font-weight:600">${esc(k)}</p><div class="chips">${ids.map(chip).join('')}</div>`).join('')}
  <p class="h">${t('unis')}</p><div class="chips">${unis.map(chip).join('')}</div></div>${foot()}`;
 }
+const countKind=k=>G.filterNodes((n,a)=>a.kind===k).length;
+/* TÜM KARAKTERLER / ALL CHARACTERS: saga ve evren grubuna göre */
+function charsView(){
+ const all=G.filterNodes((n,a)=>a.kind==='character');
+ const by={};all.forEach(n=>{const c=G.getNodeAttribute(n,'comm');(by[c]=by[c]||[]).push(n)});
+ const order=Object.keys(by).map(Number).sort((a,b)=>a-b);
+ return `<div class="col"><p class="h" style="margin-top:4px">${t('allChars')(all.length)}</p>
+ <input id="cf" class="cfilter" placeholder="${esc(t('filter'))}" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="${esc(t('filter'))}">
+ ${order.map(c=>`<section class="cgrp"><p class="h" style="color:${COMM[c]&&COMM[c].color||'var(--mut)'}">${esc(commName(c))} · <span class="n">${by[c].length}</span></p><div class="chips">${by[c].sort((a,b)=>G.degree(b)-G.degree(a)).map(n=>chip(n).replace('<a class="chip"',`<a class="chip" data-f="${esc(norm(nm(n)+' '+G.getNodeAttribute(n,'tr')))}"`)).join('')}</div></section>`).join('')}
+ <p class="note" id="cfnone" hidden>${t('none')}</p></div>${foot()}`;
+}
+function bindCharFilter(){const i=$('#cf');if(!i)return;i.addEventListener('input',()=>{const q=norm(i.value.trim());let any=0;
+ document.querySelectorAll('.cgrp').forEach(g=>{let k=0;g.querySelectorAll('[data-f]').forEach(c=>{const ok=!q||c.dataset.f.includes(q);c.hidden=!ok;if(ok)k++});g.hidden=!k;g.querySelector('.n').textContent=k;any+=k});
+ $('#cfnone').hidden=!!any})}
 function foot(){const nTrig=D.triggers.length,nInf=D.triggers.filter(x=>x.evidence==='inferred').length;return `<footer><span>${t('stats')(G.order,G.size,nTrig,nInf)}</span><button data-about>${t('about')}</button></footer>`}
 
 /* OLAY ZİNCİRİ / EVENT CHAIN */
