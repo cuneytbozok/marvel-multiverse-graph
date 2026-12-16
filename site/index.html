@@ -2,163 +2,187 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Marvel çoklu evren grafiği</title>
-<meta name="claude:search" content="Marvel filmleri ve dizilerindeki olayları, karakterleri, yapımları ve evrenleri birbirine bağlayan, koyu zeminli kuvvet yönelimli bir bilgi grafiği. Karakter, olay ya da yapım türüne göre aranır; düğüme dokununca bağlantıları, olaylar için onları doğuran ve onlardan doğan zincir vurgulanır; topluluklar renklerle ayrılır, iki düğüm arasındaki en kısa neden-sonuç yolu bulunur. Graphify benzeri ağ haritası, MCU çoklu evren haritası, knowledge graph.">
+<meta name="description" content="Marvel filmleri ve dizilerindeki olayların neden-sonuç zincirleri, karakterlerin hikâye hatları ve çoklu evren bağlantıları. Cause-and-effect chains across Marvel films and series.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#0d0f1c;--side:#161a2c;--side2:#1d2238;--line:#2a3050;--ink:#e8eaf4;--mut:#9aa1bd;--dim:#6c7391;--up:#6fd3ff;--down:#ffb04a;--path:#ff5fd2;--acc:#f7d154}
+:root{color-scheme:dark;--bg:#0d0f1c;--card:#161a2c;--card2:#1d2238;--line:#2a3050;--ink:#e8eaf4;--mut:#9aa1bd;--dim:#6c7391;--up:#6fd3ff;--down:#ffb04a;--path:#ff5fd2;--acc:#f7d154;--hh:104px}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%;margin:0;overscroll-behavior:none;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow:hidden}
-button,input,select{font:inherit;color:inherit}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+body.ov{overflow:hidden}
+button,input{font:inherit;color:inherit}
 button{cursor:pointer}
+a{color:inherit;text-decoration:none}
 :focus-visible{outline:2px solid var(--up);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-</head>
-<body>
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-<style>
-#app{position:fixed;inset:0;display:grid;grid-template-columns:minmax(0,1fr) 380px}
-#stage{position:relative;overflow:hidden;background:radial-gradient(ellipse at 45% 40%,#121530 0,#0b0c18 70%)}
-#cy{position:absolute;inset:0}
-#boot{position:absolute;inset:0;display:grid;place-items:center;color:var(--mut);font-size:15px;text-align:center;padding:20px}
-#title{position:absolute;left:14px;top:12px;display:flex;flex-direction:column;gap:2px;pointer-events:none}
-#title h1{margin:0;font-size:17px;font-weight:700;letter-spacing:-.01em}
-#title span{font-size:13px;color:var(--mut)}
-#kinds{position:absolute;left:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px;max-width:calc(100% - 80px)}
-#kinds button{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 11px;border-radius:999px;border:1px solid var(--line);background:#131729e6;color:var(--mut);font-size:13px}
-#kinds button[aria-pressed=true]{color:var(--ink);border-color:#4a5380}
-#kinds i{width:9px;height:9px;border-radius:50%;display:inline-block}
-#zoom{position:absolute;right:12px;bottom:12px;display:flex;flex-direction:column;gap:6px}
-#zoom button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:#131729e6;font-size:18px;font-weight:600}
-#modebar{position:absolute;left:50%;top:12px;transform:translateX(-50%);display:none;align-items:center;gap:8px;background:#131729f2;border:1px solid var(--line);border-radius:999px;padding:4px 4px 4px 14px;font-size:13px;white-space:nowrap;max-width:calc(100% - 24px)}
-#modebar.on{display:flex}
-#lang{position:absolute;right:12px;top:12px;display:inline-flex;background:#131729e6;border:1px solid var(--line);border-radius:999px;padding:3px}
-#lang button{border:0;background:none;color:var(--mut);font-weight:700;font-size:12.5px;min-height:32px;min-width:40px;border-radius:999px;padding:0 10px}
-#lang button[aria-pressed=true]{background:#2b3254;color:var(--ink)}
-#modebar span{overflow:hidden;text-overflow:ellipsis}
-#modebar button{border:0;background:var(--side2);border-radius:999px;min-height:30px;padding:0 12px;font-size:13px}
-</style>
-<div id="app">
-<main id="stage">
-<div id="cy" aria-label="Bilgi grafiği"></div>
-<div id="boot">Grafik yükleniyor…</div>
-<div id="title"><h1>Marvel çoklu evren grafiği</h1><span id="sub">MCU, Netflix, Fox ve Sony evrenleri</span></div>
-<div id="modebar"><span id="modetxt"></span><button id="clear">Temizle</button></div>
-<div id="kinds" role="group" aria-label="Düğüm türleri"></div>
-<div id="lang" role="group" aria-label="Dil / Language"><button data-lang="tr" aria-pressed="true">TR</button><button data-lang="en" aria-pressed="false">EN</button></div>
-<div id="zoom"><button id="zi" aria-label="Yakınlaştır">+</button><button id="zo" aria-label="Uzaklaştır">−</button><button id="zf" aria-label="Tümünü göster">⤢</button></div>
-</main>
-
-<style>
-#side{background:var(--side);border-left:1px solid var(--line);display:flex;flex-direction:column;height:100%;overflow:hidden}
-#grip{display:none}
-.sec{padding:14px 18px;border-bottom:1px solid var(--line)}
-.h{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--mut);margin:0 0 10px}
-#q{width:100%;min-height:42px;font-size:16px;background:var(--side2);border:1px solid var(--line);border-radius:9px;padding:0 12px}
-.ac{list-style:none;margin:6px 0 0;padding:0;max-height:260px;overflow:auto;overscroll-behavior:contain}
-.ac:empty{display:none}
-.ac li button{display:flex;gap:8px;align-items:center;width:100%;text-align:start;background:none;border:0;padding:8px 6px;border-radius:7px;min-height:40px}
-.ac li button:hover,.ac li button.act{background:var(--side2)}
+/* ---------- üst çubuk / header ---------- */
+header{position:sticky;top:0;z-index:20;background:#0d0f1cf2;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 16px;padding-top:max(10px,env(safe-area-inset-top));display:grid;grid-template-columns:auto auto minmax(0,1fr) auto auto;gap:10px 14px;align-items:center}
+#brand{font-weight:700;font-size:16px;letter-spacing:-.01em;background:none;border:0;padding:0;text-align:start;white-space:nowrap}
+.seg{display:inline-flex;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:2px}
+.seg button{border:0;background:none;color:var(--mut);font-weight:600;font-size:13.5px;min-height:34px;padding:0 12px;border-radius:8px;white-space:nowrap}
+.seg button[aria-pressed=true]{background:#2b3254;color:var(--ink)}
+#search{position:relative}
+#q{width:100%;min-height:40px;font-size:16px;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:0 12px}
+.drop{position:absolute;left:0;right:0;top:calc(100% + 6px);background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 40px #000a;padding:8px;display:none;z-index:30}
+.drop.on{display:block}
+.kchips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:6px}
+.kchips button{flex:none;min-height:30px;padding:0 10px;border-radius:999px;border:1px solid var(--line);background:var(--card2);font-size:12.5px;color:var(--mut)}
+.kchips button[aria-pressed=true]{border-color:var(--up);color:var(--up)}
+.ac{list-style:none;margin:0;padding:0;max-height:min(420px,55vh);overflow:auto;overscroll-behavior:contain}
+.ac li button{display:flex;gap:8px;align-items:center;width:100%;text-align:start;background:none;border:0;padding:8px 6px;border-radius:8px;min-height:40px}
+.ac li button:hover,.ac li button.act{background:var(--card2)}
 .ac .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .ac small{color:var(--dim);margin-left:auto;font-size:12px;flex:none}
 .ac .gh{font-size:11.5px;font-weight:700;letter-spacing:.05em;color:var(--mut);padding:10px 6px 4px;text-transform:uppercase}
 .ac .none{color:var(--mut);font-size:13px;padding:6px}
-#qk{margin-top:8px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
-#qk button{flex:none;min-height:32px;font-size:12.5px}
-.combo{position:relative}
-.combo input{width:100%;padding-right:40px}
-.combo .x{position:absolute;right:6px;top:6px;width:30px;height:30px;border:0;border-radius:7px;background:none;color:var(--mut);font-size:16px}
-#scroll{flex:1;overflow:auto;overscroll-behavior:contain}
-#info h2{font-size:19px;margin:0 0 6px;line-height:1.25}
-.kv{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 10px;font-size:14px;margin:8px 0}
-.kv dt{color:var(--mut)}.kv dd{margin:0}
-.desc{margin:8px 0;color:#d3d7e8}
-.sub{font-size:13px;font-weight:600;color:var(--mut);margin:16px 0 6px}
-ul.nb{list-style:none;margin:0;padding:0}
-ul.nb li{display:flex;gap:9px;padding:6px 0;align-items:flex-start}
-ul.nb li i{flex:none;width:3px;align-self:stretch;border-radius:2px;min-height:20px}
-.lk{background:none;border:0;padding:0;text-align:start;color:var(--ink);font-weight:500;min-height:24px}
-.lk:hover{text-decoration:underline}
-.r{display:block;color:var(--mut);font-size:13px}
-.ev{font-size:11px;border-radius:4px;padding:1px 5px;margin-left:5px;vertical-align:1px}
-.ev.explicit{background:#2fd17a22;color:#7ee6a8}.ev.inferred{background:#ffb04a22;color:#ffcf8a}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chips button{min-height:34px;padding:0 11px;border-radius:999px;border:1px solid var(--line);background:var(--side2);font-size:13px;color:var(--ink)}
-.chips button[aria-pressed=true]{border-color:var(--up);color:var(--up)}
-.seg{display:inline-flex;background:var(--side2);border:1px solid var(--line);border-radius:9px;padding:2px;margin-top:6px}
-.seg button{border:0;background:none;padding:6px 11px;border-radius:7px;color:var(--mut);font-size:13px;min-height:32px}
-.seg button[aria-pressed=true]{background:#2b3254;color:var(--ink)}
-#comms{list-style:none;margin:0;padding:0}
-#comms button{display:flex;align-items:center;gap:9px;width:100%;background:none;border:0;padding:6px 4px;border-radius:7px;text-align:start;min-height:34px;font-size:14px}
-#comms button:hover{background:var(--side2)}
-#comms i{width:10px;height:10px;border-radius:50%;flex:none}
-#comms small{margin-left:auto;color:var(--dim)}
-.pf{display:grid;gap:8px}
-.pf input{min-height:40px;font-size:16px;background:var(--side2);border:1px solid var(--line);border-radius:9px;padding:0 10px}
-.go{min-height:40px;border:0;border-radius:9px;background:var(--path);color:#200b1c;font-weight:700}
-ol.steps{list-style:none;margin:10px 0 0;padding:0}
-ol.steps li{position:relative;padding:0 0 12px 20px}
-ol.steps li::before{content:"";position:absolute;left:3px;top:8px;width:8px;height:8px;border-radius:50%;background:var(--path)}
-ol.steps li::after{content:"";position:absolute;left:6.5px;top:19px;bottom:0;width:1px;background:#ff5fd266}
-ol.steps li:last-child::after{display:none}
-#foot{padding:10px 18px;border-top:1px solid var(--line);font-size:12px;color:var(--dim);display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between}
-#foot button{background:none;border:0;color:var(--mut);text-decoration:underline;font-size:12px;padding:0;min-height:24px}
-@media(max-width:820px){
- #app{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
- /* Mobilde tek kaydırma alanı: panelin tamamı kayar / one scroller for the whole sheet */
- #side{display:block;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;border-left:0;border-top:1px solid var(--line);border-radius:16px 16px 0 0;height:46vh;height:46dvh;transition:height .2s}
- #side.big{height:72vh;height:72dvh}#side.small{height:118px}
- #scroll{overflow:visible}
- #grip{position:sticky;top:0;z-index:3;display:flex;justify-content:center;align-items:center;min-height:30px;border:0;background:var(--side);width:100%;touch-action:none}
- #grip::before{content:"";width:44px;height:5px;border-radius:3px;background:#4a5380}
- #side>.sec:first-of-type{position:sticky;top:30px;z-index:3;background:var(--side);padding-top:6px}
- #title{right:120px}#title h1{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#title span{display:none}
- #lang{top:8px;right:10px}#lang button{min-height:30px;min-width:38px}
- #kinds{bottom:8px;flex-wrap:nowrap;overflow-x:auto;max-width:calc(100% - 64px);scrollbar-width:none}
- #kinds button{flex:none;min-height:32px;padding:0 9px;font-size:12px}#kinds small{display:none}
- #zi,#zo{display:none}
- #modebar{top:48px;left:10px;right:10px;transform:none;max-width:none;justify-content:space-between}
- /* Panel büyükken sahne küçülür: alttaki katmanları gizle / hide bottom overlays when the stage is small */
- #app.big #kinds,#app.big #zoom{display:none}
-}
-</style>
-<aside id="side">
-<button id="grip"></button>
-<div class="sec">
-<div class="combo"><input id="q" autocomplete="off" autocorrect="off" spellcheck="false" aria-controls="qres"><ul id="qres" class="ac" role="listbox"></ul></div>
-<div class="chips" id="qk" role="group"></div>
-</div>
-<div id="scroll">
-<div class="sec" id="info"></div>
-<div class="sec">
-<p class="h" id="path-h"></p>
-<div class="chips" id="pk" role="group" style="flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-bottom:8px"></div>
-<div class="pf">
-<div class="combo"><input id="pa" autocomplete="off" autocorrect="off" spellcheck="false"><button class="x" data-clr="pa">×</button><ul id="pa-l" class="ac" role="listbox"></ul></div>
-<div class="combo"><input id="pb" autocomplete="off" autocorrect="off" spellcheck="false"><button class="x" data-clr="pb">×</button><ul id="pb-l" class="ac" role="listbox"></ul></div>
-<button class="go" id="pgo"></button>
-</div>
-<div id="pres"></div>
-</div>
-<div class="sec">
-<p class="h" id="comms-h"></p>
-<ul id="comms"></ul>
-</div>
-</div>
-<div id="foot"><span id="stats"></span><button id="about"></button></div>
-</aside>
-</div>
+.hbtn{min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card2);padding:0 12px;font-weight:600;font-size:13.5px;white-space:nowrap}
+.hbtn[aria-expanded=true]{border-color:var(--path);color:var(--path)}
+#lang button{min-width:40px;padding:0 10px}
 
-<style>
-dialog{max-width:560px;width:calc(100% - 32px);background:var(--side);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:22px}
+/* A→B paneli */
+#pathbox{display:none;grid-column:1/-1;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+#pathbox.on{display:block}
+.pf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:8px;align-items:start}
+.combo{position:relative}
+.combo input{width:100%;min-height:40px;font-size:16px;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:0 40px 0 10px}
+.combo .x{position:absolute;right:5px;top:5px;width:30px;height:30px;border:0;border-radius:7px;background:none;color:var(--mut);font-size:16px}
+.combo .drop{top:calc(100% + 4px)}
+.go{min-height:40px;border:0;border-radius:10px;background:var(--path);color:#200b1c;font-weight:700;padding:0 16px;white-space:nowrap}
+#pmsg{color:var(--mut);font-size:13px;margin:8px 0 0}
+#pmsg:empty{display:none}
+
+/* ---------- ana alan / main ---------- */
+main{padding:18px 16px 40px}
+#boot{color:var(--mut);text-align:center;padding:60px 20px}
+.col{max-width:760px;margin:0 auto}
+.h{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--mut);margin:26px 0 10px;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card2);font-size:13.5px;color:var(--ink);text-align:start}
+.chip i{width:8px;height:8px;border-radius:50%;flex:none}
+.chip small{color:var(--dim)}
+.chip:hover{border-color:#4a5380}
+.intro{font-size:16px;color:#d3d7e8;margin:4px 0 0}
+.lk{background:none;border:0;padding:0;text-align:start;color:var(--ink);font-weight:600;cursor:pointer}
+.lk:hover{text-decoration:underline}
+
+/* kartlar / cards */
+.card{position:relative;display:block;width:100%;text-align:start;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--cc,#555);border-radius:12px;padding:10px 12px;color:var(--ink)}
+a.card:hover{background:#1a1f35;border-color:#3a4270;border-left-color:var(--cc)}
+.card .nm{font-weight:600;font-size:14.5px;line-height:1.3;display:block}
+.card .meta{display:block;color:var(--dim);font-size:12.5px;margin-top:2px}
+.card .why{display:block;font-size:12.5px;color:var(--mut);margin-top:7px;padding-top:7px;border-top:1px dashed var(--line);line-height:1.4}
+.card .why b{color:#c9cee3;font-weight:600}
+.ev{font-size:10.5px;border-radius:4px;padding:1px 5px;margin-left:4px;background:#ffb04a22;color:#ffcf8a;vertical-align:1px;font-weight:600}
+
+/* zincir / chain */
+#chainwrap{overflow-x:auto;margin:0 -16px;padding:0 16px}
+#chain{position:relative;display:flex;align-items:flex-start;gap:44px;width:max-content;min-width:100%;padding:4px 0 20px}
+#links{position:absolute;inset:0;pointer-events:none;overflow:visible}
+#links path{fill:none;stroke-width:1.6}
+.lvl{position:relative;z-index:1;width:250px;flex:none;display:flex;flex-direction:column;gap:10px}
+.lvl>.lh{font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:26px}
+.lvl.up>.lh{color:var(--up)}.lvl.down>.lh{color:var(--down)}
+.more{border:1px dashed var(--line);background:none;border-radius:10px;min-height:38px;color:var(--mut);font-size:13px;font-weight:600}
+.more:hover{color:var(--ink);border-color:#4a5380}
+.lvl.focus{width:360px}
+.fcard{background:var(--card);border:1px solid #4a5380;border-top:4px solid var(--cc);border-radius:14px;padding:16px}
+.fcard h1{font-size:21px;line-height:1.25;margin:0 0 4px}
+.fcard .kind{font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--mut);text-transform:uppercase}
+.fcard .meta{color:var(--mut);font-size:13.5px;margin:2px 0 0}
+.fcard .desc{color:#d3d7e8;margin:12px 0 0}
+.fcard .sub{font-size:12px;font-weight:700;letter-spacing:.05em;color:var(--mut);text-transform:uppercase;margin:16px 0 8px}
+.roles{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.roles li{font-size:13.5px;line-height:1.4}
+.roles li span{display:block;color:var(--mut);font-size:13px}
+.morec summary{cursor:pointer;color:var(--up);font-size:13.5px;font-weight:600;margin-top:10px;list-style:none}
+.morec summary::-webkit-details-marker{display:none}
+.morec[open] summary{display:none}
+.morec .roles{margin-top:8px}
+.cnt{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.cnt span{font-size:12.5px;border-radius:999px;padding:3px 10px;background:var(--card2)}
+.cnt .u{color:var(--up)}.cnt .d{color:var(--down)}
+
+/* hikâye hattı / timeline */
+.tl{list-style:none;margin:0;padding:0 0 0 18px;position:relative}
+.tl::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--line);border-radius:1px}
+.tl li{position:relative;margin:0 0 10px}
+.tl li::before{content:"";position:absolute;left:-17px;top:16px;width:10px;height:10px;border-radius:50%;background:var(--cc,#666);box-shadow:0 0 0 3px var(--bg)}
+.tl .ph{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--mut);margin:18px 0 8px;text-transform:uppercase}
+.tl .ph::before{display:none}
+.tl .ph a{color:var(--mut);font-weight:700;text-decoration:none}
+.pathlist .conn{margin:0 0 0 18px;padding:6px 0 6px 14px;border-left:2px solid var(--path);color:var(--mut);font-size:13px}
+.note{color:var(--mut);font-size:13.5px;background:var(--card2);border-radius:10px;padding:8px 12px;margin:0 0 12px}
+
+/* genel harita / overview */
+#ov{position:fixed;left:0;right:0;bottom:0;top:var(--hh);display:none;background:radial-gradient(ellipse at 45% 40%,#121530 0,#0b0c18 70%)}
+body.ov #ov{display:block}
+body.ov main{display:none}
+#cy{position:absolute;inset:0}
+#clabels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#clabels button{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;border:1px solid #ffffff22;background:#0d0f1cd9;border-radius:999px;padding:4px 11px;font-size:12.5px;font-weight:700;white-space:nowrap;max-width:220px;overflow:hidden;text-overflow:ellipsis;transition:opacity .2s}
+#ovhint{position:absolute;left:12px;bottom:12px;right:70px;font-size:12.5px;color:var(--mut);background:#0d0f1ccc;border-radius:10px;padding:6px 10px;width:max-content;max-width:calc(100% - 82px)}
+#zoom{position:absolute;right:12px;bottom:12px;display:flex;flex-direction:column;gap:6px}
+#zoom button{width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:#131729e6;font-size:18px;font-weight:600}
+footer{max-width:760px;margin:40px auto 0;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--dim);display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between}
+footer button{background:none;border:0;color:var(--mut);text-decoration:underline;font-size:12.5px;padding:0}
+
+dialog{max-width:560px;width:calc(100% - 32px);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:22px}
 dialog::backdrop{background:#000a}
 dialog h2{margin:0 0 10px;font-size:20px}
 dialog p,dialog li{color:#d3d7e8;font-size:14px}
-dialog button{min-height:40px;border-radius:9px;border:1px solid var(--line);background:var(--side2);padding:0 16px;margin-top:6px}
+dialog form button{min-height:40px;border-radius:9px;border:1px solid var(--line);background:var(--card2);padding:0 16px;margin-top:6px}
+
+/* ---------- telefon / phone ---------- */
+@media(max-width:820px){
+ header{grid-template-columns:minmax(0,1fr) auto;padding:8px 12px;gap:8px}
+ #brand{display:none}
+ #tabs{grid-column:1;grid-row:1;justify-self:start}
+ #lang{grid-column:2;grid-row:1}
+ #search{grid-column:1;grid-row:2}
+ #pathbtn{grid-column:2;grid-row:2}
+ .pf{grid-template-columns:minmax(0,1fr)}
+ main{padding:14px 12px 40px}
+ #search .drop{right:-96px}
+ #chainwrap{margin:0;padding:0;overflow:visible}
+ #chain{flex-direction:column;align-items:stretch;gap:18px;width:auto;min-width:0}
+ #links{display:none}
+ .lvl.up .more{order:99}
+ .lvl,.lvl.focus{width:auto;order:var(--mo)}
+ .lvl>.lh{position:sticky;top:var(--hh);background:var(--bg);z-index:2;padding:6px 0}
+ .fcard h1{font-size:19px}
+}
 </style>
+</head>
+<body>
+<header>
+ <button id="brand" data-go="">Marvel çoklu evren grafiği</button>
+ <div class="seg" id="tabs" role="group"><button data-tab="chain" aria-pressed="true"></button><button data-tab="map" aria-pressed="false"></button></div>
+ <div id="search"><input id="q" autocomplete="off" autocorrect="off" spellcheck="false" aria-controls="qres"><div class="drop" id="qdrop"><div class="kchips" id="qk" role="group"></div><ul id="qres" class="ac" role="listbox"></ul></div></div>
+ <button class="hbtn" id="pathbtn" aria-expanded="false" aria-controls="pathbox">A → B</button>
+ <div class="seg" id="lang" role="group" aria-label="Dil / Language"><button data-lang="tr" aria-pressed="true">TR</button><button data-lang="en" aria-pressed="false">EN</button></div>
+ <div id="pathbox">
+  <div class="kchips" id="pk" role="group"></div>
+  <div class="pf">
+   <div class="combo"><input id="pa" autocomplete="off" autocorrect="off" spellcheck="false"><button class="x" data-clr="pa">×</button><div class="drop" id="pa-d"><ul id="pa-l" class="ac" role="listbox"></ul></div></div>
+   <div class="combo"><input id="pb" autocomplete="off" autocorrect="off" spellcheck="false"><button class="x" data-clr="pb">×</button><div class="drop" id="pb-d"><ul id="pb-l" class="ac" role="listbox"></ul></div></div>
+   <button class="go" id="pgo"></button>
+  </div>
+  <p id="pmsg"></p>
+ </div>
+</header>
+
+<main id="main"><div id="boot">…</div></main>
+
+<section id="ov" aria-hidden="true">
+ <div id="cy"></div>
+ <div id="clabels"></div>
+ <div id="ovhint"></div>
+ <div id="zoom"><button id="zi">+</button><button id="zo">−</button><button id="zf">⤢</button></div>
+</section>
+
 <dialog id="dlg"><div id="dlg-body"></div><form method="dialog"><button id="dlg-close"></button></form></dialog>
 
 <script src="https://cdn.jsdelivr.net/npm/graphology@0.26.0/dist/graphology.umd.min.js"></script>
@@ -170,54 +194,66 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>String(s).toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ı/g,'i');
 const PAL=['#ff6b6b','#4dabf7','#ffd43b','#69db7c','#da77f2','#ff922b','#3bc9db','#f783ac','#a9e34b','#9775fa','#ffa8a8','#74c0fc','#fcc419','#63e6be','#e599f7','#ffc078','#66d9e8','#d0bfff','#c0eb75','#ff8787'];
+const mobile=()=>window.matchMedia('(max-width:820px)').matches;
 
 /* ---------- DİL / LANGUAGE ---------- */
 const UI={
- tr:{title:'Marvel çoklu evren grafiği',doc:'Marvel çoklu evren grafiği',sub:(p,u,d)=>`${p} yapım · ${u} evren · güncelleme ${d}`,boot:'Grafik yükleniyor…',bootPack:(i,n)=>`Veri paketi ${i}/${n} yükleniyor…`,bootFail:'Grafik yüklenemedi. Sayfayı yenilemeyi dene.',
+ tr:{doc:'Marvel çoklu evren grafiği',title:'Marvel çoklu evren grafiği',boot:'Yükleniyor…',bootPack:(i,n)=>`Veri paketi ${i}/${n} yükleniyor…`,bootFail:'Veri yüklenemedi. Sayfayı yenilemeyi dene.',
+  tabs:{chain:'Zincir',map:'Genel harita'},
   kinds:{event:'Olay',character:'Karakter',production:'Yapım',universe:'Evren',org:'Kurum',yer:'Yer',nesne:'Nesne'},
   qk:{all:'Tümü',character:'Karakter',event:'Olay',production:'Yapım',universe:'Evren',ent:'Kurum · yer · nesne'},
   groups:{character:'Karakterler',event:'Olaylar',production:'Yapımlar',universe:'Evrenler',ent:'Kurum · yer · nesne'},
-  q:'Karakter, olay, yapım ara…',qAria:'Düğüm ara',qkAria:'Arama türü',pkAria:'Listede gösterilecek tür',kindsAria:'Düğüm türleri',graphAria:'Bilgi grafiği',
-  info:'DÜĞÜM BİLGİSİ',welcome:'Bir düğüme dokun ya da ara. Olaylarda onu doğuran ve ondan doğan zincir yanar.',start:'Başlangıç noktaları',
-  pre:['Şıklatma\'yı ne doğurdu?','Çoklu evren nasıl açıldı?','Peter neden yalnız?','Doomsday\'e uzanan iplikler','Wanda\'nın yolu','Sokovia\'nın uzun gölgesi','Fox evreni MCU\'ya nasıl bağlandı?'],
-  kv:{type:'Tür',comm:'Topluluk',time:'Zaman',uni:'Evren',src:'Kaynak',deg:'Bağlantı',fmt:'Biçim',per:'Dönem'},
-  modes:{up:'Öncesi',both:'İkisi',down:'Sonrası'},chainAria:'Zincir yönü',
-  causedBy:'Doğuranlar',causes:'Doğurdukları',noneBefore:'Bu grafikte daha eski bir neden yok.',noneAfter:'Henüz sonraki bir olaya bağlanmıyor.',
-  chars:'Karakterler',ents:'Kurum, yer, nesne',events:'Olaylar',others:'Diğer komşular',explicit:'ekranda',inferred:'çıkarım',
+  q:'Karakter, olay, yapım ara…',none:'Sonuç yok',
+  intro:'Bir olay seç: onu hangi olayların doğurduğunu ve neye yol açtığını adım adım gör. Bir karakter seç: hikâye hattını baştan sona izle.',
+  start:'Başlangıç noktaları',pre:['Şıklatma\'yı ne doğurdu?','Çoklu evren nasıl açıldı?','Peter neden yalnız?','Doomsday\'e uzanan iplikler','Sokovia\'nın uzun gölgesi','Fox evreni MCU\'ya nasıl bağlandı?'],
+  popChars:'Karakterler',titles:'Yapımlar',unis:'Evrenler',
+  lvlUp:n=>n===1?'Doğrudan doğuranlar':`${n} adım önce`,lvlDown:n=>n===1?'Doğrudan yol açtıkları':`${n} adım sonra`,
+  moreUp:'Daha eskiye git',moreDown:'Daha sonrasına git',
+  led:'Yol açtığı',from:'Doğuran',others:n=>` (+${n} diğer)`,inferred:'çıkarım',
+  cntUp:n=>`↑ ${n} olay bunu doğurdu`,cntDown:n=>`↓ ${n} olaya yol açtı`,isolated:'Bu olay henüz başka bir olaya bağlanmıyor.',
+  cast:'Karakterler',ents:'Kurum, yer, nesne',src:'Yapım',uni:'Evren',
+  story:'Hikâye hattı',inTitles:'Yer aldığı yapımlar',relations:'İlişkiler',events:'Olaylar',prods:'Yapımlar',
+  evCount:n=>`${n} olay`,showAll:n=>`${n} karakter daha`,
+  pa:'Başlangıç: yaz ya da seç',pb:'Hedef: yaz ya da seç',go:'Zinciri bul',clrA:'Başlangıcı temizle',clrB:'Hedefi temizle',
+  pickBoth:'İki ucu da açılan listeden seç.',rev:'Bu yönde zincir yok; ters yönde bağlılar (hedef başlangıca yol açmış).',indirect:'Doğrudan neden-sonuç zinciri yok; karakter, kurum ya da nesne üzerinden bağlanıyorlar.',notFound:'Bağlantı bulunamadı.',
+  pathTitle:(a,b,n)=>`${a} → ${b} · ${n} adım`,
   rel:{trig:'neden-sonuç',role:'rol',in:'yapımda',ent:'ilgili',uni:'evren',rel:'ilişki'},
-  mSel:(n,u,d)=>`${n} · ${u} öncesi, ${d} sonrası`,mNode:(n,d)=>`${n} · ${d} bağlantı`,mComm:(c,n)=>`Topluluk: ${c} · ${n} düğüm`,mPath:(a,b,n)=>`${a} → ${b} · ${n} adım`,clear:'Temizle',
-  path:'A\'DAN B\'YE YOL',pa:'Başlangıç: yaz ya da seç',pb:'Hedef: yaz ya da seç',paAria:'Başlangıç düğümü',pbAria:'Hedef düğüm',clrA:'Başlangıcı temizle',clrB:'Hedefi temizle',go:'Zinciri bul',
-  pickBoth:'İki ucu da açılan listeden seç.',rev:'Bu yönde zincir yok; ters yönde bağlılar (hedef başlangıca yol açmış).',indirect:'Doğrudan neden-sonuç zinciri yok; karakter, kurum ya da nesne üzerinden bağlanıyorlar.',notFound:'Bağlantı bulunamadı.',none:'Sonuç yok',
-  comms:'TOPLULUKLAR',stats:(n,e,c,t,i)=>`${n} düğüm · ${e} kenar · ${c} topluluk · ${t} neden-sonuç (${i} çıkarım)`,about:'Nasıl büyür?',close:'Kapat',grip:'Paneli büyüt veya küçült',
-  zi:'Yakınlaştır',zo:'Uzaklaştır',zf:'Tümünü göster',
-  dlg:`<h2>Grafik nasıl büyür?</h2><p>Her yapım grubu ayrı bir veri paketi. Yeni bir film ya da dizi çıktığında yeni bir paket ekleniyor, yerleşim yeniden hesaplanıyor; arayüz ve veri modeli aynı kalıyor.</p><ul><li><b>Düğümler:</b> olay, karakter, yapım, evren, kurum, yer, nesne.</li><li><b>Bağlar:</b> neden-sonuç oku (olay → olay, gerekçesiyle), rol (karakter → olay), yapımda, evren, ilişki.</li><li><b>Kanıt:</b> "ekranda" bağlar filmde açıkça gösterilir; "çıkarım" bağlar olay akışından çıkarılır.</li><li><b>Renkler:</b> topluluklar, bağların yoğunluğundan otomatik bulunur.</li><li><b>Kapsam:</b> MCU film ve dizileri ayrıntılı. Fox, Sony ve Netflix yapımları kendi evrenlerinde temel olaylarıyla ve çoklu evren geçişleriyle yer alıyor. Avengers: Doomsday ve Secret Wars "yakında" düğümleri olarak bekliyor.</li></ul><p>Olay özetleri özgün olarak yazılmıştır; yapım bilgileri 16 Aralık 2026 itibarıyla günceldir. Marvel ile bağlantılı değildir.</p>`},
- en:{title:'Marvel multiverse graph',doc:'Marvel multiverse graph',sub:(p,u,d)=>`${p} titles · ${u} universes · updated ${d}`,boot:'Loading graph…',bootPack:(i,n)=>`Loading data pack ${i}/${n}…`,bootFail:'The graph could not load. Try refreshing the page.',
+  mapHint:'Bir topluluğa dokun, yakınlaş. Bir düğüme dokun, zincirini aç.',zi:'Yakınlaştır',zo:'Uzaklaştır',zf:'Tümünü göster',
+  stats:(n,e,t,i)=>`${n} düğüm · ${e} bağlantı · ${t} neden-sonuç oku (${i} çıkarım)`,about:'Nasıl çalışır?',close:'Kapat',
+  dlg:`<h2>Nasıl çalışır?</h2><p><b>Zincir</b> görünümü tek bir olaya odaklanır: solda onu doğuran olaylar, sağda yol açtıkları, zaman sırasıyla. Her kartın altında bağın gerekçesi yazar. Telefonda aynı zincir yukarıdan aşağıya sıralanır.</p><p><b>Karakter</b>, <b>yapım</b> ve <b>evren</b> sayfaları ilgili olayları hikâye sırasıyla bir hat üzerinde gösterir.</p><p><b>Genel harita</b> bütün düğümleri birlikte gösterir; renkler birbirine yoğun bağlı düğüm kümeleridir.</p><ul><li><b>Kanıt:</b> etiketsiz bağlar filmde açıkça gösterilir; "çıkarım" etiketli bağlar olay akışından çıkarılır.</li><li><b>Büyüme:</b> her yapım grubu ayrı bir veri paketi; yeni bir film ya da dizi çıkınca yeni paket eklenir.</li></ul><p>Olay özetleri özgün olarak yazılmıştır; yapım bilgileri 16 Aralık 2026 itibarıyla günceldir. Marvel ile bağlantılı değildir.</p>`},
+ en:{doc:'Marvel multiverse graph',title:'Marvel multiverse graph',boot:'Loading…',bootPack:(i,n)=>`Loading data pack ${i}/${n}…`,bootFail:'The data could not load. Try refreshing the page.',
+  tabs:{chain:'Chain',map:'Overview'},
   kinds:{event:'Event',character:'Character',production:'Title',universe:'Universe',org:'Organization',yer:'Place',nesne:'Object'},
   qk:{all:'All',character:'Character',event:'Event',production:'Title',universe:'Universe',ent:'Org · place · object'},
   groups:{character:'Characters',event:'Events',production:'Titles',universe:'Universes',ent:'Org · place · object'},
-  q:'Search characters, events, titles…',qAria:'Search nodes',qkAria:'Search type',pkAria:'Type shown in the list',kindsAria:'Node types',graphAria:'Knowledge graph',
-  info:'NODE INFO',welcome:'Tap or search a node. For events, the chain that led to it and the chain it caused light up.',start:'Starting points',
-  pre:['What led to the Snap?','How did the multiverse open?','Why is Peter alone?','Threads leading to Doomsday','Wanda\'s path','The long shadow of Sokovia','How did Fox\'s universe connect to the MCU?'],
-  kv:{type:'Type',comm:'Community',time:'When',uni:'Universe',src:'Source',deg:'Degree',fmt:'Format',per:'Period'},
-  modes:{up:'Before',both:'Both',down:'After'},chainAria:'Chain direction',
-  causedBy:'Caused by',causes:'Led to',noneBefore:'No earlier cause in this graph.',noneAfter:'Not linked to a later event yet.',
-  chars:'Characters',ents:'Organizations, places, objects',events:'Events',others:'Other neighbors',explicit:'on screen',inferred:'inferred',
+  q:'Search characters, events, titles…',none:'No results',
+  intro:'Pick an event to see, step by step, which events led to it and what it caused. Pick a character to follow their story from start to finish.',
+  start:'Starting points',pre:['What led to the Snap?','How did the multiverse open?','Why is Peter alone?','Threads leading to Doomsday','The long shadow of Sokovia','How did Fox\'s universe connect to the MCU?'],
+  popChars:'Characters',titles:'Titles',unis:'Universes',
+  lvlUp:n=>n===1?'Directly led to it':`${n} steps before`,lvlDown:n=>n===1?'Directly caused':`${n} steps after`,
+  moreUp:'Go further back',moreDown:'Go further ahead',
+  led:'Led to',from:'Caused by',others:n=>` (+${n} more)`,inferred:'inferred',
+  cntUp:n=>`↑ ${n} events led to this`,cntDown:n=>`↓ led to ${n} events`,isolated:'This event is not linked to another event yet.',
+  cast:'Characters',ents:'Organizations, places, objects',src:'Title',uni:'Universe',
+  story:'Story line',inTitles:'Appears in',relations:'Relations',events:'Events',prods:'Titles',
+  evCount:n=>`${n} events`,showAll:n=>`${n} more characters`,
+  pa:'Start: type or pick',pb:'Target: type or pick',go:'Find the chain',clrA:'Clear start',clrB:'Clear target',
+  pickBoth:'Pick both ends from the dropdown.',rev:'No chain in this direction; they connect the other way (the target led to the start).',indirect:'No direct cause-and-effect chain; they connect through characters, organizations or objects.',notFound:'No connection found.',
+  pathTitle:(a,b,n)=>`${a} → ${b} · ${n} steps`,
   rel:{trig:'cause and effect',role:'role',in:'appears in',ent:'related',uni:'universe',rel:'relation'},
-  mSel:(n,u,d)=>`${n} · ${u} before, ${d} after`,mNode:(n,d)=>`${n} · ${d} links`,mComm:(c,n)=>`Community: ${c} · ${n} nodes`,mPath:(a,b,n)=>`${a} → ${b} · ${n} steps`,clear:'Clear',
-  path:'FROM A TO B',pa:'Start: type or pick',pb:'Target: type or pick',paAria:'Start node',pbAria:'Target node',clrA:'Clear start',clrB:'Clear target',go:'Find the chain',
-  pickBoth:'Pick both ends from the dropdown.',rev:'No chain in this direction; they connect the other way (the target led to the start).',indirect:'No direct cause-and-effect chain; they connect through characters, organizations or objects.',notFound:'No connection found.',none:'No results',
-  comms:'COMMUNITIES',stats:(n,e,c,t,i)=>`${n} nodes · ${e} edges · ${c} communities · ${t} cause-and-effect (${i} inferred)`,about:'How does it grow?',close:'Close',grip:'Expand or shrink the panel',
-  zi:'Zoom in',zo:'Zoom out',zf:'Show all',
-  dlg:`<h2>How does the graph grow?</h2><p>Each group of titles is its own data pack. When a new film or series comes out, a new pack is added and the layout is recomputed; the interface and the data model stay the same.</p><ul><li><b>Nodes:</b> event, character, title, universe, organization, place, object.</li><li><b>Edges:</b> cause-and-effect arrow (event → event, with its reason), role (character → event), appears in, universe, relation.</li><li><b>Evidence:</b> "on screen" links are shown explicitly in the film; "inferred" links are drawn from the flow of events.</li><li><b>Colors:</b> communities are found automatically from how densely nodes connect.</li><li><b>Scope:</b> MCU films and series in detail. Fox, Sony and Netflix titles appear in their own universes with key events and multiverse crossovers. Avengers: Doomsday and Secret Wars wait as "upcoming" nodes.</li></ul><p>Event summaries are written originally; release information is current as of December 16, 2026. Not affiliated with Marvel.</p>`}
+  mapHint:'Tap a community to zoom in. Tap a node to open its chain.',zi:'Zoom in',zo:'Zoom out',zf:'Show all',
+  stats:(n,e,t,i)=>`${n} nodes · ${e} links · ${t} cause-and-effect arrows (${i} inferred)`,about:'How does it work?',close:'Close',
+  dlg:`<h2>How does it work?</h2><p>The <b>Chain</b> view focuses on one event: the events that led to it on the left, what it caused on the right, in story order. Each card says why the link exists. On a phone the same chain runs top to bottom.</p><p><b>Character</b>, <b>title</b> and <b>universe</b> pages show their events in story order along a single line.</p><p>The <b>Overview</b> shows every node together; colors mark clusters of densely linked nodes.</p><ul><li><b>Evidence:</b> unlabeled links are shown explicitly on screen; links marked "inferred" are drawn from the flow of events.</li><li><b>Growth:</b> each group of titles is its own data pack; a new pack is added when a new film or series comes out.</li></ul><p>Event summaries are written originally; release information is current as of December 16, 2026. Not affiliated with Marvel.</p>`}
 };
 const RELEN={'Dora Milaje generali':'Dora Milaje general','Yüce Büyücü':'Sorcerer Supreme','ajan':'agent','analist':'analyst','bilim insanı':'scientist','büyücü':'sorcerer','direktör':'director','general':'general','gizli lider':'secret leader','gözcü':'watcher','kaptan':'captain','komutan':'commander','kral':'king','kurucu':'founder','lider':'leader','prens':'prince','prenses, sonra Black Panther':'princess, later Black Panther','stajyer':'intern','varyant':'variant','yargıç':'judge','zorla Kış Askeri':'Winter Soldier (forced)','Önder Celestial':'Prime Celestial','üye':'member'};
 const PKIND={film:'film',dizi:'series','özel':'special','yakında':'upcoming'};
 let lang=(()=>{const h=location.hash.slice(1);if(h==='en'||h==='tr')return h;try{const v=localStorage.getItem('mcu-lang');if(v)return v}catch(e){}return (navigator.language||'').toLowerCase().startsWith('tr')?'tr':'en'})();
+if(location.hash==='#en'||location.hash==='#tr')history.replaceState(null,'',location.pathname+location.search);
 let EN=null;
 const t=k=>UI[lang][k];
 const isEN=()=>lang==='en'&&EN;
 function whenL(w){if(!isEN())return w;let s=String(w).replace(/'(lar|ler)\b/g,'s');s=s.replace(/^-(\d+)…(\d+)$/,'$1 BC–$2').replace(/^-(\d+)$/,'$1 BC');return s}
-function phaseL(p){return isEN()?p.replace(/^Faz /,'Phase ').replace('Animasyon','Animation'):p}
+function phaseL(p){return isEN()?String(p).replace(/^Faz /,'Phase ').replace('Animasyon','Animation'):p}
 function nodeLabel(n){const a=G.getNodeAttributes(n);if(!isEN())return a.tr;const k=a.kind;
  const v=k==='event'?EN.events[n]&&EN.events[n][0]:k==='character'?EN.characters[n]&&EN.characters[n][0]:k==='production'?EN.productions[n]:EN.entities[n]&&EN.entities[n][0];return v||a.tr}
 function descL(n){const k=G.getNodeAttribute(n,'kind');if(isEN()){const v=k==='event'?EN.events[n]:k==='character'?EN.characters[n]:EN.entities[n];if(v&&v[1])return v[1]}
@@ -227,204 +263,247 @@ const reasonL=tr=>isEN()&&EN.triggers[tr.from+'>'+tr.to]||tr.reason;
 const relL=l=>isEN()&&RELEN[l]||l;
 const commName=c=>c>=0&&COMM[c]?(lang==='en'&&COMM[c].name_en||COMM[c].name):'—';
 
-const sizes=['small','','big'];let si=1;
-let D,G,S,L,COMM=[],state={sel:null,set:null,mode:'both',path:null,comm:null,hidden:new Set()},nameToId={},pathShown=false;
+let lastNode='',D,G,L,COMM=[],IN={},OUT={},TRIG={},S=null,depth={up:2,down:2},cur=null;
+const nm=n=>G&&G.hasNode(n)?G.getNodeAttribute(n,'label'):n;
+const col=n=>G&&G.hasNode(n)?G.getNodeAttribute(n,'base'):'#888';
+const kindOf=n=>G.getNodeAttribute(n,'kind');
+const href=n=>'#'+encodeURIComponent(n);
 
 async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(u+' '+r.status);return r.json()}
 async function boot(){
  applyStatic();
  try{
-  if(!window.graphology||!window.Sigma)throw new Error('lib');
-  const man=await getJSON('data/manifest.json');
-  const packs=[];
+  if(!window.graphology)throw new Error('lib');
+  const man=await getJSON('data/manifest.json');const packs=[];
   for(let i=0;i<man.packs.length;i++){$('#boot').textContent=t('bootPack')(i+1,man.packs.length);packs.push(await getJSON('data/packs/'+man.packs[i]))}
   L=await getJSON('data/layout.json').catch(()=>({pos:{},communities:[]}));
   EN=await getJSON('data/i18n/en.json').catch(()=>null);
-  D=MCUCore.merge(packs);
-  G=MCUCore.build(graphology.Graph,D);
-  G.forEachNode((n,a)=>{a.tr=a.label});
+  D=MCUCore.merge(packs);G=MCUCore.build(graphology.Graph,D);
   COMM=L.communities||[];
-  place();
-  draw();
-  $('#boot').remove();
+  D.triggers.forEach(x=>{(OUT[x.from]=OUT[x.from]||[]).push(x.to);(IN[x.to]=IN[x.to]||[]).push(x.from);TRIG[x.from+'>'+x.to]=x});
+  G.forEachNode((n,a)=>{a.tr=a.label;const p=(L.pos||{})[n];a.comm=p?p[2]:-1;a.base=a.comm>=0?PAL[a.comm%PAL.length]:'#8a90a8'});
+  relabel();document.documentElement.style.setProperty('--hh',$('header').offsetHeight+'px');
+  setEnd('pa','cafa.tesseract');setEnd('pb','iw.snap');
+  route();
  }catch(e){$('#boot').textContent=t('bootFail');console.error(e)}
 }
-function place(){
- const P=L.pos||{};let miss=[];
- G.forEachNode((n,a)=>{const p=P[n];if(p){a.x=p[0];a.y=p[1];a.comm=p[2]}else miss.push(n)});
- for(let pass=0;pass<3&&miss.length;pass++){miss=miss.filter(n=>{const nb=G.neighbors(n).filter(m=>G.getNodeAttribute(m,'x')!==undefined);if(!nb.length)return true;const a=G.getNodeAttributes(n);a.x=nb.reduce((s,m)=>s+G.getNodeAttribute(m,'x'),0)/nb.length+(Math.random()-.5)*40;a.y=nb.reduce((s,m)=>s+G.getNodeAttribute(m,'y'),0)/nb.length+(Math.random()-.5)*40;a.comm=G.getNodeAttribute(nb[0],'comm');return false})}
- miss.forEach((n,i)=>{const a=G.getNodeAttributes(n);a.x=Math.cos(i)*900;a.y=Math.sin(i)*900;a.comm=-1});
- G.forEachNode((n,a)=>{
-  const d=G.degree(n),mul={production:1.25,universe:1.6,event:.9}[a.kind]||1;
-  a.size=(2+Math.sqrt(d)*1.35)*mul;
-  a.color=a.comm>=0?PAL[a.comm%PAL.length]:'#8a90a8';
-  a.base=a.color;
- });
- G.forEachEdge((k,a,s)=>{const c=G.getNodeAttribute(s,'base');a.type=a.rel==='trig'?'arrow':'line';a.size=a.rel==='trig'?1.1:.5;a.color=a.rel==='trig'?hexA(c,.5):hexA(c,.16)});
-}
-function hexA(h,a){const n=parseInt(h.slice(1),16);return`rgba(${n>>16&255},${n>>8&255},${n&255},${a})`}
-function drawLabel(ctx,d){if(!d.label)return;const s=Math.max(11,Math.min(15,d.size*.9+6));ctx.font=`${d.highlighted?600:500} ${s}px Inter, sans-serif`;ctx.fillStyle='#e3e6f3';ctx.fillText(d.label,d.x+d.size+4,d.y+s/3)}
-function drawHover(ctx,d){const s=13;ctx.font=`600 ${s}px Inter, sans-serif`;const w=ctx.measureText(d.label||'').width;const x=d.x+d.size+4,y=d.y;ctx.fillStyle='#0d0f1ce6';ctx.strokeStyle='#4a5380';ctx.lineWidth=1;ctx.beginPath();ctx.roundRect(x-5,y-s/2-6,w+10,s+12,6);ctx.fill();ctx.stroke();ctx.fillStyle='#fff';ctx.fillText(d.label||'',x,y+s/3);ctx.beginPath();ctx.arc(d.x,d.y,d.size+2,0,Math.PI*2);ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.stroke()}
+function relabel(){G.forEachNode(n=>G.setNodeAttribute(n,'label',nodeLabel(n)))}
 
-function draw(){
- S=new Sigma(G,$('#cy'),{
-  renderEdgeLabels:false,defaultEdgeType:'line',labelRenderedSizeThreshold:9,labelDensity:.6,labelGridCellSize:90,zIndex:true,
-  defaultDrawNodeLabel:drawLabel,defaultDrawNodeHover:drawHover,minCameraRatio:.03,maxCameraRatio:3,hideEdgesOnMove:false,
-  nodeReducer:(n,a)=>{
-   const r={...a};
-   if(state.hidden.has(a.kind)&&!(state.set&&state.set.has(n))){r.hidden=true;return r}
-   if(state.set){
-    if(!state.set.has(n)){r.color='#262a40';r.label='';r.zIndex=0}
-    else{r.zIndex=2;r.forceLabel=state.set.size<70;
-     if(state.cls){const c=state.cls.get(n);if(c==='up')r.color='#6fd3ff';else if(c==='down')r.color='#ffb04a';else if(c==='path')r.color='#ff5fd2'}
-     if(n===state.sel){r.highlighted=true;r.size=a.size*1.5;r.forceLabel=true}}
-   }
-   return r},
-  edgeReducer:(k,a)=>{
-   const r={...a};const [s,tt]=G.extremities(k);
-   if(state.hidden.has(G.getNodeAttribute(s,'kind'))||state.hidden.has(G.getNodeAttribute(tt,'kind'))){if(!(state.set&&state.set.has(s)&&state.set.has(tt))){r.hidden=true;return r}}
-   if(state.set){
-    if(state.ecls){const c=state.ecls.get(k);if(!c){r.hidden=true;return r}r.color=c==='up'?'#6fd3ff':c==='down'?'#ffb04a':c==='path'?'#ff5fd2':'rgba(220,225,245,.55)';r.size=c==='near'?.8:2.2;r.zIndex=2;return r}
-    if(!(state.set.has(s)&&state.set.has(tt))){r.hidden=true}else{r.size=a.rel==='trig'?1.8:.9;r.color=a.rel==='trig'?'rgba(255,255,255,.7)':'rgba(220,225,245,.35)'}
-   }
-   return r}
- });
- S.on('clickNode',({node})=>select(node,{fly:false}));
- S.on('clickStage',()=>{if(state.sel||state.path||state.comm)clear()});
- S.on('enterNode',()=>{$('#cy').style.cursor='pointer'});S.on('leaveNode',()=>{$('#cy').style.cursor=''});
- setEnd('pa','cafa.tesseract');setEnd('pb','iw.snap');
- applyLang();
-}
-const kindDot=k=>({event:'#e8eaf4',character:'#4dabf7',production:'#ffd43b',universe:'#da77f2',org:'#69db7c',yer:'#ff922b',nesne:'#3bc9db'})[k];
-const countKind=k=>G.filterNodes((n,a)=>a.kind===k).length;
-
-/* Arayüzü seçili dile göre yeniden yazar / re-renders UI for the current language */
+/* ---------- STATİK METİNLER / STATIC TEXT ---------- */
 function applyStatic(){
  document.documentElement.lang=lang;document.title=t('doc');
- $('#title h1').textContent=t('title');if($('#boot'))$('#boot').textContent=t('boot');
- $('#cy').setAttribute('aria-label',t('graphAria'));$('#kinds').setAttribute('aria-label',t('kindsAria'));
- $('#q').placeholder=t('q');$('#q').setAttribute('aria-label',t('qAria'));$('#qk').setAttribute('aria-label',t('qkAria'));$('#pk').setAttribute('aria-label',t('pkAria'));
- $('#pa').placeholder=t('pa');$('#pb').placeholder=t('pb');$('#pa').setAttribute('aria-label',t('paAria'));$('#pb').setAttribute('aria-label',t('pbAria'));
- document.querySelector('[data-clr=pa]').setAttribute('aria-label',t('clrA'));document.querySelector('[data-clr=pb]').setAttribute('aria-label',t('clrB'));
- $('#pgo').textContent=t('go');$('#path-h').textContent=t('path');$('#comms-h').textContent=t('comms');$('#about').textContent=t('about');$('#clear').textContent=t('clear');
- $('#grip').setAttribute('aria-label',t('grip'));$('#zi').setAttribute('aria-label',t('zi'));$('#zo').setAttribute('aria-label',t('zo'));$('#zf').setAttribute('aria-label',t('zf'));
- $('#dlg-body').innerHTML=t('dlg');$('#dlg-close').textContent=t('close');
+ $('#brand').textContent=t('title');if($('#boot'))$('#boot').textContent=t('boot');
+ document.querySelectorAll('[data-tab]').forEach(b=>b.textContent=t('tabs')[b.dataset.tab]);
  document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
+ $('#q').placeholder=t('q');$('#q').setAttribute('aria-label',t('q'));
+ $('#pa').placeholder=t('pa');$('#pb').placeholder=t('pb');$('#pa').setAttribute('aria-label',t('pa'));$('#pb').setAttribute('aria-label',t('pb'));
+ document.querySelector('[data-clr=pa]').setAttribute('aria-label',t('clrA'));document.querySelector('[data-clr=pb]').setAttribute('aria-label',t('clrB'));
+ $('#pgo').textContent=t('go');$('#ovhint').textContent=t('mapHint');
+ $('#zi').setAttribute('aria-label',t('zi'));$('#zo').setAttribute('aria-label',t('zo'));$('#zf').setAttribute('aria-label',t('zf'));
+ $('#dlg-body').innerHTML=t('dlg');$('#dlg-close').textContent=t('close');
  const QK=t('qk');
  $('#qk').innerHTML=Object.keys(QK).map(k=>`<button type="button" data-qk="${k}" aria-pressed="${k===qk}">${QK[k]}</button>`).join('');
- $('#pk').innerHTML=Object.keys(QK).map(k=>`<button type="button" data-pk="${k}" aria-pressed="${k===pk}" style="flex:none;min-height:32px;font-size:12.5px">${QK[k]}</button>`).join('');
+ $('#pk').innerHTML=Object.keys(QK).map(k=>`<button type="button" data-pk="${k}" aria-pressed="${k===pk}">${QK[k]}</button>`).join('');
 }
-function applyLang(){
- applyStatic();
- if(!G)return;
- G.forEachNode(n=>G.setNodeAttribute(n,'label',nodeLabel(n)));
- nameToId={};G.forEachNode((n,a)=>{for(const l of [a.label,a.tr]){const k=norm(l);if(!(k in nameToId))nameToId[k]=n}});
- const KL=t('kinds');
- $('#kinds').innerHTML=Object.keys(KL).map(k=>`<button data-k="${k}" aria-pressed="${!state.hidden.has(k)}"><i style="background:${kindDot(k)}"></i>${KL[k]} <small style="color:var(--dim)">${countKind(k)}</small></button>`).join('');
- $('#comms').innerHTML=COMM.map((c,i)=>`<li><button data-c="${i}"><i style="background:${PAL[i%PAL.length]}"></i><span>${esc(commName(i))}</span><small>${c.size}</small></button></li>`).join('');
- const nTrig=D.triggers.length,nInf=D.triggers.filter(x=>x.evidence==='inferred').length;
- $('#stats').textContent=t('stats')(G.order,G.size,COMM.length,nTrig,nInf);
- $('#sub').textContent=t('sub')(Object.keys(D.productions).length,Object.keys(D.universes).length,L.built||'');
+function setLang(l){if(l===lang)return;lang=l;try{localStorage.setItem('mcu-lang',l)}catch(e){}applyStatic();if(!G)return;relabel();
  for(const k of ['pa','pb']){const i=$('#'+k);if(i.dataset.id)i.value=nm(i.dataset.id)}
- if(state.sel)select(state.sel,{fly:'no'});else{welcome();if(pathShown)findPath(true);else if(state.comm!=null)focusComm(state.comm,true);else mode('')}
- S.refresh();
-}
-function setLang(l){if(l===lang)return;lang=l;try{localStorage.setItem('mcu-lang',l)}catch(e){}applyLang()}
+ if(S){S.refresh();drawCommLabels(true)}render(false)}
 
-/* ---------- PANEL ---------- */
-const PRE=[['iw.snap','up'],['loki1.hwr','down'],['bnd.alone','up'],['doomsday.setup','up'],['wanda'],['aou.battle','down'],['dw.anchor','both']];
-function welcome(){
- $('#info').innerHTML=`<p class="h">${t('info')}</p><p class="desc">${t('welcome')}</p><p class="sub">${t('start')}</p><div class="chips">${PRE.map((p,i)=>`<button data-p="${i}">${esc(t('pre')[i])}</button>`).join('')}</div>`;
+/* ---------- YÖNLENDİRME / ROUTING ---------- */
+function parseHash(){const h=decodeURIComponent(location.hash.slice(1));
+ if(h==='map')return{view:'map'};if(h.startsWith('path='))return{view:'path',a:h.slice(5).split('~')[0],b:h.slice(5).split('~')[1]};
+ if(h&&G.hasNode(h))return{view:'node',id:h};return{view:'home'}}
+function route(){const r=parseHash();const same=cur&&r.view==='node'&&cur.view==='node'&&cur.id===r.id;if(!same)depth={up:2,down:2};cur=r;if(r.view!=='map')lastNode=location.hash.slice(1);render(true)}
+function render(scroll){
+ if(!G)return;
+ const isMap=cur.view==='map';
+ document.body.classList.toggle('ov',isMap);$('#ov').setAttribute('aria-hidden',!isMap);
+ document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.tab==='map')===isMap));
+ if(isMap){showMap();return}
+ const m=$('#main');
+ if(cur.view==='node'){const k=kindOf(cur.id);m.innerHTML=k==='event'?eventView(cur.id):k==='character'?charView(cur.id):k==='production'?prodView(cur.id):k==='universe'?uniView(cur.id):entView(cur.id)}
+ else if(cur.view==='path')m.innerHTML=pathView(cur.a,cur.b);
+ else m.innerHTML=homeView();
+ document.title=(cur.view==='node'?nm(cur.id)+' · ':'')+t('doc');
+ if(scroll)window.scrollTo(0,0);
+ requestAnimationFrame(()=>{drawLinks();if(scroll&&cur.view==='node'&&!mobile()){const f=$('.lvl.focus'),w=$('#chainwrap');if(f&&w)w.scrollLeft=f.offsetLeft-(w.clientWidth-f.offsetWidth)/2}});
 }
-const nm=n=>G.hasNode(n)?G.getNodeAttribute(n,'label'):n;
-const col=n=>G.hasNode(n)?G.getNodeAttribute(n,'base'):'#888';
-const lk=n=>`<button class="lk" data-go="${esc(n)}">${esc(nm(n))}</button>`;
-const li=(n,extra='')=>`<li><i style="background:${col(n)}"></i><div>${lk(n)}${extra}</div></li>`;
-function info(n){
- const a=G.getNodeAttributes(n),KV=t('kv'),KL=t('kinds');
- let h=`<p class="h">${t('info')}</p><h2>${esc(a.label)}</h2><dl class="kv"><dt>${KV.type}</dt><dd>${KL[a.kind]||a.kind}</dd><dt>${KV.comm}</dt><dd><span style="color:${a.base}">●</span> ${esc(commName(a.comm))}</dd>`;
- if(a.kind==='event'){const e=D.events[n];
-  const uni=e.universe||(D.productions[e.productions[0]]||{}).universe;
-  h+=`<dt>${KV.time}</dt><dd>${esc(whenL(e.when))}</dd><dt>${KV.uni}</dt><dd>${uni?lk(uni):'—'}</dd><dt>${KV.src}</dt><dd>${e.productions.map(lk).join(', ')}</dd><dt>${KV.deg}</dt><dd>${G.degree(n)}</dd></dl><p class="desc">${esc(descL(n))}</p>
-  <div class="seg" role="group" aria-label="${t('chainAria')}">${['up','both','down'].map(m=>`<button data-m="${m}" aria-pressed="${state.mode===m}">${t('modes')[m]}</button>`).join('')}</div>`;
-  const ins=D.triggers.filter(x=>x.to===n),outs=D.triggers.filter(x=>x.from===n);
-  const tl=(x,o)=>li(o,`<span class="ev ${x.evidence}">${x.evidence==='explicit'?t('explicit'):t('inferred')}</span><span class="r">${esc(reasonL(x))}</span>`);
-  h+=`<p class="sub" style="color:var(--up)">${t('causedBy')} (${ins.length})</p><ul class="nb">${ins.map(x=>tl(x,x.from)).join('')||`<li class="r">${t('noneBefore')}</li>`}</ul>`;
-  h+=`<p class="sub" style="color:var(--down)">${t('causes')} (${outs.length})</p><ul class="nb">${outs.map(x=>tl(x,x.to)).join('')||`<li class="r">${t('noneAfter')}</li>`}</ul>`;
-  if(e.chars.length)h+=`<p class="sub">${t('chars')} (${e.chars.length})</p><ul class="nb">${e.chars.map(([c,r])=>{const rr=roleL(n,c,r);return li(c,rr?`<span class="r">${esc(rr)}</span>`:'')}).join('')}</ul>`;
-  if(e.ents.length)h+=`<p class="sub">${t('ents')}</p><ul class="nb">${e.ents.map(o=>li(o)).join('')}</ul>`;
- }else{
-  const src=a.kind==='character'?D.characters[n]:a.kind==='production'?D.productions[n]:a.kind==='universe'?D.universes[n]:D.entities[n];
-  if(a.kind==='character')h+=`<dt>${KV.uni}</dt><dd>${lk(src.universe)}</dd>`;
-  if(a.kind==='production')h+=`<dt>${KV.fmt}</dt><dd>${esc(isEN()?PKIND[src.kind]||src.kind:src.kind)} · ${esc(src.year)}</dd><dt>${KV.per}</dt><dd>${esc(phaseL(src.phase))}</dd><dt>${KV.uni}</dt><dd>${lk(src.universe)}</dd>`;
-  h+=`<dt>${KV.deg}</dt><dd>${G.degree(n)}</dd></dl>`;
-  const d=descL(n);if(d)h+=`<p class="desc">${esc(d)}</p>`;
-  const evs=G.neighbors(n).filter(m=>G.getNodeAttribute(m,'kind')==='event').sort((x,y)=>D.events[x].seq-D.events[y].seq);
-  if(evs.length){h+=`<p class="sub">${t('events')} (${evs.length})</p><ul class="nb">${evs.map(m=>{const e=D.events[m];const c=e.chars.find(c=>c[0]===n);const role=c?roleL(m,n,c[1]):'';return li(m,`<span class="r">${esc(whenL(e.when))}${role?' · '+esc(role):''}</span>`)}).join('')}</ul>`}
-  const rest=G.neighbors(n).filter(m=>G.getNodeAttribute(m,'kind')!=='event');
-  if(rest.length){h+=`<p class="sub">${t('others')} (${rest.length})</p><ul class="nb">${rest.map(m=>{const k=G.edge(n,m)||G.edge(m,n);const at=G.getEdgeAttributes(k);return li(m,`<span class="r">${esc(at.label?relL(at.label):t('rel')[at.rel]||'')}</span>`)}).join('')}</ul>`}
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h==='en'||h==='tr'){setLang(h);history.replaceState(null,'',location.pathname);route();return}route()});
+const go=id=>{location.hash=id?encodeURIComponent(id):''};
+
+/* ---------- PARÇALAR / PIECES ---------- */
+const chip=n=>`<a class="chip" href="${href(n)}"><i style="background:${col(n)}"></i>${esc(nm(n))}</a>`;
+function evMeta(id){const e=D.events[id];const p=e.productions[0];return `${esc(whenL(e.when))}${p?' · '+esc(nm(p)):''}`}
+function uniOf(id){const e=D.events[id];return e.universe||(D.productions[e.productions[0]]||{}).universe}
+
+/* ANA SAYFA / HOME */
+const PRE=['iw.snap','loki1.hwr','bnd.alone','doomsday.setup','aou.battle','dw.anchor'];
+function homeView(){
+ const top=G.filterNodes((n,a)=>a.kind==='character').sort((a,b)=>G.degree(b)-G.degree(a)).slice(0,18);
+ const prods=Object.values(D.productions).sort((a,b)=>String(a.year).localeCompare(String(b.year)));
+ const byPh={};prods.forEach(p=>{const k=p.universe==='mcu'?phaseL(p.phase):nm(p.universe);(byPh[k]=byPh[k]||[]).push(p.id)});
+ const unis=Object.keys(D.universes).sort((a,b)=>G.degree(b)-G.degree(a));
+ const nTrig=D.triggers.length,nInf=D.triggers.filter(x=>x.evidence==='inferred').length;
+ return `<div class="col"><p class="intro">${esc(t('intro'))}</p>
+ <p class="h">${t('start')}</p><div class="chips">${PRE.filter(x=>G.hasNode(x)).map((x,i)=>`<a class="chip" href="${href(x)}">${esc(t('pre')[i])}</a>`).join('')}</div>
+ <p class="h">${t('popChars')}</p><div class="chips">${top.map(chip).join('')}</div>
+ <p class="h">${t('titles')}</p>${Object.entries(byPh).map(([k,ids])=>`<p style="margin:12px 0 6px;font-size:13px;color:var(--mut);font-weight:600">${esc(k)}</p><div class="chips">${ids.map(chip).join('')}</div>`).join('')}
+ <p class="h">${t('unis')}</p><div class="chips">${unis.map(chip).join('')}</div></div>${foot()}`;
+}
+function foot(){const nTrig=D.triggers.length,nInf=D.triggers.filter(x=>x.evidence==='inferred').length;return `<footer><span>${t('stats')(G.order,G.size,nTrig,nInf)}</span><button data-about>${t('about')}</button></footer>`}
+
+/* OLAY ZİNCİRİ / EVENT CHAIN */
+function levels(id,adj,max){const out=[];let seen=new Set([id]),front=[id];
+ for(let d=0;d<max;d++){const nx=[];front.forEach(c=>(adj[c]||[]).forEach(n=>{if(!seen.has(n)){seen.add(n);nx.push(n)}}));if(!nx.length)break;nx.sort((a,b)=>D.events[a].seq-D.events[b].seq);out.push(nx);front=nx}
+ const more=front.some(c=>(adj[c]||[]).some(n=>!seen.has(n)));return{lv:out,more}}
+function linkLine(n,targets,dir){
+ if(!targets.length)return '';const x=targets[0];const tr=dir==='up'?TRIG[n+'>'+x]:TRIG[x+'>'+n];
+ return `<span class="why"><b>${dir==='up'?'→':'←'} ${esc(nm(x))}</b>${targets.length>1?esc(t('others')(targets.length-1)):''}${tr&&tr.evidence==='inferred'?`<span class="ev">${t('inferred')}</span>`:''}<br>${esc(reasonL(tr))}</span>`}
+function evCard(n,why,meta){return `<a class="card" href="${href(n)}" data-id="${esc(n)}" style="--cc:${col(n)}"><span class="nm">${esc(nm(n))}</span><span class="meta">${meta??evMeta(n)}</span>${why||''}</a>`}
+function castList(id,chars){
+ const li=([c,r])=>{const rr=roleL(id,c,r);return`<li><a class="lk" href="${href(c)}" style="color:${col(c)}">${esc(nm(c))}</a>${rr?`<span>${esc(rr)}</span>`:''}</li>`};
+ const N=5;if(chars.length<=N+1)return `<ul class="roles">${chars.map(li).join('')}</ul>`;
+ return `<ul class="roles">${chars.slice(0,N).map(li).join('')}</ul><details class="morec"><summary>${t('showAll')(chars.length-N)}</summary><ul class="roles">${chars.slice(N).map(li).join('')}</ul></details>`}
+function eventView(id){
+ const e=D.events[id];
+ const U=levels(id,IN,depth.up),W=levels(id,OUT,depth.down);
+ const prev=[[id],...U.lv],next=[[id],...W.lv];
+ let h='<div id="chainwrap"><div id="chain"><svg id="links"></svg>';
+ for(let i=U.lv.length-1;i>=0;i--){
+  const ps=new Set(prev[i]);
+  h+=`<section class="lvl up" data-c="${-i-1}" style="--mo:${i+1}"><div class="lh"><span>${t('lvlUp')(i+1)} · ${U.lv[i].length}</span></div>`;
+  if(i===U.lv.length-1&&U.more)h+=`<button class="more" data-more="up">${t('moreUp')}</button>`;
+  h+=U.lv[i].map(n=>evCard(n,linkLine(n,(OUT[n]||[]).filter(x=>ps.has(x)),'up'))).join('')+'</section>';
  }
- $('#info').innerHTML=h;
+ const uni=uniOf(id),nu=(IN[id]||[]).length,nd=(OUT[id]||[]).length;
+ h+=`<section class="lvl focus" data-c="0" style="--mo:0"><div class="fcard" data-id="${esc(id)}" style="--cc:${col(id)}"><span class="kind">${t('kinds').event}</span><h1>${esc(nm(id))}</h1>
+  <p class="meta">${esc(whenL(e.when))}${uni?` · <a class="lk" href="${href(uni)}">${esc(nm(uni))}</a>`:''}</p>
+  <p class="desc">${esc(descL(id))}</p>
+  <div class="cnt">${nu?`<span class="u">${t('cntUp')(nu)}</span>`:''}${nd?`<span class="d">${t('cntDown')(nd)}</span>`:''}${!nu&&!nd?`<span>${t('isolated')}</span>`:''}</div>
+  <p class="sub">${t('src')}</p><div class="chips">${e.productions.map(chip).join('')}</div>
+  ${e.chars.length?`<p class="sub">${t('cast')} · ${e.chars.length}</p>${castList(id,e.chars)}`:''}
+  ${e.ents.length?`<p class="sub">${t('ents')}</p><div class="chips">${e.ents.map(chip).join('')}</div>`:''}
+ </div></section>`;
+ W.lv.forEach((lv,i)=>{
+  const ps=new Set(next[i]);
+  h+=`<section class="lvl down" data-c="${i+1}" style="--mo:${20+i}"><div class="lh"><span>${t('lvlDown')(i+1)} · ${lv.length}</span></div>`;
+  h+=lv.map(n=>evCard(n,linkLine(n,(IN[n]||[]).filter(x=>ps.has(x)),'down'))).join('');
+  if(i===W.lv.length-1&&W.more)h+=`<button class="more" data-more="down">${t('moreDown')}</button>`;
+  h+='</section>';
+ });
+ return h+'</div></div>';
+}
+/* Masaüstünde kartlar arası oklar / desktop connectors between cards */
+function drawLinks(hl){
+ const svg=$('#links');if(!svg||mobile())return;
+ const ch=$('#chain'),R=ch.getBoundingClientRect();
+ svg.setAttribute('width',ch.scrollWidth);svg.setAttribute('height',ch.scrollHeight);
+ const pos={};ch.querySelectorAll('[data-id]').forEach(el=>{const r=el.getBoundingClientRect();pos[el.dataset.id]={c:+el.closest('.lvl').dataset.c,l:r.left-R.left,r:r.right-R.left,y:r.top-R.top+Math.min(26,r.height/2)}});
+ let p='';
+ for(const k in TRIG){const x=TRIG[k],a=pos[x.from],b=pos[x.to];if(!a||!b||b.c!==a.c+1)continue;
+  const on=hl&&(x.from===hl||x.to===hl),f=pos[cur.id];const c=on?'#ffffff':hl?'#2a3050':(f&&b.l<=f.l?'#6fd3ff88':'#ffb04a88');
+  const x1=a.r,x2=b.l,dx=Math.max(20,(x2-x1)/2);
+  p+=`<path d="M${x1} ${a.y} C${x1+dx} ${a.y} ${x2-dx} ${b.y} ${x2} ${b.y}" stroke="${c}"${x.evidence==='inferred'?' stroke-dasharray="4 4"':''}/>`}
+ svg.innerHTML=p;
 }
 
-/* ---------- SEÇİM / VURGU ---------- */
-function select(n,o={}){
- if(!G.hasNode(n))return;
- state.sel=n;state.path=null;state.comm=null;pathShown=false;if(o.mode)state.mode=o.mode;
- const kind=G.getNodeAttribute(n,'kind');
- state.cls=null;state.ecls=null;
- if(kind==='event'){
-  const up=state.mode!=='down'?MCUCore.chain(D,n,'up'):new Set(),dn=state.mode!=='up'?MCUCore.chain(D,n,'down'):new Set();
-  state.cls=new Map();up.forEach(x=>state.cls.set(x,'up'));dn.forEach(x=>state.cls.set(x,'down'));
-  state.ecls=new Map();
-  G.forEachEdge((k,a,s,tt)=>{if(a.rel!=='trig')return;if(up.has(s)&&(up.has(tt)||tt===n))state.ecls.set(k,'up');else if(dn.has(tt)&&(dn.has(s)||s===n))state.ecls.set(k,'down')});
-  const set=new Set([n,...up,...dn]);
-  G.forEachNeighbor(n,m=>{if(G.getNodeAttribute(m,'kind')!=='event'){set.add(m);const k=G.edge(n,m)||G.edge(m,n);state.ecls.set(k,'near')}});
-  state.set=set;
-  mode(t('mSel')(nm(n),up.size,dn.size));
- }else{
-  state.set=new Set([n,...G.neighbors(n)]);
-  mode(t('mNode')(nm(n),G.degree(n)));
- }
- info(n);if(o.fly!=='no')$('#scroll').scrollTop=0;S.refresh();if(o.fly!=='no')fly(o.fly===false?[n]:[...state.set]);
+/* KARAKTER / CHARACTER */
+function timeline(evs,roleOf){
+ evs.sort((a,b)=>D.events[a].seq-D.events[b].seq);
+ let h='<ul class="tl">',lastP=null;
+ evs.forEach(m=>{const e=D.events[m],p=e.productions[0];
+  if(p!==lastP){h+=`<li class="ph"><a class="lk" href="${href(p)}">${esc(nm(p))}${D.productions[p]?' · '+esc(D.productions[p].year):''}</a></li>`;lastP=p}
+  const r=roleOf?roleOf(m):'';
+  h+=`<li style="--cc:${col(m)}">${evCard(m,r?`<span class="why">${esc(r)}</span>`:'',esc(whenL(e.when)))}</li>`});
+ return h+'</ul>'}
+function header(n,kindTxt,meta,extra=''){return `<div class="fcard" style="--cc:${col(n)}"><span class="kind">${esc(kindTxt)}</span><h1>${esc(nm(n))}</h1>${meta?`<p class="meta">${meta}</p>`:''}${descL(n)?`<p class="desc">${esc(descL(n))}</p>`:''}${extra}</div>`}
+function evsOf(n){return G.neighbors(n).filter(m=>kindOf(m)==='event')}
+function charView(id){
+ const c=D.characters[id],evs=evsOf(id);
+ const prods=[...new Set(evs.sort((a,b)=>D.events[a].seq-D.events[b].seq).flatMap(m=>D.events[m].productions))];
+ const rel=G.neighbors(id).filter(m=>!['event','production','universe'].includes(kindOf(m)));
+ const relTxt=rel.map(m=>{const k=G.edge(id,m)||G.edge(m,id);const at=G.getEdgeAttributes(k);return `<a class="chip" href="${href(m)}"><i style="background:${col(m)}"></i>${esc(nm(m))}${at.label?` <small>${esc(relL(at.label))}</small>`:''}</a>`}).join('');
+ return `<div class="col">${header(id,t('kinds').character,`<a class="lk" href="${href(c.universe)}">${esc(nm(c.universe))}</a> · ${t('evCount')(evs.length)}`,
+  (rel.length?`<p class="sub">${t('relations')}</p><div class="chips">${relTxt}</div>`:'')+(prods.length?`<p class="sub">${t('inTitles')}</p><div class="chips">${prods.map(chip).join('')}</div>`:''))}
+  <p class="h">${t('story')}</p>${timeline(evs,m=>{const x=D.events[m].chars.find(z=>z[0]===id);return x?roleL(m,id,x[1]):''})}</div>${foot()}`;
 }
-function fly(ids){
- if(!S||!ids.length)return;
- const pts=ids.map(i=>S.getNodeDisplayData(i)).filter(Boolean);if(!pts.length)return;
- let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;pts.forEach(p=>{x0=Math.min(x0,p.x);y0=Math.min(y0,p.y);x1=Math.max(x1,p.x);y1=Math.max(y1,p.y)});
- const ratio=pts.length===1?Math.min(S.getCamera().ratio,.35):Math.max(.06,Math.min(1.2,Math.max(x1-x0,y1-y0)*1.35));
- S.getCamera().animate({x:(x0+x1)/2,y:(y0+y1)/2,ratio},{duration:450});
+function prodView(id){
+ const p=D.productions[id],evs=evsOf(id);
+ const cast=[...new Set(evs.flatMap(m=>D.events[m].chars.map(c=>c[0])))].sort((a,b)=>G.degree(b)-G.degree(a));
+ return `<div class="col">${header(id,t('kinds').production,`${esc(isEN()?PKIND[p.kind]||p.kind:p.kind)} · ${esc(p.year)} · ${esc(phaseL(p.phase))} · <a class="lk" href="${href(p.universe)}">${esc(nm(p.universe))}</a>`,
+  cast.length?`<p class="sub">${t('cast')} · ${cast.length}</p><div class="chips">${cast.map(chip).join('')}</div>`:'')}
+  <p class="h">${t('events')} · ${evs.length}</p>${timeline(evs)}</div>${foot()}`;
 }
-function mode(x){$('#modetxt').textContent=x;$('#modebar').classList.toggle('on',!!x)}
-function clear(){state.sel=state.set=state.cls=state.ecls=state.path=state.comm=null;pathShown=false;mode('');welcome();S.refresh()}
-function focusComm(c,keep){
- state.sel=null;state.comm=c;state.cls=null;state.ecls=null;pathShown=false;
- state.set=new Set(G.filterNodes((n,a)=>a.comm===c));
- mode(t('mComm')(commName(c),state.set.size));if(!keep)welcome();S.refresh();if(!keep)fly([...state.set]);
+function uniView(id){
+ const prods=Object.values(D.productions).filter(p=>p.universe===id).sort((a,b)=>String(a.year).localeCompare(String(b.year)));
+ const chars=Object.values(D.characters).filter(c=>c.universe===id).map(c=>c.id).sort((a,b)=>G.degree(b)-G.degree(a));
+ const evs=evsOf(id);
+ return `<div class="col">${header(id,t('kinds').universe,'',
+  (prods.length?`<p class="sub">${t('prods')} · ${prods.length}</p><div class="chips">${prods.map(p=>chip(p.id)).join('')}</div>`:'')+(chars.length?`<p class="sub">${t('popChars')} · ${chars.length}</p><div class="chips">${chars.slice(0,40).map(chip).join('')}</div>`:''))}
+  ${evs.length?`<p class="h">${t('events')} · ${evs.length}</p>${timeline(evs)}`:''}</div>${foot()}`;
 }
-function findPath(keep){
- const a=endId('pa'),b=endId('pb');
- const out=$('#pres');
- if(!a||!b){out.innerHTML=`<p class="r" style="margin-top:8px">${t('pickBoth')}</p>`;return}
- const isE=x=>G.getNodeAttribute(x,'kind')==='event';
- let res=null,note='';
+function entView(id){
+ const evs=evsOf(id),rest=G.neighbors(id).filter(m=>kindOf(m)!=='event');
+ return `<div class="col">${header(id,t('kinds')[kindOf(id)]||'',t('evCount')(evs.length),rest.length?`<p class="sub">${t('relations')}</p><div class="chips">${rest.map(chip).join('')}</div>`:'')}
+  ${evs.length?`<p class="h">${t('story')}</p>${timeline(evs)}`:''}</div>${foot()}`;
+}
+
+/* A'DAN B'YE / FROM A TO B */
+function pathView(a,b){
+ if(!G.hasNode(a)||!G.hasNode(b))return `<div class="col"><p class="note">${t('notFound')}</p></div>`;
+ const isE=x=>kindOf(x)==='event';let res=null,note='';
  if(isE(a)&&isE(b)){res=MCUCore.path(G,a,b,true);if(!res){res=MCUCore.path(G,b,a,true);if(res)note=t('rev')}}
  if(!res){res=MCUCore.path(G,a,b,false);if(res&&isE(a)&&isE(b)&&!note)note=t('indirect')}
  if(!res)res=MCUCore.path(G,a,b,false,true);
- if(!res){out.innerHTML=`<p class="r" style="margin-top:8px">${t('notFound')}</p>`;return}
- let h=note?`<p class="r" style="margin-top:8px">${esc(note)}</p>`:'';
- h+=`<ol class="steps">${res.map((s,i)=>{let via='';if(s.edge){const at=G.getEdgeAttributes(s.edge);const [es,et]=G.extremities(s.edge);
-   via=at.rel==='trig'?reasonL({from:es,to:et,reason:at.reason}):at.rel==='role'?roleL(et,es,at.role)||t('rel').role:at.label?relL(at.label):t('rel')[at.rel]}
-   return`<li>${lk(s.id)}${via?`<span class="r">${esc(via)}</span>`:''}</li>`}).join('')}</ol>`;
- out.innerHTML=h;pathShown=true;
- state.sel=null;state.comm=null;state.set=new Set(res.map(s=>s.id));state.cls=new Map(res.map(s=>[s.id,'path']));state.ecls=new Map(res.filter(s=>s.edge).map(s=>[s.edge,'path']));
- mode(t('mPath')(nm(a),nm(b),res.length-1));S.refresh();if(keep!==true)fly(res.map(s=>s.id));
+ if(!res)return `<div class="col"><p class="note">${t('notFound')}</p></div>`;
+ let h=`<div class="col pathlist"><p class="h" style="margin-top:4px;color:var(--path)">${esc(t('pathTitle')(nm(res[0].id),nm(res[res.length-1].id),res.length-1))}</p>${note?`<p class="note">${esc(note)}</p>`:''}`;
+ res.forEach((s,i)=>{
+  if(s.edge){const at=G.getEdgeAttributes(s.edge);const [es,et]=G.extremities(s.edge);
+   const via=at.rel==='trig'?reasonL({from:es,to:et,reason:at.reason}):at.rel==='role'?roleL(et,es,at.role)||t('rel').role:at.label?relL(at.label):t('rel')[at.rel];
+   h+=`<div class="conn">${esc(via)}</div>`}
+  const n=s.id;h+=isE(n)?evCard(n):`<a class="card" href="${href(n)}" style="--cc:${col(n)}"><span class="nm">${esc(nm(n))}</span><span class="meta">${t('kinds')[kindOf(n)]}</span></a>`;
+ });
+ return h+'</div>'+foot();
 }
+
+/* ---------- GENEL HARİTA / OVERVIEW ---------- */
+let cents=[];
+function showMap(){
+ document.documentElement.style.setProperty('--hh',$('header').offsetHeight+'px');
+ if(!window.Sigma)return;
+ if(!S){
+  G.forEachNode((n,a)=>{const p=(L.pos||{})[n];if(p){a.x=p[0];a.y=p[1]}else{a.x=Math.random()*100;a.y=Math.random()*100}
+   const d=G.degree(n),mul={production:1.25,universe:1.6,event:.9}[a.kind]||1;a.size=(2+Math.sqrt(d)*1.35)*mul;a.color=a.base});
+  G.forEachEdge((k,a,s)=>{const c=G.getNodeAttribute(s,'base');a.type=a.rel==='trig'?'arrow':'line';a.size=a.rel==='trig'?1:.4;a.color=hexA(c,a.rel==='trig'?.3:.07)});
+  let hover=null;
+  S=new Sigma(G,$('#cy'),{allowInvalidContainer:true,renderEdgeLabels:false,labelRenderedSizeThreshold:13,labelDensity:.25,labelGridCellSize:140,zIndex:true,minCameraRatio:.03,maxCameraRatio:3,
+   defaultDrawNodeLabel:drawLabel,defaultDrawNodeHover:drawHover,
+   nodeReducer:(n,a)=>{if(!hover)return a;const r={...a};if(n!==hover&&!G.areNeighbors(n,hover)){r.color='#262a40';r.label=''}else{r.forceLabel=true;r.zIndex=2}return r},
+   edgeReducer:(k,a)=>{if(!hover)return a;const r={...a};const [s,tt]=G.extremities(k);if(s!==hover&&tt!==hover)r.hidden=true;else{r.color='rgba(255,255,255,.55)';r.size=1.4}return r}});
+  S.on('clickNode',({node})=>go(node));
+  S.on('enterNode',({node})=>{hover=node;S.refresh();$('#cy').style.cursor='pointer'});
+  S.on('leaveNode',()=>{hover=null;S.refresh();$('#cy').style.cursor=''});
+  S.getCamera().on('updated',()=>drawCommLabels());
+  cents=COMM.map((c,i)=>{let x=0,y=0,k=0;G.forEachNode((n,a)=>{if(a.comm===i){x+=a.x;y+=a.y;k++}});return k?{i,x:x/k,y:y/k,k}:null}).filter(Boolean);
+ }else S.refresh();
+ requestAnimationFrame(()=>{S.resize();S.refresh();drawCommLabels(true)});
+}
+function drawCommLabels(rebuild){
+ if(!S)return;const box=$('#clabels');
+ if(rebuild||!box.children.length)box.innerHTML=cents.map(c=>`<button data-comm="${c.i}" style="color:${PAL[c.i%PAL.length]}">${esc(commName(c.i))}</button>`).join('');
+ const ratio=S.getCamera().ratio,show=ratio>.45;
+ const placed=[];
+ cents.map((c,j)=>[c,j]).sort((a,b)=>b[0].k-a[0].k).forEach(([c,j])=>{const el=box.children[j];const p=S.graphToViewport({x:c.x,y:c.y});el.style.left=p.x+'px';el.style.top=p.y+'px';
+  const w=el.offsetWidth/2+4,h=el.offsetHeight/2+3,bx=[p.x-w,p.y-h,p.x+w,p.y+h];
+  const hit=placed.some(q=>bx[0]<q[2]&&bx[2]>q[0]&&bx[1]<q[3]&&bx[3]>q[1]);const vis=show&&!hit;if(vis)placed.push(bx);
+  el.style.opacity=vis?1:0;el.style.pointerEvents=vis?'auto':'none'});
+}
+function hexA(h,a){const n=parseInt(h.slice(1),16);return`rgba(${n>>16&255},${n>>8&255},${n&255},${a})`}
+function drawLabel(ctx,d){if(!d.label)return;const s=12;ctx.font=`500 ${s}px Inter, sans-serif`;const w=ctx.measureText(d.label).width;const x=d.x+d.size+4;ctx.fillStyle='#0d0f1cb3';ctx.fillRect(x-2,d.y-s/2-2,w+4,s+4);ctx.fillStyle='#e3e6f3';ctx.fillText(d.label,x,d.y+s/3)}
+function drawHover(ctx,d){const s=13;ctx.font=`600 ${s}px Inter, sans-serif`;const w=ctx.measureText(d.label||'').width;const x=d.x+d.size+4,y=d.y;ctx.fillStyle='#0d0f1ce6';ctx.strokeStyle='#4a5380';ctx.lineWidth=1;ctx.beginPath();ctx.roundRect(x-5,y-s/2-6,w+10,s+12,6);ctx.fill();ctx.stroke();ctx.fillStyle='#fff';ctx.fillText(d.label||'',x,y+s/3)}
 
 /* ---------- ARAMA / SEARCH ---------- */
 let qk='all',pk='all';
-const mobile=()=>window.innerWidth<=820;
-function sheet(c){if(!mobile())return;si=Math.max(0,sizes.indexOf(c));$('#side').className=c;$('#app').className=c;setTimeout(()=>S&&S.refresh(),260)}
 const GROUPS=[['character',12],['event',12],['production',12],['universe',17],['ent',10]];
 function matches(q,kind,limit){
  const nq=norm(q);
@@ -433,61 +512,57 @@ function matches(q,kind,limit){
  const arr=G.filterNodes((n,a)=>ok(a)&&(!nq||norm(a.label).includes(nq)||norm(a.tr).includes(nq)));
  const KP={character:0,production:1,universe:2,event:3};
  const rank=n=>{const l=norm(nm(n)),seg=l.split(' / ');if(l===nq||seg.includes(nq))return 0;if(l.startsWith(nq)||seg.some(x=>x.startsWith(nq)))return 1;return 2};
- arr.sort((x,y)=>(nq?rank(x)-rank(y):0)||(KP[G.getNodeAttribute(x,'kind')]??4)-(KP[G.getNodeAttribute(y,'kind')]??4)||G.degree(y)-G.degree(x));
+ arr.sort((x,y)=>(nq?rank(x)-rank(y):0)||(KP[kindOf(x)]??4)-(KP[kindOf(y)]??4)||G.degree(y)-G.degree(x));
  return arr.slice(0,limit);
 }
-/* Kendi açılır listemiz: uygulama içi tarayıcılarda datalist çalışmaz / custom dropdown: datalist fails in in-app browsers */
-function combo(input,ul,getKind,showEmpty,onPick){
+/* Kendi açılır listemiz (datalist uygulama içi tarayıcılarda çalışmıyor) / custom dropdown */
+function combo(input,drop,ul,getKind,onPick){
  let ids=[],act=0;
- const paint=()=>{const KL=t('kinds');ul.innerHTML=ids.length?ids.map((n,i)=>n[0]==='§'?`<li class="gh">${esc(n.slice(1))}</li>`:`<li><button type="button" data-pick="${esc(n)}" class="${i===act?'act':''}"><span style="color:${col(n)}">●</span><span class="t">${esc(nm(n))}</span><small>${KL[G.getNodeAttribute(n,'kind')]}</small></button></li>`).join(''):`<li class="none">${t('none')}</li>`};
- const upd=()=>{if(!G)return;const q=input.dataset.id?'':input.value.trim();if(!q&&!showEmpty()){ids=[];ul.innerHTML='';return}ids=matches(q,getKind(),q?30:60);act=ids.findIndex(x=>x[0]!=='§');paint()};
+ const paint=()=>{const KL=t('kinds');ul.innerHTML=ids.length?ids.map((n,i)=>n[0]==='§'?`<li class="gh">${esc(n.slice(1))}</li>`:`<li><button type="button" data-pick="${esc(n)}" class="${i===act?'act':''}"><span style="color:${col(n)}">●</span><span class="t">${esc(nm(n))}</span><small>${KL[kindOf(n)]}</small></button></li>`).join(''):`<li class="none">${t('none')}</li>`};
+ const upd=()=>{if(!G)return;const q=input.dataset.id?'':input.value.trim();ids=matches(q,getKind(),q?30:60);act=ids.findIndex(x=>x[0]!=='§');paint();drop.classList.add('on')};
+ const close=()=>drop.classList.remove('on');
  const step=d=>{let i=act;do{i+=d}while(ids[i]&&ids[i][0]==='§');if(ids[i]){act=i;paint()}};
- const pick=n=>{ul.innerHTML='';ids=[];onPick(n)};
+ const pick=n=>{close();onPick(n)};
  input.addEventListener('input',()=>{delete input.dataset.id;upd()});
- input.addEventListener('focus',()=>{sheet('big');if(input.dataset.id)input.select();upd()});
+ input.addEventListener('focus',()=>{if(input.dataset.id)input.select();upd()});
  input.addEventListener('keydown',e=>{
-  if(e.key==='ArrowDown'){step(1);e.preventDefault()}
-  else if(e.key==='ArrowUp'){step(-1);e.preventDefault()}
-  else if(e.key==='Enter'&&ids[act]&&ids[act][0]!=='§'){pick(ids[act]);e.preventDefault()}
-  else if(e.key==='Escape'){ul.innerHTML=''}});
- ul.addEventListener('pointerdown',e=>e.preventDefault());
+  if(e.key==='ArrowDown'){step(1);e.preventDefault()}else if(e.key==='ArrowUp'){step(-1);e.preventDefault()}
+  else if(e.key==='Enter'&&ids[act]&&ids[act][0]!=='§'){pick(ids[act]);e.preventDefault()}else if(e.key==='Escape'){close();input.blur()}});
+ drop.addEventListener('pointerdown',e=>{if(!e.target.closest('input'))e.preventDefault()});
  ul.addEventListener('click',e=>{const b=e.target.closest('[data-pick]');if(b)pick(b.dataset.pick)});
- document.addEventListener('click',e=>{if(!e.target.closest('.combo')&&!e.target.closest('#qk')&&!e.target.closest('#pk'))ul.innerHTML=''});
+ const root=input.closest('#search,.combo');
+ document.addEventListener('click',e=>{if(!root.contains(e.target)&&!e.target.closest('#pk'))close()});
  return {upd};
 }
 function setEnd(k,n){const i=$('#'+k);i.value=nm(n);i.dataset.id=n}
-function endId(k){const i=$('#'+k);return i.dataset.id||nameToId[norm(i.value.trim())]}
-const qc=combo($('#q'),$('#qres'),()=>qk,()=>qk!=='all',n=>{$('#q').value='';$('#q').blur();sheet('');select(n)});
-const pca=combo($('#pa'),$('#pa-l'),()=>pk,()=>true,n=>{setEnd('pa',n);$('#pa').blur()});
-const pcb=combo($('#pb'),$('#pb-l'),()=>pk,()=>true,n=>{setEnd('pb',n);$('#pb').blur()});
-$('#pk').addEventListener('click',e=>{const b=e.target.closest('[data-pk]');if(!b)return;pk=b.dataset.pk;$('#pk').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));const f=document.activeElement;if(f===$('#pb'))pcb.upd();else{$('#pa').focus();pca.upd()}});
-$('#qk').addEventListener('click',e=>{const b=e.target.closest('[data-qk]');if(!b)return;qk=b.dataset.qk;$('#qk').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));sheet('big');qc.upd();if(qk!=='all'&&!$('#q').value)$('#qres').scrollTop=0});
+function endId(k){const i=$('#'+k);if(i.dataset.id)return i.dataset.id;const v=norm(i.value.trim());return v?G.findNode((n,a)=>norm(a.label)===v||norm(a.tr)===v):null}
+const qc=combo($('#q'),$('#qdrop'),$('#qres'),()=>qk,n=>{$('#q').value='';$('#q').blur();go(n)});
+let lastP='pa';
+const pca=combo($('#pa'),$('#pa-d'),$('#pa-l'),()=>pk,n=>{setEnd('pa',n);$('#pa').blur()});
+const pcb=combo($('#pb'),$('#pb-d'),$('#pb-l'),()=>pk,n=>{setEnd('pb',n);$('#pb').blur()});
+$('#pa').addEventListener('focus',()=>lastP='pa');$('#pb').addEventListener('focus',()=>lastP='pb');
+$('#qk').addEventListener('click',e=>{const b=e.target.closest('[data-qk]');if(!b)return;qk=b.dataset.qk;$('#qk').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));qc.upd();$('#qres').scrollTop=0});
+$('#pk').addEventListener('click',e=>{const b=e.target.closest('[data-pk]');if(!b)return;pk=b.dataset.pk;$('#pk').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));const i=$('#'+lastP);i.focus();(lastP==='pa'?pca:pcb).upd()});
 
 /* ---------- OLAYLAR / EVENTS ---------- */
 document.addEventListener('click',e=>{
  const lg=e.target.closest('[data-lang]');if(lg){setLang(lg.dataset.lang);return}
+ const tb=e.target.closest('[data-tab]');if(tb){if(tb.dataset.tab==='map'){if(cur.view!=='map')location.hash='map'}else if(cur.view==='map')location.hash=lastNode;return}
  const cl=e.target.closest('[data-clr]');if(cl){const i=$('#'+cl.dataset.clr);i.value='';delete i.dataset.id;i.focus();return}
- const g=e.target.closest('[data-go]');if(g){select(g.dataset.go);return}
- const p=e.target.closest('[data-p]');if(p){const x=PRE[+p.dataset.p];select(x[0],{mode:x[1]||'both'});return}
- const m=e.target.closest('[data-m]');if(m&&state.sel){select(state.sel,{mode:m.dataset.m});return}
- const c=e.target.closest('[data-c]');if(c){focusComm(+c.dataset.c);return}
- const k=e.target.closest('[data-k]');if(k){const on=k.getAttribute('aria-pressed')==='true';k.setAttribute('aria-pressed',!on);on?state.hidden.add(k.dataset.k):state.hidden.delete(k.dataset.k);S&&S.refresh();return}
+ const gb=e.target.closest('[data-go]');if(gb){go(gb.dataset.go);return}
+ const mo=e.target.closest('[data-more]');if(mo){depth[mo.dataset.more]++;render(false);return}
+ const cm=e.target.closest('[data-comm]');if(cm&&S){const c=cents.find(x=>x.i===+cm.dataset.comm);if(c){const p=S.getCamera();const v=S.graphToViewport({x:c.x,y:c.y});const fc=S.viewportToFramedGraph(v);p.animate({x:fc.x,y:fc.y,ratio:.32},{duration:450})}return}
+ if(e.target.closest('[data-about]')){$('#dlg').showModal();return}
 });
-window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h==='en'||h==='tr')setLang(h)});
-$('#clear').onclick=()=>clear();
-$('#pgo').onclick=()=>findPath();
+$('#pathbtn').onclick=()=>{const on=!$('#pathbox').classList.contains('on');$('#pathbox').classList.toggle('on',on);$('#pathbtn').setAttribute('aria-expanded',on);if(cur&&cur.view==='map')requestAnimationFrame(showMap)};
+$('#pgo').onclick=()=>{const a=endId('pa'),b=endId('pb');if(!a||!b){$('#pmsg').textContent=t('pickBoth');return}$('#pmsg').textContent='';$('#pathbox').classList.remove('on');$('#pathbtn').setAttribute('aria-expanded',false);location.hash='path='+encodeURIComponent(a)+'~'+encodeURIComponent(b)};
 $('#zi').onclick=()=>S&&S.getCamera().animatedZoom({duration:250});
 $('#zo').onclick=()=>S&&S.getCamera().animatedUnzoom({duration:250});
 $('#zf').onclick=()=>S&&S.getCamera().animatedReset({duration:350});
-$('#about').onclick=()=>$('#dlg').showModal();
-/* Tutamaç: dokun = aç/kapat, yukarı/aşağı kaydır = büyüt/küçült / grip: tap toggles, swipe resizes */
-{let y0=null;const g=$('#grip');
- g.addEventListener('pointerdown',e=>{y0=e.clientY;g.setPointerCapture(e.pointerId)});
- g.addEventListener('pointerup',e=>{if(y0==null)return;const dy=e.clientY-y0;y0=null;
-  if(Math.abs(dy)<12)sheet(sizes[si]==='big'?'':'big');else sheet(sizes[Math.max(0,Math.min(2,si+(dy<0?1:-1)))])});
- g.addEventListener('pointercancel',()=>{y0=null})}
-/* iOS klavye kapanınca sayfa kayık kalmasın / iOS leaves the page scrolled after the keyboard closes */
-document.addEventListener('focusout',()=>setTimeout(()=>{const a=document.activeElement;if(!a||a===document.body)window.scrollTo(0,0)},120));
+document.addEventListener('mouseover',e=>{const c=e.target.closest('#chain [data-id]');if(c)drawLinks(c.dataset.id)});
+document.addEventListener('mouseout',e=>{const c=e.target.closest('#chain [data-id]');if(c&&!c.contains(e.relatedTarget))drawLinks()});
+let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(!G)return;document.documentElement.style.setProperty('--hh',$('header').offsetHeight+'px');drawLinks();if(S&&cur.view==='map'){S.resize();drawCommLabels()}},150)});
+document.addEventListener('focusout',()=>setTimeout(()=>{const a=document.activeElement;if((!a||a===document.body)&&cur&&cur.view==='map')window.scrollTo(0,0)},120));
 boot();
 }
 </script>
