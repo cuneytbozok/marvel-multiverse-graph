@@ -74,5 +74,51 @@
     while (c !== null) { const p = prev.get(c); res.unshift({ id: c, edge: p ? p[1] : null }); c = p ? p[0] : null; }
     return res;
   }
-  return { merge, build, chain, path, KIND_LABEL };
+
+  /* Saga ve evren grupları: haritadaki renkler ve kümeler bunlardan gelir.
+     Saga and universe groups used for map colors and clusters. */
+  const GROUPS = [
+    { id: 'f1', short: 'Faz 1', short_en: 'Phase 1', name: 'Faz 1 · Sonsuzluk Destanı', name_en: 'Phase 1 · Infinity Saga', color: '#ff6b6b' },
+    { id: 'f2', short: 'Faz 2', short_en: 'Phase 2', name: 'Faz 2 · Sonsuzluk Destanı', name_en: 'Phase 2 · Infinity Saga', color: '#ff922b' },
+    { id: 'f3', short: 'Faz 3', short_en: 'Phase 3', name: 'Faz 3 · Sonsuzluk Destanı', name_en: 'Phase 3 · Infinity Saga', color: '#ffd43b' },
+    { id: 'f4', short: 'Faz 4', short_en: 'Phase 4', name: 'Faz 4 · Çoklu Evren Destanı', name_en: 'Phase 4 · Multiverse Saga', color: '#69db7c' },
+    { id: 'f5', short: 'Faz 5', short_en: 'Phase 5', name: 'Faz 5 · Çoklu Evren Destanı', name_en: 'Phase 5 · Multiverse Saga', color: '#3bc9db' },
+    { id: 'f6', short: 'Faz 6', short_en: 'Phase 6', name: 'Faz 6 · Çoklu Evren Destanı', name_en: 'Phase 6 · Multiverse Saga', color: '#4dabf7' },
+    { id: 'tv', short: 'Netflix ve ABC', short_en: 'Netflix & ABC', name: 'Netflix ve ABC dizileri', name_en: 'Netflix and ABC series', color: '#f783ac' },
+    { id: 'fox', short: 'Fox ve Blade', short_en: 'Fox & Blade', name: 'Fox evrenleri ve Blade', name_en: 'Fox universes and Blade', color: '#da77f2' },
+    { id: 'sony', short: 'Sony Spider-Man', short_en: 'Sony Spider-Man', name: 'Sony Spider-Man evrenleri', name_en: 'Sony Spider-Man universes', color: '#9775fa' },
+    { id: 'anim', short: 'Animasyon', short_en: 'Animated', name: 'Animasyon dizileri', name_en: 'Animated series', color: '#a9e34b' }
+  ];
+  const ANIM = new Set(['whatif', 'zombie', 'x97', 'yfnsm']), FOX = new Set(['fox', 'ff05', 'dd03', 'blade98']), SONY = new Set(['raimi', 'webb', 'ssu', 'animverse']);
+  function prodGroup(p) {
+    if (ANIM.has(p.universe)) return 'anim';
+    const m = /^Faz (\d)/.exec(p.phase || '');
+    if (m) return 'f' + m[1];
+    if (SONY.has(p.universe)) return 'sony';
+    if (FOX.has(p.universe)) return 'fox';
+    return 'tv';
+  }
+  /* Her düğüme bir grup atar: yapım kuralla, olay ilk yapımından, diğerleri komşu olaylarının çoğunluğundan. */
+  function groups(D, g) {
+    const idx = {}; GROUPS.forEach((x, i) => idx[x.id] = i);
+    const of = {};
+    Object.values(D.productions).forEach(p => of[p.id] = idx[prodGroup(p)]);
+    Object.values(D.events).forEach(e => { const p = e.productions.find(x => of[x] !== undefined); of[e.id] = p ? of[p] : idx.f1; });
+    const vote = (ids, fallback) => {
+      const c = {}; ids.forEach(x => { if (of[x] !== undefined) c[of[x]] = (c[of[x]] || 0) + 1; });
+      const ks = Object.keys(c); if (!ks.length) return fallback;
+      return +ks.sort((a, b) => c[b] - c[a] || a - b)[0];
+    };
+    Object.values(D.universes).forEach(u => {
+      of[u.id] = vote(Object.values(D.productions).filter(p => p.universe === u.id).map(p => p.id), idx.f1);
+    });
+    g.forEachNode((n, a) => {
+      if (of[n] !== undefined) return;
+      const evs = g.neighbors(n).filter(m => g.getNodeAttribute(m, 'kind') === 'event');
+      const c = D.characters[n];
+      of[n] = vote(evs, c && of[c.universe] !== undefined ? of[c.universe] : idx.f1);
+    });
+    return { defs: GROUPS, of };
+  }
+  return { merge, build, chain, path, groups, KIND_LABEL };
 });

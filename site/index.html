@@ -218,9 +218,9 @@ const UI={
   pickBoth:'İki ucu da açılan listeden seç.',rev:'Bu yönde zincir yok; ters yönde bağlılar (hedef başlangıca yol açmış).',indirect:'Doğrudan neden-sonuç zinciri yok; karakter, kurum ya da nesne üzerinden bağlanıyorlar.',notFound:'Bağlantı bulunamadı.',
   pathTitle:(a,b,n)=>`${a} → ${b} · ${n} adım`,
   rel:{trig:'neden-sonuç',role:'rol',in:'yapımda',ent:'ilgili',uni:'evren',rel:'ilişki'},
-  mapHint:'Bir topluluğa dokun, yakınlaş. Bir düğüme dokun, zincirini aç.',zi:'Yakınlaştır',zo:'Uzaklaştır',zf:'Tümünü göster',
+  mapHint:'Bir grubun adına dokun, yakınlaş. Bir düğüme dokun, zincirini aç.',zi:'Yakınlaştır',zo:'Uzaklaştır',zf:'Tümünü göster',
   stats:(n,e,t,i)=>`${n} düğüm · ${e} bağlantı · ${t} neden-sonuç oku (${i} çıkarım)`,about:'Nasıl çalışır?',close:'Kapat',
-  dlg:`<h2>Nasıl çalışır?</h2><p><b>Zincir</b> görünümü tek bir olaya odaklanır: solda onu doğuran olaylar, sağda yol açtıkları, zaman sırasıyla. Her kartın altında bağın gerekçesi yazar. Telefonda aynı zincir yukarıdan aşağıya sıralanır.</p><p><b>Karakter</b>, <b>yapım</b> ve <b>evren</b> sayfaları ilgili olayları hikâye sırasıyla bir hat üzerinde gösterir.</p><p><b>Genel harita</b> bütün düğümleri birlikte gösterir; renkler birbirine yoğun bağlı düğüm kümeleridir.</p><ul><li><b>Kanıt:</b> etiketsiz bağlar filmde açıkça gösterilir; "çıkarım" etiketli bağlar olay akışından çıkarılır.</li><li><b>Büyüme:</b> her yapım grubu ayrı bir veri paketi; yeni bir film ya da dizi çıkınca yeni paket eklenir.</li></ul><p>Olay özetleri özgün olarak yazılmıştır; yapım bilgileri 16 Aralık 2026 itibarıyla günceldir. Marvel ile bağlantılı değildir.</p>`},
+  dlg:`<h2>Nasıl çalışır?</h2><p><b>Zincir</b> görünümü tek bir olaya odaklanır: solda onu doğuran olaylar, sağda yol açtıkları, zaman sırasıyla. Her kartın altında bağın gerekçesi yazar. Telefonda aynı zincir yukarıdan aşağıya sıralanır.</p><p><b>Karakter</b>, <b>yapım</b> ve <b>evren</b> sayfaları ilgili olayları hikâye sırasıyla bir hat üzerinde gösterir.</p><p><b>Genel harita</b> bütün düğümleri birlikte gösterir. Renkler saga ve evren gruplarıdır: MCU Faz 1–6, Netflix ve ABC dizileri, Fox evrenleri, Sony Spider-Man evrenleri ve animasyon dizileri. Bir yapım kendi fazına ya da stüdyosuna, bir olay yapımına, bir karakter, yer ya da nesne ise olaylarının çoğunun geçtiği gruba girer. Kartların kenar renkleri de aynı grupları gösterir.</p><ul><li><b>Kanıt:</b> etiketsiz bağlar filmde açıkça gösterilir; "çıkarım" etiketli bağlar olay akışından çıkarılır.</li><li><b>Büyüme:</b> her yapım grubu ayrı bir veri paketi; yeni bir film ya da dizi çıkınca yeni paket eklenir.</li></ul><p>Olay özetleri özgün olarak yazılmıştır; yapım bilgileri 16 Aralık 2026 itibarıyla günceldir. Marvel ile bağlantılı değildir.</p>`},
  en:{doc:'Marvel multiverse graph',title:'Marvel multiverse graph',boot:'Loading…',bootPack:(i,n)=>`Loading data pack ${i}/${n}…`,bootFail:'The data could not load. Try refreshing the page.',
   tabs:{chain:'Chain',map:'Overview'},
   kinds:{event:'Event',character:'Character',production:'Title',universe:'Universe',org:'Organization',yer:'Place',nesne:'Object'},
@@ -241,9 +241,9 @@ const UI={
   pickBoth:'Pick both ends from the dropdown.',rev:'No chain in this direction; they connect the other way (the target led to the start).',indirect:'No direct cause-and-effect chain; they connect through characters, organizations or objects.',notFound:'No connection found.',
   pathTitle:(a,b,n)=>`${a} → ${b} · ${n} steps`,
   rel:{trig:'cause and effect',role:'role',in:'appears in',ent:'related',uni:'universe',rel:'relation'},
-  mapHint:'Tap a community to zoom in. Tap a node to open its chain.',zi:'Zoom in',zo:'Zoom out',zf:'Show all',
+  mapHint:'Tap a group name to zoom in. Tap a node to open its chain.',zi:'Zoom in',zo:'Zoom out',zf:'Show all',
   stats:(n,e,t,i)=>`${n} nodes · ${e} links · ${t} cause-and-effect arrows (${i} inferred)`,about:'How does it work?',close:'Close',
-  dlg:`<h2>How does it work?</h2><p>The <b>Chain</b> view focuses on one event: the events that led to it on the left, what it caused on the right, in story order. Each card says why the link exists. On a phone the same chain runs top to bottom.</p><p><b>Character</b>, <b>title</b> and <b>universe</b> pages show their events in story order along a single line.</p><p>The <b>Overview</b> shows every node together; colors mark clusters of densely linked nodes.</p><ul><li><b>Evidence:</b> unlabeled links are shown explicitly on screen; links marked "inferred" are drawn from the flow of events.</li><li><b>Growth:</b> each group of titles is its own data pack; a new pack is added when a new film or series comes out.</li></ul><p>Event summaries are written originally; release information is current as of December 16, 2026. Not affiliated with Marvel.</p>`}
+  dlg:`<h2>How does it work?</h2><p>The <b>Chain</b> view focuses on one event: the events that led to it on the left, what it caused on the right, in story order. Each card says why the link exists. On a phone the same chain runs top to bottom.</p><p><b>Character</b>, <b>title</b> and <b>universe</b> pages show their events in story order along a single line.</p><p>The <b>Overview</b> shows every node together. Colors mark saga and universe groups: MCU Phases 1–6, Netflix and ABC series, Fox universes, Sony Spider-Man universes and animated series. A title belongs to its phase or studio, an event to its title, and a character, place or object to the group most of its events fall in. Card edges use the same colors.</p><ul><li><b>Evidence:</b> unlabeled links are shown explicitly on screen; links marked "inferred" are drawn from the flow of events.</li><li><b>Growth:</b> each group of titles is its own data pack; a new pack is added when a new film or series comes out.</li></ul><p>Event summaries are written originally; release information is current as of December 16, 2026. Not affiliated with Marvel.</p>`}
 };
 const RELEN={'Dora Milaje generali':'Dora Milaje general','Yüce Büyücü':'Sorcerer Supreme','ajan':'agent','analist':'analyst','bilim insanı':'scientist','büyücü':'sorcerer','direktör':'director','general':'general','gizli lider':'secret leader','gözcü':'watcher','kaptan':'captain','komutan':'commander','kral':'king','kurucu':'founder','lider':'leader','prens':'prince','prenses, sonra Black Panther':'princess, later Black Panther','stajyer':'intern','varyant':'variant','yargıç':'judge','zorla Kış Askeri':'Winter Soldier (forced)','Önder Celestial':'Prime Celestial','üye':'member'};
 const PKIND={film:'film',dizi:'series','özel':'special','yakında':'upcoming'};
@@ -261,7 +261,7 @@ function descL(n){const k=G.getNodeAttribute(n,'kind');if(isEN()){const v=k==='e
 const roleL=(e,c,r)=>isEN()&&EN.roles[e+'@'+c]||r;
 const reasonL=tr=>isEN()&&EN.triggers[tr.from+'>'+tr.to]||tr.reason;
 const relL=l=>isEN()&&RELEN[l]||l;
-const commName=c=>c>=0&&COMM[c]?(lang==='en'&&COMM[c].name_en||COMM[c].name):'—';
+const commName=(c,short)=>c>=0&&COMM[c]?(short&&COMM[c].short?(lang==='en'?COMM[c].short_en:COMM[c].short):(lang==='en'&&COMM[c].name_en||COMM[c].name)):'—';
 
 let lastNode='',D,G,L,COMM=[],IN={},OUT={},TRIG={},S=null,depth={up:2,down:2},cur=null;
 const nm=n=>G&&G.hasNode(n)?G.getNodeAttribute(n,'label'):n;
@@ -281,7 +281,7 @@ async function boot(){
   D=MCUCore.merge(packs);G=MCUCore.build(graphology.Graph,D);
   COMM=L.communities||[];
   D.triggers.forEach(x=>{(OUT[x.from]=OUT[x.from]||[]).push(x.to);(IN[x.to]=IN[x.to]||[]).push(x.from);TRIG[x.from+'>'+x.to]=x});
-  G.forEachNode((n,a)=>{a.tr=a.label;const p=(L.pos||{})[n];a.comm=p?p[2]:-1;a.base=a.comm>=0?PAL[a.comm%PAL.length]:'#8a90a8'});
+  G.forEachNode((n,a)=>{a.tr=a.label;const p=(L.pos||{})[n];a.comm=p?p[2]:-1;a.base=a.comm>=0?(COMM[a.comm]&&COMM[a.comm].color||PAL[a.comm%PAL.length]):'#8a90a8'});
   relabel();document.documentElement.style.setProperty('--hh',$('header').offsetHeight+'px');
   setEnd('pa','cafa.tesseract');setEnd('pb','iw.snap');
   route();
@@ -490,7 +490,7 @@ function showMap(){
 }
 function drawCommLabels(rebuild){
  if(!S)return;const box=$('#clabels');
- if(rebuild||!box.children.length)box.innerHTML=cents.map(c=>`<button data-comm="${c.i}" style="color:${PAL[c.i%PAL.length]}">${esc(commName(c.i))}</button>`).join('');
+ if(rebuild||!box.children.length)box.innerHTML=cents.map(c=>`<button data-comm="${c.i}" style="color:${COMM[c.i].color||PAL[c.i%PAL.length]}">${esc(commName(c.i,mobile()))}</button>`).join('');
  const ratio=S.getCamera().ratio,show=ratio>.45;
  const placed=[];
  cents.map((c,j)=>[c,j]).sort((a,b)=>b[0].k-a[0].k).forEach(([c,j])=>{const el=box.children[j];const p=S.graphToViewport({x:c.x,y:c.y});el.style.left=p.x+'px';el.style.top=p.y+'px';
