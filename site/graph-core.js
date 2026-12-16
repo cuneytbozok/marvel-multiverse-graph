@@ -78,12 +78,12 @@
   /* Saga ve evren grupları: haritadaki renkler ve kümeler bunlardan gelir.
      Saga and universe groups used for map colors and clusters. */
   const GROUPS = [
-    { id: 'f1', short: 'Faz 1', short_en: 'Phase 1', name: 'Faz 1 · Sonsuzluk Destanı', name_en: 'Phase 1 · Infinity Saga', color: '#ff6b6b' },
-    { id: 'f2', short: 'Faz 2', short_en: 'Phase 2', name: 'Faz 2 · Sonsuzluk Destanı', name_en: 'Phase 2 · Infinity Saga', color: '#ff922b' },
-    { id: 'f3', short: 'Faz 3', short_en: 'Phase 3', name: 'Faz 3 · Sonsuzluk Destanı', name_en: 'Phase 3 · Infinity Saga', color: '#ffd43b' },
-    { id: 'f4', short: 'Faz 4', short_en: 'Phase 4', name: 'Faz 4 · Çoklu Evren Destanı', name_en: 'Phase 4 · Multiverse Saga', color: '#69db7c' },
-    { id: 'f5', short: 'Faz 5', short_en: 'Phase 5', name: 'Faz 5 · Çoklu Evren Destanı', name_en: 'Phase 5 · Multiverse Saga', color: '#3bc9db' },
-    { id: 'f6', short: 'Faz 6', short_en: 'Phase 6', name: 'Faz 6 · Çoklu Evren Destanı', name_en: 'Phase 6 · Multiverse Saga', color: '#4dabf7' },
+    { id: 'f1', short: 'Faz 1', short_en: 'Phase 1', name: 'Faz 1 · Infinity Saga', name_en: 'Phase 1 · Infinity Saga', color: '#ff6b6b' },
+    { id: 'f2', short: 'Faz 2', short_en: 'Phase 2', name: 'Faz 2 · Infinity Saga', name_en: 'Phase 2 · Infinity Saga', color: '#ff922b' },
+    { id: 'f3', short: 'Faz 3', short_en: 'Phase 3', name: 'Faz 3 · Infinity Saga', name_en: 'Phase 3 · Infinity Saga', color: '#ffd43b' },
+    { id: 'f4', short: 'Faz 4', short_en: 'Phase 4', name: 'Faz 4 · Multiverse Saga', name_en: 'Phase 4 · Multiverse Saga', color: '#69db7c' },
+    { id: 'f5', short: 'Faz 5', short_en: 'Phase 5', name: 'Faz 5 · Multiverse Saga', name_en: 'Phase 5 · Multiverse Saga', color: '#3bc9db' },
+    { id: 'f6', short: 'Faz 6', short_en: 'Phase 6', name: 'Faz 6 · Multiverse Saga', name_en: 'Phase 6 · Multiverse Saga', color: '#4dabf7' },
     { id: 'tv', short: 'Netflix ve ABC', short_en: 'Netflix & ABC', name: 'Netflix ve ABC dizileri', name_en: 'Netflix and ABC series', color: '#f783ac' },
     { id: 'fox', short: 'Fox ve Blade', short_en: 'Fox & Blade', name: 'Fox evrenleri ve Blade', name_en: 'Fox universes and Blade', color: '#da77f2' },
     { id: 'sony', short: 'Sony Spider-Man', short_en: 'Sony Spider-Man', name: 'Sony Spider-Man evrenleri', name_en: 'Sony Spider-Man universes', color: '#9775fa' },
