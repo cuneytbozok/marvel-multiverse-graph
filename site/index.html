@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marvel çoklu evren grafiği</title>
+<meta name="claude:search" content="Marvel filmleri ve dizilerindeki olayları, karakterleri, yapımları ve evrenleri birbirine bağlayan, koyu zeminli kuvvet yönelimli bir bilgi grafiği. Karakter, olay ya da yapım türüne göre aranır; düğüme dokununca bağlantıları, olaylar için onları doğuran ve onlardan doğan zincir vurgulanır; topluluklar renklerle ayrılır, iki düğüm arasındaki en kısa neden-sonuç yolu bulunur. Graphify benzeri ağ haritası, MCU çoklu evren haritası, knowledge graph.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0d0f1c;--side:#161a2c;--side2:#1d2238;--line:#2a3050;--ink:#e8eaf4;--mut:#9aa1bd;--dim:#6c7391;--up:#6fd3ff;--down:#ffb04a;--path:#ff5fd2;--acc:#f7d154}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow:hidden}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--up);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#app{display:grid;grid-template-columns:minmax(0,1fr) 380px;height:100%}
+#stage{position:relative;overflow:hidden;background:radial-gradient(ellipse at 45% 40%,#121530 0,#0b0c18 70%)}
+#cy{position:absolute;inset:0}
+#boot{position:absolute;inset:0;display:grid;place-items:center;color:var(--mut);font-size:15px;text-align:center;padding:20px}
+#title{position:absolute;left:14px;top:12px;display:flex;flex-direction:column;gap:2px;pointer-events:none}
+#title h1{margin:0;font-size:17px;font-weight:700;letter-spacing:-.01em}
+#title span{font-size:13px;color:var(--mut)}
+#kinds{position:absolute;left:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px;max-width:calc(100% - 80px)}
+#kinds button{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 11px;border-radius:999px;border:1px solid var(--line);background:#131729e6;color:var(--mut);font-size:13px}
+#kinds button[aria-pressed=true]{color:var(--ink);border-color:#4a5380}
+#kinds i{width:9px;height:9px;border-radius:50%;display:inline-block}
+#zoom{position:absolute;right:12px;bottom:12px;display:flex;flex-direction:column;gap:6px}
+#zoom button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:#131729e6;font-size:18px;font-weight:600}
+#modebar{position:absolute;left:50%;top:12px;transform:translateX(-50%);display:none;align-items:center;gap:8px;background:#131729f2;border:1px solid var(--line);border-radius:999px;padding:4px 4px 4px 14px;font-size:13px;white-space:nowrap;max-width:calc(100% - 24px)}
+#modebar.on{display:flex}
+#lang{position:absolute;right:12px;top:12px;display:inline-flex;background:#131729e6;border:1px solid var(--line);border-radius:999px;padding:3px}
+#lang button{border:0;background:none;color:var(--mut);font-weight:700;font-size:12.5px;min-height:32px;min-width:40px;border-radius:999px;padding:0 10px}
+#lang button[aria-pressed=true]{background:#2b3254;color:var(--ink)}
+#modebar span{overflow:hidden;text-overflow:ellipsis}
+#modebar button{border:0;background:var(--side2);border-radius:999px;min-height:30px;padding:0 12px;font-size:13px}
+</style>
+<div id="app">
+<main id="stage">
+<div id="cy" aria-label="Bilgi grafiği"></div>
+<div id="boot">Grafik yükleniyor…</div>
+<div id="title"><h1>Marvel çoklu evren grafiği</h1><span id="sub">MCU, Netflix, Fox ve Sony evrenleri</span></div>
+<div id="modebar"><span id="modetxt"></span><button id="clear">Temizle</button></div>
+<div id="kinds" role="group" aria-label="Düğüm türleri"></div>
+<div id="lang" role="group" aria-label="Dil / Language"><button data-lang="tr" aria-pressed="true">TR</button><button data-lang="en" aria-pressed="false">EN</button></div>
+<div id="zoom"><button id="zi" aria-label="Yakınlaştır">+</button><button id="zo" aria-label="Uzaklaştır">−</button><button id="zf" aria-label="Tümünü göster">⤢</button></div>
+</main>
+
+<style>
+#side{background:var(--side);border-left:1px solid var(--line);display:flex;flex-direction:column;height:100%;overflow:hidden}
+#grip{display:none}
+.sec{padding:14px 18px;border-bottom:1px solid var(--line)}
+.h{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--mut);margin:0 0 10px}
+#q{width:100%;min-height:42px;font-size:16px;background:var(--side2);border:1px solid var(--line);border-radius:9px;padding:0 12px}
+.ac{list-style:none;margin:6px 0 0;padding:0;max-height:260px;overflow:auto;overscroll-behavior:contain}
+.ac:empty{display:none}
+.ac li button{display:flex;gap:8px;align-items:center;width:100%;text-align:start;background:none;border:0;padding:8px 6px;border-radius:7px;min-height:40px}
+.ac li button:hover,.ac li button.act{background:var(--side2)}
+.ac .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ac small{color:var(--dim);margin-left:auto;font-size:12px;flex:none}
+.ac .gh{font-size:11.5px;font-weight:700;letter-spacing:.05em;color:var(--mut);padding:10px 6px 4px;text-transform:uppercase}
+.ac .none{color:var(--mut);font-size:13px;padding:6px}
+#qk{margin-top:8px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+#qk button{flex:none;min-height:32px;font-size:12.5px}
+.combo{position:relative}
+.combo input{width:100%;padding-right:40px}
+.combo .x{position:absolute;right:6px;top:6px;width:30px;height:30px;border:0;border-radius:7px;background:none;color:var(--mut);font-size:16px}
+#scroll{flex:1;overflow:auto;overscroll-behavior:contain}
+#info h2{font-size:19px;margin:0 0 6px;line-height:1.25}
+.kv{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 10px;font-size:14px;margin:8px 0}
+.kv dt{color:var(--mut)}.kv dd{margin:0}
+.desc{margin:8px 0;color:#d3d7e8}
+.sub{font-size:13px;font-weight:600;color:var(--mut);margin:16px 0 6px}
+ul.nb{list-style:none;margin:0;padding:0}
+ul.nb li{display:flex;gap:9px;padding:6px 0;align-items:flex-start}
+ul.nb li i{flex:none;width:3px;align-self:stretch;border-radius:2px;min-height:20px}
+.lk{background:none;border:0;padding:0;text-align:start;color:var(--ink);font-weight:500;min-height:24px}
+.lk:hover{text-decoration:underline}
+.r{display:block;color:var(--mut);font-size:13px}
+.ev{font-size:11px;border-radius:4px;padding:1px 5px;margin-left:5px;vertical-align:1px}
+.ev.explicit{background:#2fd17a22;color:#7ee6a8}.ev.inferred{background:#ffb04a22;color:#ffcf8a}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{min-height:34px;padding:0 11px;border-radius:999px;border:1px solid var(--line);background:var(--side2);font-size:13px;color:var(--ink)}
+.chips button[aria-pressed=true]{border-color:var(--up);color:var(--up)}
+.seg{display:inline-flex;background:var(--side2);border:1px solid var(--line);border-radius:9px;padding:2px;margin-top:6px}
+.seg button{border:0;background:none;padding:6px 11px;border-radius:7px;color:var(--mut);font-size:13px;min-height:32px}
+.seg button[aria-pressed=true]{background:#2b3254;color:var(--ink)}
+#comms{list-style:none;margin:0;padding:0}
+#comms button{display:flex;align-items:center;gap:9px;width:100%;background:none;border:0;padding:6px 4px;border-radius:7px;text-align:start;min-height:34px;font-size:14px}
+#comms button:hover{background:var(--side2)}
+#comms i{width:10px;height:10px;border-radius:50%;flex:none}
+#comms small{margin-left:auto;color:var(--dim)}
+.pf{display:grid;gap:8px}
+.pf input{min-height:40px;font-size:16px;background:var(--side2);border:1px solid var(--line);border-radius:9px;padding:0 10px}
+.go{min-height:40px;border:0;border-radius:9px;background:var(--path);color:#200b1c;font-weight:700}
+ol.steps{list-style:none;margin:10px 0 0;padding:0}
+ol.steps li{position:relative;padding:0 0 12px 20px}
+ol.steps li::before{content:"";position:absolute;left:3px;top:8px;width:8px;height:8px;border-radius:50%;background:var(--path)}
+ol.steps li::after{content:"";position:absolute;left:6.5px;top:19px;bottom:0;width:1px;background:#ff5fd266}
+ol.steps li:last-child::after{display:none}
+#foot{padding:10px 18px;border-top:1px solid var(--line);font-size:12px;color:var(--dim);display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between}
+#foot button{background:none;border:0;color:var(--mut);text-decoration:underline;font-size:12px;padding:0;min-height:24px}
+@media(max-width:820px){
+ #app{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+ #side{border-left:0;border-top:1px solid var(--line);height:46vh;transition:height .2s}
+ #side.big{height:84vh}#side.small{height:120px}
+ #grip{display:flex;justify-content:center;align-items:center;gap:8px;min-height:30px;border:0;background:none;color:var(--mut);font-size:12px;width:100%}
+ #grip::before{content:"";width:38px;height:4px;border-radius:2px;background:#3a4166}
+ #title h1{font-size:15px}#title span{display:none}
+ #kinds{bottom:8px;flex-wrap:nowrap;overflow-x:auto;max-width:calc(100% - 64px);scrollbar-width:none}
+ #kinds button{flex:none;min-height:32px;padding:0 9px;font-size:12px}#kinds small{display:none}
+ #zi,#zo{display:none}
+ #modebar{top:50px;max-width:calc(100% - 24px)}
+}
+</style>
+<aside id="side">
+<button id="grip"></button>
+<div class="sec">
+<div class="combo"><input id="q" autocomplete="off" autocorrect="off" spellcheck="false" aria-controls="qres"><ul id="qres" class="ac" role="listbox"></ul></div>
+<div class="chips" id="qk" role="group"></div>
+</div>
+<div id="scroll">
+<div class="sec" id="info"></div>
+<div class="sec">
+<p class="h" id="path-h"></p>
+<div class="chips" id="pk" role="group" style="flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-bottom:8px"></div>
+<div class="pf">
+<div class="combo"><input id="pa" autocomplete="off" autocorrect="off" spellcheck="false"><button class="x" data-clr="pa">×</button><ul id="pa-l" class="ac" role="listbox"></ul></div>
+<div class="combo"><input id="pb" autocomplete="off" autocorrect="off" spellcheck="false"><button class="x" data-clr="pb">×</button><ul id="pb-l" class="ac" role="listbox"></ul></div>
+<button class="go" id="pgo"></button>
+</div>
+<div id="pres"></div>
+</div>
+<div class="sec">
+<p class="h" id="comms-h"></p>
+<ul id="comms"></ul>
+</div>
+</div>
+<div id="foot"><span id="stats"></span><button id="about"></button></div>
+</aside>
+</div>
+
+<style>
+dialog{max-width:560px;width:calc(100% - 32px);background:var(--side);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:22px}
+dialog::backdrop{background:#000a}
+dialog h2{margin:0 0 10px;font-size:20px}
+dialog p,dialog li{color:#d3d7e8;font-size:14px}
+dialog button{min-height:40px;border-radius:9px;border:1px solid var(--line);background:var(--side2);padding:0 16px;margin-top:6px}
+</style>
+<dialog id="dlg"><div id="dlg-body"></div><form method="dialog"><button id="dlg-close"></button></form></dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/graphology@0.26.0/dist/graphology.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sigma@3.0.2/dist/sigma.min.js"></script>
+<script src="graph-core.js?v=3"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ı/g,'i');
+const PAL=['#ff6b6b','#4dabf7','#ffd43b','#69db7c','#da77f2','#ff922b','#3bc9db','#f783ac','#a9e34b','#9775fa','#ffa8a8','#74c0fc','#fcc419','#63e6be','#e599f7','#ffc078','#66d9e8','#d0bfff','#c0eb75','#ff8787'];
+
+/* ---------- DİL / LANGUAGE ---------- */
+const UI={
+ tr:{title:'Marvel çoklu evren grafiği',doc:'Marvel çoklu evren grafiği',sub:(p,u,d)=>`${p} yapım · ${u} evren · güncelleme ${d}`,boot:'Grafik yükleniyor…',bootPack:(i,n)=>`Veri paketi ${i}/${n} yükleniyor…`,bootFail:'Grafik yüklenemedi. Sayfayı yenilemeyi dene.',
+  kinds:{event:'Olay',character:'Karakter',production:'Yapım',universe:'Evren',org:'Kurum',yer:'Yer',nesne:'Nesne'},
+  qk:{all:'Tümü',character:'Karakter',event:'Olay',production:'Yapım',universe:'Evren',ent:'Kurum · yer · nesne'},
+  groups:{character:'Karakterler',event:'Olaylar',production:'Yapımlar',universe:'Evrenler',ent:'Kurum · yer · nesne'},
+  q:'Karakter, olay, yapım ara…',qAria:'Düğüm ara',qkAria:'Arama türü',pkAria:'Listede gösterilecek tür',kindsAria:'Düğüm türleri',graphAria:'Bilgi grafiği',
+  info:'DÜĞÜM BİLGİSİ',welcome:'Bir düğüme dokun ya da ara. Olaylarda onu doğuran ve ondan doğan zincir yanar.',start:'Başlangıç noktaları',
+  pre:['Şıklatma\'yı ne doğurdu?','Çoklu evren nasıl açıldı?','Peter neden yalnız?','Doomsday\'e uzanan iplikler','Wanda\'nın yolu','Sokovia\'nın uzun gölgesi','Fox evreni MCU\'ya nasıl bağlandı?'],
+  kv:{type:'Tür',comm:'Topluluk',time:'Zaman',uni:'Evren',src:'Kaynak',deg:'Bağlantı',fmt:'Biçim',per:'Dönem'},
+  modes:{up:'Öncesi',both:'İkisi',down:'Sonrası'},chainAria:'Zincir yönü',
+  causedBy:'Doğuranlar',causes:'Doğurdukları',noneBefore:'Bu grafikte daha eski bir neden yok.',noneAfter:'Henüz sonraki bir olaya bağlanmıyor.',
+  chars:'Karakterler',ents:'Kurum, yer, nesne',events:'Olaylar',others:'Diğer komşular',explicit:'ekranda',inferred:'çıkarım',
+  rel:{trig:'neden-sonuç',role:'rol',in:'yapımda',ent:'ilgili',uni:'evren',rel:'ilişki'},
+  mSel:(n,u,d)=>`${n} · ${u} öncesi, ${d} sonrası`,mNode:(n,d)=>`${n} · ${d} bağlantı`,mComm:(c,n)=>`Topluluk: ${c} · ${n} düğüm`,mPath:(a,b,n)=>`${a} → ${b} · ${n} adım`,clear:'Temizle',
+  path:'A\'DAN B\'YE YOL',pa:'Başlangıç: yaz ya da seç',pb:'Hedef: yaz ya da seç',paAria:'Başlangıç düğümü',pbAria:'Hedef düğüm',clrA:'Başlangıcı temizle',clrB:'Hedefi temizle',go:'Zinciri bul',
+  pickBoth:'İki ucu da açılan listeden seç.',rev:'Bu yönde zincir yok; ters yönde bağlılar (hedef başlangıca yol açmış).',indirect:'Doğrudan neden-sonuç zinciri yok; karakter, kurum ya da nesne üzerinden bağlanıyorlar.',notFound:'Bağlantı bulunamadı.',none:'Sonuç yok',
+  comms:'TOPLULUKLAR',stats:(n,e,c,t,i)=>`${n} düğüm · ${e} kenar · ${c} topluluk · ${t} neden-sonuç (${i} çıkarım)`,about:'Nasıl büyür?',close:'Kapat',grip:'Paneli büyüt veya küçült',
+  zi:'Yakınlaştır',zo:'Uzaklaştır',zf:'Tümünü göster',
+  dlg:`<h2>Grafik nasıl büyür?</h2><p>Her yapım grubu ayrı bir veri paketi. Yeni bir film ya da dizi çıktığında yeni bir paket ekleniyor, yerleşim yeniden hesaplanıyor; arayüz ve veri modeli aynı kalıyor.</p><ul><li><b>Düğümler:</b> olay, karakter, yapım, evren, kurum, yer, nesne.</li><li><b>Bağlar:</b> neden-sonuç oku (olay → olay, gerekçesiyle), rol (karakter → olay), yapımda, evren, ilişki.</li><li><b>Kanıt:</b> "ekranda" bağlar filmde açıkça gösterilir; "çıkarım" bağlar olay akışından çıkarılır.</li><li><b>Renkler:</b> topluluklar, bağların yoğunluğundan otomatik bulunur.</li><li><b>Kapsam:</b> MCU film ve dizileri ayrıntılı. Fox, Sony ve Netflix yapımları kendi evrenlerinde temel olaylarıyla ve çoklu evren geçişleriyle yer alıyor. Avengers: Doomsday ve Secret Wars "yakında" düğümleri olarak bekliyor.</li></ul><p>Olay özetleri özgün olarak yazılmıştır; yapım bilgileri 16 Aralık 2026 itibarıyla günceldir. Marvel ile bağlantılı değildir.</p>`},
+ en:{title:'Marvel multiverse graph',doc:'Marvel multiverse graph',sub:(p,u,d)=>`${p} titles · ${u} universes · updated ${d}`,boot:'Loading graph…',bootPack:(i,n)=>`Loading data pack ${i}/${n}…`,bootFail:'The graph could not load. Try refreshing the page.',
+  kinds:{event:'Event',character:'Character',production:'Title',universe:'Universe',org:'Organization',yer:'Place',nesne:'Object'},
+  qk:{all:'All',character:'Character',event:'Event',production:'Title',universe:'Universe',ent:'Org · place · object'},
+  groups:{character:'Characters',event:'Events',production:'Titles',universe:'Universes',ent:'Org · place · object'},
+  q:'Search characters, events, titles…',qAria:'Search nodes',qkAria:'Search type',pkAria:'Type shown in the list',kindsAria:'Node types',graphAria:'Knowledge graph',
+  info:'NODE INFO',welcome:'Tap or search a node. For events, the chain that led to it and the chain it caused light up.',start:'Starting points',
+  pre:['What led to the Snap?','How did the multiverse open?','Why is Peter alone?','Threads leading to Doomsday','Wanda\'s path','The long shadow of Sokovia','How did Fox\'s universe connect to the MCU?'],
+  kv:{type:'Type',comm:'Community',time:'When',uni:'Universe',src:'Source',deg:'Degree',fmt:'Format',per:'Period'},
+  modes:{up:'Before',both:'Both',down:'After'},chainAria:'Chain direction',
+  causedBy:'Caused by',causes:'Led to',noneBefore:'No earlier cause in this graph.',noneAfter:'Not linked to a later event yet.',
+  chars:'Characters',ents:'Organizations, places, objects',events:'Events',others:'Other neighbors',explicit:'on screen',inferred:'inferred',
+  rel:{trig:'cause and effect',role:'role',in:'appears in',ent:'related',uni:'universe',rel:'relation'},
+  mSel:(n,u,d)=>`${n} · ${u} before, ${d} after`,mNode:(n,d)=>`${n} · ${d} links`,mComm:(c,n)=>`Community: ${c} · ${n} nodes`,mPath:(a,b,n)=>`${a} → ${b} · ${n} steps`,clear:'Clear',
+  path:'FROM A TO B',pa:'Start: type or pick',pb:'Target: type or pick',paAria:'Start node',pbAria:'Target node',clrA:'Clear start',clrB:'Clear target',go:'Find the chain',
+  pickBoth:'Pick both ends from the dropdown.',rev:'No chain in this direction; they connect the other way (the target led to the start).',indirect:'No direct cause-and-effect chain; they connect through characters, organizations or objects.',notFound:'No connection found.',none:'No results',
+  comms:'COMMUNITIES',stats:(n,e,c,t,i)=>`${n} nodes · ${e} edges · ${c} communities · ${t} cause-and-effect (${i} inferred)`,about:'How does it grow?',close:'Close',grip:'Expand or shrink the panel',
+  zi:'Zoom in',zo:'Zoom out',zf:'Show all',
+  dlg:`<h2>How does the graph grow?</h2><p>Each group of titles is its own data pack. When a new film or series comes out, a new pack is added and the layout is recomputed; the interface and the data model stay the same.</p><ul><li><b>Nodes:</b> event, character, title, universe, organization, place, object.</li><li><b>Edges:</b> cause-and-effect arrow (event → event, with its reason), role (character → event), appears in, universe, relation.</li><li><b>Evidence:</b> "on screen" links are shown explicitly in the film; "inferred" links are drawn from the flow of events.</li><li><b>Colors:</b> communities are found automatically from how densely nodes connect.</li><li><b>Scope:</b> MCU films and series in detail. Fox, Sony and Netflix titles appear in their own universes with key events and multiverse crossovers. Avengers: Doomsday and Secret Wars wait as "upcoming" nodes.</li></ul><p>Event summaries are written originally; release information is current as of December 16, 2026. Not affiliated with Marvel.</p>`}
+};
+const RELEN={'Dora Milaje generali':'Dora Milaje general','Yüce Büyücü':'Sorcerer Supreme','ajan':'agent','analist':'analyst','bilim insanı':'scientist','büyücü':'sorcerer','direktör':'director','general':'general','gizli lider':'secret leader','gözcü':'watcher','kaptan':'captain','komutan':'commander','kral':'king','kurucu':'founder','lider':'leader','prens':'prince','prenses, sonra Black Panther':'princess, later Black Panther','stajyer':'intern','varyant':'variant','yargıç':'judge','zorla Kış Askeri':'Winter Soldier (forced)','Önder Celestial':'Prime Celestial','üye':'member'};
+const PKIND={film:'film',dizi:'series','özel':'special','yakında':'upcoming'};
+let lang=(()=>{const h=location.hash.slice(1);if(h==='en'||h==='tr')return h;try{const v=localStorage.getItem('mcu-lang');if(v)return v}catch(e){}return (navigator.language||'').toLowerCase().startsWith('tr')?'tr':'en'})();
+let EN=null;
+const t=k=>UI[lang][k];
+const isEN=()=>lang==='en'&&EN;
+function whenL(w){if(!isEN())return w;let s=String(w).replace(/'(lar|ler)\b/g,'s');s=s.replace(/^-(\d+)…(\d+)$/,'$1 BC–$2').replace(/^-(\d+)$/,'$1 BC');return s}
+function phaseL(p){return isEN()?p.replace(/^Faz /,'Phase ').replace('Animasyon','Animation'):p}
+function nodeLabel(n){const a=G.getNodeAttributes(n);if(!isEN())return a.tr;const k=a.kind;
+ const v=k==='event'?EN.events[n]&&EN.events[n][0]:k==='character'?EN.characters[n]&&EN.characters[n][0]:k==='production'?EN.productions[n]:EN.entities[n]&&EN.entities[n][0];return v||a.tr}
+function descL(n){const k=G.getNodeAttribute(n,'kind');if(isEN()){const v=k==='event'?EN.events[n]:k==='character'?EN.characters[n]:EN.entities[n];if(v&&v[1])return v[1]}
+ const s=k==='event'?D.events[n]:k==='character'?D.characters[n]:k==='production'?D.productions[n]:k==='universe'?D.universes[n]:D.entities[n];return s&&s.desc}
+const roleL=(e,c,r)=>isEN()&&EN.roles[e+'@'+c]||r;
+const reasonL=tr=>isEN()&&EN.triggers[tr.from+'>'+tr.to]||tr.reason;
+const relL=l=>isEN()&&RELEN[l]||l;
+const commName=c=>c>=0&&COMM[c]?(lang==='en'&&COMM[c].name_en||COMM[c].name):'—';
+
+const sizes=['','big','small'];let si=0;
+let D,G,S,L,COMM=[],state={sel:null,set:null,mode:'both',path:null,comm:null,hidden:new Set()},nameToId={},pathShown=false;
+
+async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(u+' '+r.status);return r.json()}
+async function boot(){
+ applyStatic();
+ try{
+  if(!window.graphology||!window.Sigma)throw new Error('lib');
+  const man=await getJSON('data/manifest.json');
+  const packs=[];
+  for(let i=0;i<man.packs.length;i++){$('#boot').textContent=t('bootPack')(i+1,man.packs.length);packs.push(await getJSON('data/packs/'+man.packs[i]))}
+  L=await getJSON('data/layout.json').catch(()=>({pos:{},communities:[]}));
+  EN=await getJSON('data/i18n/en.json').catch(()=>null);
+  D=MCUCore.merge(packs);
+  G=MCUCore.build(graphology.Graph,D);
+  G.forEachNode((n,a)=>{a.tr=a.label});
+  COMM=L.communities||[];
+  place();
+  draw();
+  $('#boot').remove();
+ }catch(e){$('#boot').textContent=t('bootFail');console.error(e)}
+}
+function place(){
+ const P=L.pos||{};let miss=[];
+ G.forEachNode((n,a)=>{const p=P[n];if(p){a.x=p[0];a.y=p[1];a.comm=p[2]}else miss.push(n)});
+ for(let pass=0;pass<3&&miss.length;pass++){miss=miss.filter(n=>{const nb=G.neighbors(n).filter(m=>G.getNodeAttribute(m,'x')!==undefined);if(!nb.length)return true;const a=G.getNodeAttributes(n);a.x=nb.reduce((s,m)=>s+G.getNodeAttribute(m,'x'),0)/nb.length+(Math.random()-.5)*40;a.y=nb.reduce((s,m)=>s+G.getNodeAttribute(m,'y'),0)/nb.length+(Math.random()-.5)*40;a.comm=G.getNodeAttribute(nb[0],'comm');return false})}
+ miss.forEach((n,i)=>{const a=G.getNodeAttributes(n);a.x=Math.cos(i)*900;a.y=Math.sin(i)*900;a.comm=-1});
+ G.forEachNode((n,a)=>{
+  const d=G.degree(n),mul={production:1.25,universe:1.6,event:.9}[a.kind]||1;
+  a.size=(2+Math.sqrt(d)*1.35)*mul;
+  a.color=a.comm>=0?PAL[a.comm%PAL.length]:'#8a90a8';
+  a.base=a.color;
+ });
+ G.forEachEdge((k,a,s)=>{const c=G.getNodeAttribute(s,'base');a.type=a.rel==='trig'?'arrow':'line';a.size=a.rel==='trig'?1.1:.5;a.color=a.rel==='trig'?hexA(c,.5):hexA(c,.16)});
+}
+function hexA(h,a){const n=parseInt(h.slice(1),16);return`rgba(${n>>16&255},${n>>8&255},${n&255},${a})`}
+function drawLabel(ctx,d){if(!d.label)return;const s=Math.max(11,Math.min(15,d.size*.9+6));ctx.font=`${d.highlighted?600:500} ${s}px Inter, sans-serif`;ctx.fillStyle='#e3e6f3';ctx.fillText(d.label,d.x+d.size+4,d.y+s/3)}
+function drawHover(ctx,d){const s=13;ctx.font=`600 ${s}px Inter, sans-serif`;const w=ctx.measureText(d.label||'').width;const x=d.x+d.size+4,y=d.y;ctx.fillStyle='#0d0f1ce6';ctx.strokeStyle='#4a5380';ctx.lineWidth=1;ctx.beginPath();ctx.roundRect(x-5,y-s/2-6,w+10,s+12,6);ctx.fill();ctx.stroke();ctx.fillStyle='#fff';ctx.fillText(d.label||'',x,y+s/3);ctx.beginPath();ctx.arc(d.x,d.y,d.size+2,0,Math.PI*2);ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.stroke()}
+
+function draw(){
+ S=new Sigma(G,$('#cy'),{
+  renderEdgeLabels:false,defaultEdgeType:'line',labelRenderedSizeThreshold:9,labelDensity:.6,labelGridCellSize:90,zIndex:true,
+  defaultDrawNodeLabel:drawLabel,defaultDrawNodeHover:drawHover,minCameraRatio:.03,maxCameraRatio:3,hideEdgesOnMove:false,
+  nodeReducer:(n,a)=>{
+   const r={...a};
+   if(state.hidden.has(a.kind)&&!(state.set&&state.set.has(n))){r.hidden=true;return r}
+   if(state.set){
+    if(!state.set.has(n)){r.color='#262a40';r.label='';r.zIndex=0}
+    else{r.zIndex=2;r.forceLabel=state.set.size<70;
+     if(state.cls){const c=state.cls.get(n);if(c==='up')r.color='#6fd3ff';else if(c==='down')r.color='#ffb04a';else if(c==='path')r.color='#ff5fd2'}
+     if(n===state.sel){r.highlighted=true;r.size=a.size*1.5;r.forceLabel=true}}
+   }
+   return r},
+  edgeReducer:(k,a)=>{
+   const r={...a};const [s,tt]=G.extremities(k);
+   if(state.hidden.has(G.getNodeAttribute(s,'kind'))||state.hidden.has(G.getNodeAttribute(tt,'kind'))){if(!(state.set&&state.set.has(s)&&state.set.has(tt))){r.hidden=true;return r}}
+   if(state.set){
+    if(state.ecls){const c=state.ecls.get(k);if(!c){r.hidden=true;return r}r.color=c==='up'?'#6fd3ff':c==='down'?'#ffb04a':c==='path'?'#ff5fd2':'rgba(220,225,245,.55)';r.size=c==='near'?.8:2.2;r.zIndex=2;return r}
+    if(!(state.set.has(s)&&state.set.has(tt))){r.hidden=true}else{r.size=a.rel==='trig'?1.8:.9;r.color=a.rel==='trig'?'rgba(255,255,255,.7)':'rgba(220,225,245,.35)'}
+   }
+   return r}
+ });
+ S.on('clickNode',({node})=>select(node,{fly:false}));
+ S.on('clickStage',()=>{if(state.sel||state.path||state.comm)clear()});
+ S.on('enterNode',()=>{$('#cy').style.cursor='pointer'});S.on('leaveNode',()=>{$('#cy').style.cursor=''});
+ setEnd('pa','cafa.tesseract');setEnd('pb','iw.snap');
+ applyLang();
+}
+const kindDot=k=>({event:'#e8eaf4',character:'#4dabf7',production:'#ffd43b',universe:'#da77f2',org:'#69db7c',yer:'#ff922b',nesne:'#3bc9db'})[k];
+const countKind=k=>G.filterNodes((n,a)=>a.kind===k).length;
+
+/* Arayüzü seçili dile göre yeniden yazar / re-renders UI for the current language */
+function applyStatic(){
+ document.documentElement.lang=lang;document.title=t('doc');
+ $('#title h1').textContent=t('title');if($('#boot'))$('#boot').textContent=t('boot');
+ $('#cy').setAttribute('aria-label',t('graphAria'));$('#kinds').setAttribute('aria-label',t('kindsAria'));
+ $('#q').placeholder=t('q');$('#q').setAttribute('aria-label',t('qAria'));$('#qk').setAttribute('aria-label',t('qkAria'));$('#pk').setAttribute('aria-label',t('pkAria'));
+ $('#pa').placeholder=t('pa');$('#pb').placeholder=t('pb');$('#pa').setAttribute('aria-label',t('paAria'));$('#pb').setAttribute('aria-label',t('pbAria'));
+ document.querySelector('[data-clr=pa]').setAttribute('aria-label',t('clrA'));document.querySelector('[data-clr=pb]').setAttribute('aria-label',t('clrB'));
+ $('#pgo').textContent=t('go');$('#path-h').textContent=t('path');$('#comms-h').textContent=t('comms');$('#about').textContent=t('about');$('#clear').textContent=t('clear');
+ $('#grip').setAttribute('aria-label',t('grip'));$('#zi').setAttribute('aria-label',t('zi'));$('#zo').setAttribute('aria-label',t('zo'));$('#zf').setAttribute('aria-label',t('zf'));
+ $('#dlg-body').innerHTML=t('dlg');$('#dlg-close').textContent=t('close');
+ document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
+ const QK=t('qk');
+ $('#qk').innerHTML=Object.keys(QK).map(k=>`<button type="button" data-qk="${k}" aria-pressed="${k===qk}">${QK[k]}</button>`).join('');
+ $('#pk').innerHTML=Object.keys(QK).map(k=>`<button type="button" data-pk="${k}" aria-pressed="${k===pk}" style="flex:none;min-height:32px;font-size:12.5px">${QK[k]}</button>`).join('');
+}
+function applyLang(){
+ applyStatic();
+ if(!G)return;
+ G.forEachNode(n=>G.setNodeAttribute(n,'label',nodeLabel(n)));
+ nameToId={};G.forEachNode((n,a)=>{for(const l of [a.label,a.tr]){const k=norm(l);if(!(k in nameToId))nameToId[k]=n}});
+ const KL=t('kinds');
+ $('#kinds').innerHTML=Object.keys(KL).map(k=>`<button data-k="${k}" aria-pressed="${!state.hidden.has(k)}"><i style="background:${kindDot(k)}"></i>${KL[k]} <small style="color:var(--dim)">${countKind(k)}</small></button>`).join('');
+ $('#comms').innerHTML=COMM.map((c,i)=>`<li><button data-c="${i}"><i style="background:${PAL[i%PAL.length]}"></i><span>${esc(commName(i))}</span><small>${c.size}</small></button></li>`).join('');
+ const nTrig=D.triggers.length,nInf=D.triggers.filter(x=>x.evidence==='inferred').length;
+ $('#stats').textContent=t('stats')(G.order,G.size,COMM.length,nTrig,nInf);
+ $('#sub').textContent=t('sub')(Object.keys(D.productions).length,Object.keys(D.universes).length,L.built||'');
+ for(const k of ['pa','pb']){const i=$('#'+k);if(i.dataset.id)i.value=nm(i.dataset.id)}
+ if(state.sel)select(state.sel,{fly:'no'});else if(pathShown)findPath(true);else if(state.comm!=null)focusComm(state.comm,true);else{welcome();mode('')}
+ S.refresh();
+}
+function setLang(l){if(l===lang)return;lang=l;try{localStorage.setItem('mcu-lang',l)}catch(e){}applyLang()}
+
+/* ---------- PANEL ---------- */
+const PRE=[['iw.snap','up'],['loki1.hwr','down'],['bnd.alone','up'],['doomsday.setup','up'],['wanda'],['aou.battle','down'],['dw.anchor','both']];
+function welcome(){
+ $('#info').innerHTML=`<p class="h">${t('info')}</p><p class="desc">${t('welcome')}</p><p class="sub">${t('start')}</p><div class="chips">${PRE.map((p,i)=>`<button data-p="${i}">${esc(t('pre')[i])}</button>`).join('')}</div>`;
+}
+const nm=n=>G.hasNode(n)?G.getNodeAttribute(n,'label'):n;
+const col=n=>G.hasNode(n)?G.getNodeAttribute(n,'base'):'#888';
+const lk=n=>`<button class="lk" data-go="${esc(n)}">${esc(nm(n))}</button>`;
+const li=(n,extra='')=>`<li><i style="background:${col(n)}"></i><div>${lk(n)}${extra}</div></li>`;
+function info(n){
+ const a=G.getNodeAttributes(n),KV=t('kv'),KL=t('kinds');
+ let h=`<p class="h">${t('info')}</p><h2>${esc(a.label)}</h2><dl class="kv"><dt>${KV.type}</dt><dd>${KL[a.kind]||a.kind}</dd><dt>${KV.comm}</dt><dd><span style="color:${a.base}">●</span> ${esc(commName(a.comm))}</dd>`;
+ if(a.kind==='event'){const e=D.events[n];
+  const uni=e.universe||(D.productions[e.productions[0]]||{}).universe;
+  h+=`<dt>${KV.time}</dt><dd>${esc(whenL(e.when))}</dd><dt>${KV.uni}</dt><dd>${uni?lk(uni):'—'}</dd><dt>${KV.src}</dt><dd>${e.productions.map(lk).join(', ')}</dd><dt>${KV.deg}</dt><dd>${G.degree(n)}</dd></dl><p class="desc">${esc(descL(n))}</p>
+  <div class="seg" role="group" aria-label="${t('chainAria')}">${['up','both','down'].map(m=>`<button data-m="${m}" aria-pressed="${state.mode===m}">${t('modes')[m]}</button>`).join('')}</div>`;
+  const ins=D.triggers.filter(x=>x.to===n),outs=D.triggers.filter(x=>x.from===n);
+  const tl=(x,o)=>li(o,`<span class="ev ${x.evidence}">${x.evidence==='explicit'?t('explicit'):t('inferred')}</span><span class="r">${esc(reasonL(x))}</span>`);
+  h+=`<p class="sub" style="color:var(--up)">${t('causedBy')} (${ins.length})</p><ul class="nb">${ins.map(x=>tl(x,x.from)).join('')||`<li class="r">${t('noneBefore')}</li>`}</ul>`;
+  h+=`<p class="sub" style="color:var(--down)">${t('causes')} (${outs.length})</p><ul class="nb">${outs.map(x=>tl(x,x.to)).join('')||`<li class="r">${t('noneAfter')}</li>`}</ul>`;
+  if(e.chars.length)h+=`<p class="sub">${t('chars')} (${e.chars.length})</p><ul class="nb">${e.chars.map(([c,r])=>{const rr=roleL(n,c,r);return li(c,rr?`<span class="r">${esc(rr)}</span>`:'')}).join('')}</ul>`;
+  if(e.ents.length)h+=`<p class="sub">${t('ents')}</p><ul class="nb">${e.ents.map(o=>li(o)).join('')}</ul>`;
+ }else{
+  const src=a.kind==='character'?D.characters[n]:a.kind==='production'?D.productions[n]:a.kind==='universe'?D.universes[n]:D.entities[n];
+  if(a.kind==='character')h+=`<dt>${KV.uni}</dt><dd>${lk(src.universe)}</dd>`;
+  if(a.kind==='production')h+=`<dt>${KV.fmt}</dt><dd>${esc(isEN()?PKIND[src.kind]||src.kind:src.kind)} · ${esc(src.year)}</dd><dt>${KV.per}</dt><dd>${esc(phaseL(src.phase))}</dd><dt>${KV.uni}</dt><dd>${lk(src.universe)}</dd>`;
+  h+=`<dt>${KV.deg}</dt><dd>${G.degree(n)}</dd></dl>`;
+  const d=descL(n);if(d)h+=`<p class="desc">${esc(d)}</p>`;
+  const evs=G.neighbors(n).filter(m=>G.getNodeAttribute(m,'kind')==='event').sort((x,y)=>D.events[x].seq-D.events[y].seq);
+  if(evs.length){h+=`<p class="sub">${t('events')} (${evs.length})</p><ul class="nb">${evs.map(m=>{const e=D.events[m];const c=e.chars.find(c=>c[0]===n);const role=c?roleL(m,n,c[1]):'';return li(m,`<span class="r">${esc(whenL(e.when))}${role?' · '+esc(role):''}</span>`)}).join('')}</ul>`}
+  const rest=G.neighbors(n).filter(m=>G.getNodeAttribute(m,'kind')!=='event');
+  if(rest.length){h+=`<p class="sub">${t('others')} (${rest.length})</p><ul class="nb">${rest.map(m=>{const k=G.edge(n,m)||G.edge(m,n);const at=G.getEdgeAttributes(k);return li(m,`<span class="r">${esc(at.label?relL(at.label):t('rel')[at.rel]||'')}</span>`)}).join('')}</ul>`}
+ }
+ $('#info').innerHTML=h;
+}
+
+/* ---------- SEÇİM / VURGU ---------- */
+function select(n,o={}){
+ if(!G.hasNode(n))return;
+ state.sel=n;state.path=null;state.comm=null;pathShown=false;if(o.mode)state.mode=o.mode;
+ const kind=G.getNodeAttribute(n,'kind');
+ state.cls=null;state.ecls=null;
+ if(kind==='event'){
+  const up=state.mode!=='down'?MCUCore.chain(D,n,'up'):new Set(),dn=state.mode!=='up'?MCUCore.chain(D,n,'down'):new Set();
+  state.cls=new Map();up.forEach(x=>state.cls.set(x,'up'));dn.forEach(x=>state.cls.set(x,'down'));
+  state.ecls=new Map();
+  G.forEachEdge((k,a,s,tt)=>{if(a.rel!=='trig')return;if(up.has(s)&&(up.has(tt)||tt===n))state.ecls.set(k,'up');else if(dn.has(tt)&&(dn.has(s)||s===n))state.ecls.set(k,'down')});
+  const set=new Set([n,...up,...dn]);
+  G.forEachNeighbor(n,m=>{if(G.getNodeAttribute(m,'kind')!=='event'){set.add(m);const k=G.edge(n,m)||G.edge(m,n);state.ecls.set(k,'near')}});
+  state.set=set;
+  mode(t('mSel')(nm(n),up.size,dn.size));
+ }else{
+  state.set=new Set([n,...G.neighbors(n)]);
+  mode(t('mNode')(nm(n),G.degree(n)));
+ }
+ info(n);if(o.fly!=='no')$('#scroll').scrollTop=0;S.refresh();if(o.fly!=='no')fly(o.fly===false?[n]:[...state.set]);
+}
+function fly(ids){
+ if(!S||!ids.length)return;
+ const pts=ids.map(i=>S.getNodeDisplayData(i)).filter(Boolean);if(!pts.length)return;
+ let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;pts.forEach(p=>{x0=Math.min(x0,p.x);y0=Math.min(y0,p.y);x1=Math.max(x1,p.x);y1=Math.max(y1,p.y)});
+ const ratio=pts.length===1?Math.min(S.getCamera().ratio,.35):Math.max(.06,Math.min(1.2,Math.max(x1-x0,y1-y0)*1.35));
+ S.getCamera().animate({x:(x0+x1)/2,y:(y0+y1)/2,ratio},{duration:450});
+}
+function mode(x){$('#modetxt').textContent=x;$('#modebar').classList.toggle('on',!!x)}
+function clear(){state.sel=state.set=state.cls=state.ecls=state.path=state.comm=null;pathShown=false;mode('');welcome();S.refresh()}
+function focusComm(c,keep){
+ state.sel=null;state.comm=c;state.cls=null;state.ecls=null;pathShown=false;
+ state.set=new Set(G.filterNodes((n,a)=>a.comm===c));
+ mode(t('mComm')(commName(c),state.set.size));if(!keep)welcome();S.refresh();if(!keep)fly([...state.set]);
+}
+function findPath(keep){
+ const a=endId('pa'),b=endId('pb');
+ const out=$('#pres');
+ if(!a||!b){out.innerHTML=`<p class="r" style="margin-top:8px">${t('pickBoth')}</p>`;return}
+ const isE=x=>G.getNodeAttribute(x,'kind')==='event';
+ let res=null,note='';
+ if(isE(a)&&isE(b)){res=MCUCore.path(G,a,b,true);if(!res){res=MCUCore.path(G,b,a,true);if(res)note=t('rev')}}
+ if(!res){res=MCUCore.path(G,a,b,false);if(res&&isE(a)&&isE(b)&&!note)note=t('indirect')}
+ if(!res)res=MCUCore.path(G,a,b,false,true);
+ if(!res){out.innerHTML=`<p class="r" style="margin-top:8px">${t('notFound')}</p>`;return}
+ let h=note?`<p class="r" style="margin-top:8px">${esc(note)}</p>`:'';
+ h+=`<ol class="steps">${res.map((s,i)=>{let via='';if(s.edge){const at=G.getEdgeAttributes(s.edge);const [es,et]=G.extremities(s.edge);
+   via=at.rel==='trig'?reasonL({from:es,to:et,reason:at.reason}):at.rel==='role'?roleL(et,es,at.role)||t('rel').role:at.label?relL(at.label):t('rel')[at.rel]}
+   return`<li>${lk(s.id)}${via?`<span class="r">${esc(via)}</span>`:''}</li>`}).join('')}</ol>`;
+ out.innerHTML=h;pathShown=true;
+ state.sel=null;state.comm=null;state.set=new Set(res.map(s=>s.id));state.cls=new Map(res.map(s=>[s.id,'path']));state.ecls=new Map(res.filter(s=>s.edge).map(s=>[s.edge,'path']));
+ mode(t('mPath')(nm(a),nm(b),res.length-1));S.refresh();if(keep!==true)fly(res.map(s=>s.id));
+}
+
+/* ---------- ARAMA / SEARCH ---------- */
+let qk='all',pk='all';
+const mobile=()=>window.innerWidth<=820;
+function sheet(c){if(!mobile())return;si=Math.max(0,sizes.indexOf(c));$('#side').className=c;setTimeout(()=>S&&S.refresh(),260)}
+const GROUPS=[['character',12],['event',12],['production',12],['universe',17],['ent',10]];
+function matches(q,kind,limit){
+ const nq=norm(q);
+ if(!nq&&kind==='all')return GROUPS.flatMap(([k,n])=>['§'+t('groups')[k],...matches('',k,n)]);
+ const ok=a=>kind==='all'||a.kind===kind||(kind==='ent'&&(a.kind==='org'||a.kind==='yer'||a.kind==='nesne'));
+ const arr=G.filterNodes((n,a)=>ok(a)&&(!nq||norm(a.label).includes(nq)||norm(a.tr).includes(nq)));
+ const KP={character:0,production:1,universe:2,event:3};
+ const rank=n=>{const l=norm(nm(n)),seg=l.split(' / ');if(l===nq||seg.includes(nq))return 0;if(l.startsWith(nq)||seg.some(x=>x.startsWith(nq)))return 1;return 2};
+ arr.sort((x,y)=>(nq?rank(x)-rank(y):0)||(KP[G.getNodeAttribute(x,'kind')]??4)-(KP[G.getNodeAttribute(y,'kind')]??4)||G.degree(y)-G.degree(x));
+ return arr.slice(0,limit);
+}
+/* Kendi açılır listemiz: uygulama içi tarayıcılarda datalist çalışmaz / custom dropdown: datalist fails in in-app browsers */
+function combo(input,ul,getKind,showEmpty,onPick){
+ let ids=[],act=0;
+ const paint=()=>{const KL=t('kinds');ul.innerHTML=ids.length?ids.map((n,i)=>n[0]==='§'?`<li class="gh">${esc(n.slice(1))}</li>`:`<li><button type="button" data-pick="${esc(n)}" class="${i===act?'act':''}"><span style="color:${col(n)}">●</span><span class="t">${esc(nm(n))}</span><small>${KL[G.getNodeAttribute(n,'kind')]}</small></button></li>`).join(''):`<li class="none">${t('none')}</li>`};
+ const upd=()=>{if(!G)return;const q=input.dataset.id?'':input.value.trim();if(!q&&!showEmpty()){ids=[];ul.innerHTML='';return}ids=matches(q,getKind(),q?30:60);act=ids.findIndex(x=>x[0]!=='§');paint()};
+ const step=d=>{let i=act;do{i+=d}while(ids[i]&&ids[i][0]==='§');if(ids[i]){act=i;paint()}};
+ const pick=n=>{ul.innerHTML='';ids=[];onPick(n)};
+ input.addEventListener('input',()=>{delete input.dataset.id;upd()});
+ input.addEventListener('focus',()=>{sheet('big');if(input.dataset.id)input.select();upd()});
+ input.addEventListener('keydown',e=>{
+  if(e.key==='ArrowDown'){step(1);e.preventDefault()}
+  else if(e.key==='ArrowUp'){step(-1);e.preventDefault()}
+  else if(e.key==='Enter'&&ids[act]&&ids[act][0]!=='§'){pick(ids[act]);e.preventDefault()}
+  else if(e.key==='Escape'){ul.innerHTML=''}});
+ ul.addEventListener('pointerdown',e=>e.preventDefault());
+ ul.addEventListener('click',e=>{const b=e.target.closest('[data-pick]');if(b)pick(b.dataset.pick)});
+ document.addEventListener('click',e=>{if(!e.target.closest('.combo')&&!e.target.closest('#qk')&&!e.target.closest('#pk'))ul.innerHTML=''});
+ return {upd};
+}
+function setEnd(k,n){const i=$('#'+k);i.value=nm(n);i.dataset.id=n}
+function endId(k){const i=$('#'+k);return i.dataset.id||nameToId[norm(i.value.trim())]}
+const qc=combo($('#q'),$('#qres'),()=>qk,()=>qk!=='all',n=>{$('#q').value='';$('#q').blur();sheet('');select(n)});
+const pca=combo($('#pa'),$('#pa-l'),()=>pk,()=>true,n=>{setEnd('pa',n);$('#pa').blur()});
+const pcb=combo($('#pb'),$('#pb-l'),()=>pk,()=>true,n=>{setEnd('pb',n);$('#pb').blur()});
+$('#pk').addEventListener('click',e=>{const b=e.target.closest('[data-pk]');if(!b)return;pk=b.dataset.pk;$('#pk').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));const f=document.activeElement;if(f===$('#pb'))pcb.upd();else{$('#pa').focus();pca.upd()}});
+$('#qk').addEventListener('click',e=>{const b=e.target.closest('[data-qk]');if(!b)return;qk=b.dataset.qk;$('#qk').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));sheet('big');qc.upd();if(qk!=='all'&&!$('#q').value)$('#qres').scrollTop=0});
+
+/* ---------- OLAYLAR / EVENTS ---------- */
+document.addEventListener('click',e=>{
+ const lg=e.target.closest('[data-lang]');if(lg){setLang(lg.dataset.lang);return}
+ const cl=e.target.closest('[data-clr]');if(cl){const i=$('#'+cl.dataset.clr);i.value='';delete i.dataset.id;i.focus();return}
+ const g=e.target.closest('[data-go]');if(g){select(g.dataset.go);return}
+ const p=e.target.closest('[data-p]');if(p){const x=PRE[+p.dataset.p];select(x[0],{mode:x[1]||'both'});return}
+ const m=e.target.closest('[data-m]');if(m&&state.sel){select(state.sel,{mode:m.dataset.m});return}
+ const c=e.target.closest('[data-c]');if(c){focusComm(+c.dataset.c);return}
+ const k=e.target.closest('[data-k]');if(k){const on=k.getAttribute('aria-pressed')==='true';k.setAttribute('aria-pressed',!on);on?state.hidden.add(k.dataset.k):state.hidden.delete(k.dataset.k);S&&S.refresh();return}
+});
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h==='en'||h==='tr')setLang(h)});
+$('#clear').onclick=()=>clear();
+$('#pgo').onclick=()=>findPath();
+$('#zi').onclick=()=>S&&S.getCamera().animatedZoom({duration:250});
+$('#zo').onclick=()=>S&&S.getCamera().animatedUnzoom({duration:250});
+$('#zf').onclick=()=>S&&S.getCamera().animatedReset({duration:350});
+$('#about').onclick=()=>$('#dlg').showModal();
+$('#grip').onclick=()=>{si=(si+1)%3;$('#side').className=sizes[si];setTimeout(()=>S&&S.refresh(),260)};
+boot();
+}
+</script>
+</body>
+</html>

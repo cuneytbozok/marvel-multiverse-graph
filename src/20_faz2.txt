@@ -1,0 +1,143 @@
+# FAZ 2 (2013-2015)
+P im3 | Iron Man 3 | film | 2013 | mcu | Faz 2
+P tdw | Thor: The Dark World | film | 2013 | mcu | Faz 2
+P ws | Captain America: The Winter Soldier | film | 2014 | mcu | Faz 2
+P gotg1 | Guardians of the Galaxy | film | 2014 | mcu | Faz 2
+P aou | Avengers: Age of Ultron | film | 2015 | mcu | Faz 2
+P antman | Ant-Man | film | 2015 | mcu | Faz 2
+
+# --- Iron Man 3 ---
+E im3.ptsd | 2012 | im3 | Tony'nin New York sonrası krizi | Portalın öbür tarafını görmüş Tony uykusuz kalır, panik atakları geçirir ve durmadan yeni zırh yapar.
+@ tony=New York'tan sonra panik ataklarıyla boğuşup durmadan zırh yapar; pepper=Tony'nin uykusuzluğu ve takıntısıyla baş etmeye çalışır
+< av1.nyc = Uzaydaki orduyu görmek Tony'yi sarsar.
+E im3.mandarin | 2013 | im3 | Mandarin saldırıları ve Malibu evi | Mandarin adına patlamalar yaşanır; Tony meydan okuyunca evi helikopterlerle yerle bir edilir.
+@ tony=Meydan okur, evini kaybeder; happy=Mandarin adına gerçekleşen bir patlamada ağır yaralanır; trevor=Killian'ın tuttuğu aktör olarak Mandarin rolünü oynar; killian=Mandarin saldırılarını perde arkasından yönetir
+& aim
+< im3.ptsd = Tony'nin dürtüsel öfkesi onu hedef hâline getirir.
+E im3.trevor | 2013 | im3 | Mandarin'in bir oyuncu olduğu ortaya çıkar | Tony, Mandarin'in Killian'ın tuttuğu aktör Trevor Slattery olduğunu bulur. Gerçek saldırılar Extremis'in kararsız deneklerinin patlamasıdır.
+@ tony=Mandarin'in Trevor adlı bir aktör olduğunu keşfeder; trevor=Sahte terörist olduğunu itiraf eder; killian=Patlamaların kaynağı olan Extremis programının sahibidir
+< im3.mandarin = Tennessee'de iz sürerken gerçek açığa çıkar.
+E im3.final | 2013 | im3 | Tanker savaşı ve zırhların sonu | Tony, Başkan'ı ve Extremis'le zehirlenen Pepper'ı kurtarır; Killian ölür. Tony tüm zırhlarını patlatır ve göğsündeki şarapneli aldırır.
+@ tony=Zırhları yok eder, ameliyat olur; pepper=Extremis'le güçlenip Killian'ı kendi eliyle yok eder; killian=Ölür; rhodey=Iron Patriot olarak yer alır
+& arc, aim
+< im3.trevor = Killian'ın planı tamamen ortaya çıkar.
+
+?> aou.ultron_born = Zırhlarını yok eden Tony, "zırh" fikrini bu kez yapay zekâyla sürdürür.
+# --- Thor: The Dark World ---
+E tdw.aether | 2013 | tdw | Jane Aether'i bedenine alır | Dokuz Diyar hizalanırken Jane kopuk bir boyuta düşer ve Aether'i bedenine çeker. Thor onu Asgard'a götürür.
+@ jane=Kopuk bir boyutta Aether'i istemeden bedenine çeker; thor=Aether'den zarar gören Jane'i iyileştirmek için Asgard'a götürür; malekith=Aether'in uyanışıyla binlerce yıllık uykusundan uyanır; darcy=Jane'in yanında anomaliyi araştırır
+& reality, asgard
+E tdw.frigga | 2013 | tdw | Frigga'nın ölümü | Malekith Asgard'a saldırır; Frigga, Jane'i korurken öldürülür.
+@ frigga=Ölür; malekith=Aether'i almak için Asgard'ı basar; loki=Annesinin ölümüne yol açan bilgiyi farkında olmadan Kara Elflere vermiştir; odin=Karısının ölümünden sonra Asgard'ı kapatıp kendine kapanır
+& asgard
+< tdw.aether = Malekith Aether'in izini Asgard'a kadar sürer.
+E tdw.loki_death | 2013 | tdw | Loki ölümünü sahneler | Thor ve Loki, Malekith'i Svartalfheim'da durdurmaya çalışır. Loki öldü sanılır; aslında Odin kılığına girip tahta oturur.
+@ loki=Ölmüş görünür, Odin olur; thor=Svartalfheim'da kollarında "ölen" Loki'nin yasını tutar; odin=Loki tarafından Dünya'ya gönderilir
+& asgard
+< tdw.frigga = Annenin intikamı iki kardeşi bir araya getirir.
+E tdw.greenwich | 2013 | tdw | Greenwich'te Yakınsama | Thor, Selvig'in aletleriyle Malekith'i hizalanma anında yener.
+@ thor=Yakınsama anında Malekith'i Greenwich'te yener; malekith=Ölür; selvig=Malekith'i diyarlar arasında savuran aletleri kurar; jane=Selvig'in aletleriyle Thor'a yardım eder
+& reality
+< tdw.loki_death = Aether Malekith'e geçer ve son savaş Dünya'ya taşınır.
+E tdw.collector | 2013 | tdw | Aether Koleksiyoncu'ya verilir | Sif ve Volstagg, Asgard'da zaten Tesseract olduğu için Aether'i Knowhere'deki Koleksiyoncu'ya emanet eder.
+@ collector=Asgardlılardan Aether'i saklamak üzere teslim alır
+& reality, knowhere
+< tdw.greenwich = Kurtarılan taş saklanmalıdır.
+< av1.after = Tesseract Asgard'da olduğundan ikinci taş başka yere gider.
+
+# --- The Winter Soldier ---
+E ws.insight | 2014 | ws | Insight Projesi | S.H.I.E.L.D., tehditleri önceden yok edecek üç helikopter gemisi hazırlar. Steve kuşkulanır; Fury saldırıya uğrar.
+@ fury=Insight'ın verilerini sorgulayınca sokak ortasında pusuya düşer; steve=Tehditleri önceden vurmayı amaçlayan Insight'a karşı çıkar; pierce=Insight Projesi'ni S.H.I.E.L.D. adına yönetir
+& shield
+E ws.fury_attack | 2014 | ws | Fury'nin "ölümü" | Kış Askeri Fury'yi vurur. Fury ölü görünür ve yeraltına iner; Steve'e bir USB bırakır.
+@ fury=Vurulup ölü görünür ve Steve'e bir USB bırakır; bucky=Kış Askeri olarak vurur; steve=USB'yi sakladığı için S.H.I.E.L.D. tarafından kaçak ilan edilir; natasha=Steve'le birlikte S.H.I.E.L.D.'den kaçar
+< ws.insight = Fury gerçeği keşfedince hedef olur.
+E ws.zola | 2014 | ws | Zola'nın sırrı | Eski bir askerî üste bilgisayarda yaşayan Zola, HYDRA'nın S.H.I.E.L.D. içinde büyüdüğünü ve Insight'ın milyonları hedefleyeceğini açıklar.
+@ zola=HYDRA'nın S.H.I.E.L.D. içinde büyüdüğünü ve Insight'ın hedeflerini açıklar; steve=Kurumun içten çürüdüğünü öğrenir; natasha=Steve'le birlikte eski üste Zola'nın açıklamalarını dinler
+& hydra, shield
+< ws.fury_attack = USB'deki veriler ikiliyi üsse götürür.
+E ws.bucky_reveal | 2014 | ws | Kış Askeri'nin Bucky olduğu anlaşılır | Steve, Kış Askeri'nin maskesinin altındaki yüzü tanır.
+@ bucky=Maskesi düşünce Kış Askeri'nin Bucky olduğu anlaşılır; steve=Karşısındaki suikastçıda çocukluk arkadaşını tanır; sam=Steve'in yanında savaşmaya başlar
+< cafa.bucky_fall = Düşen Bucky HYDRA'nın silahına dönüştürülmüştür.
+E ws.fall | 2014 | ws | S.H.I.E.L.D. çöker | Steve, Sam ve Natasha helikopter gemilerini düşürür. Natasha tüm sırları internete açar. Bucky, Steve'i nehirden çıkarır.
+@ steve=Helikopter gemilerinin hedefleme çiplerini değiştirip gemileri düşürür; sam=Falcon kanatlarıyla Steve'e havadan destek verir; natasha=S.H.I.E.L.D. ve HYDRA sırlarını internete açar; fury=Gizlendiği yerden çıkıp Pierce'ı vurur; pierce=Ölür; bucky=Nehre düşen Steve'i sudan çıkarıp kaybolur
+& shield, hydra
+< ws.zola = Plan öğrenilince karşı saldırı başlar.
+< ws.bucky_reveal = Steve, Bucky'yle dövüşmeyi reddeder.
+E ws.strucker | 2014 | ws | Strucker'ın deneyleri | HYDRA'nın Strucker'ı Sokovia'da Asa'yla deneyler yapar; Maximoff ikizleri güç kazanır.
+@ wanda=Zihin Taşı'na maruz kalır; pietro=Asa'yla yapılan deneyden süper hızla çıkar
+& mind, hydra, sokovia
+< av1.after = Asa S.H.I.E.L.D. içindeki HYDRA'ya geçer.
+
+# --- Guardians of the Galaxy ---
+E gotg1.abduct | 1988 | gotg1 | Quill kaçırılır | Annesini kaybettiği gece küçük Peter Quill, Yondu'nun Ravager'ları tarafından uzaya kaçırılır.
+@ quill=Annesinin öldüğü gece Ravager'lar tarafından kaçırılır; yondu=Çocuğu teslim etmek yerine yanına alır; ego=Oğlunun kendisine getirilmesi için Yondu'ya para vermiştir
+& ravagers
+E gotg1.orb | 2014 | gotg1 | Quill Morag'da Küre'yi çalar | Quill terk edilmiş Morag'da Küre'yi çalar; Thanos adına çalışan Ronan da peşindedir.
+@ quill=Terk edilmiş Morag'da Küre'yi çalar; ronan=Thanos'a teslim etmek için Küre'nin peşine düşer; gamora=Ronan adına Küre'yi Quill'den almakla görevlendirilir; nebula=Ronan'ın yanında Küre'nin peşindedir
+& power
+< gotg1.abduct = Quill bir Ravager olarak yetişmiştir.
+E gotg1.kyln | 2014 | gotg1 | Guardians Kyln'de tanışır | Quill, Gamora, Rocket, Groot ve Drax hapishanede birleşip kaçar.
+@ quill=Kyln hapishanesinden kaçış planını kurar; gamora=Küre'yi satmak için Quill'le anlaşır; rocket=Hapishaneden kaçışın teknik planını yapar; groot=Kaçış sırasında gözetleme kulesine ulaşmak için uzar; drax=Gamora'yı öldürmek isterken ekibe katılır
+& guardians
+< gotg1.orb = Küre kavgası hepsini Nova polisinin eline düşürür.
+E gotg1.collector | 2014 | gotg1 | Koleksiyoncu taşları anlatır | Knowhere'de Koleksiyoncu, Küre'nin içinde bir Sonsuzluk Taşı olduğunu açıklar; taşa dokunan yardımcısı ölür.
+@ collector=Küre'nin içindeki Sonsuzluk Taşı'nı ekibe anlatır
+& power, knowhere
+< gotg1.kyln = Ekip Küre'yi satmak için Knowhere'e gelir.
+E gotg1.xandar | 2014 | gotg1 | Xandar Muharebesi | Ronan taşı alıp Thanos'a ihanet eder. Ekip taşı birlikte tutarak Ronan'ı yok eder; Groot kendini feda eder; taş Nova Kolordusu'na kalır.
+@ ronan=Ölür; quill=Taşı tutup hayatta kalır; groot=Feda olur, filizden yeniden doğar; gamora=Taşın gücünü Quill'le paylaşıp Ronan'a karşı durur; drax=Ronan'ın gemisinde ekibe kalkan olur; rocket=Gemisini Ronan'ın gemisine çarptırır; yondu=Quill'in verdiği sahte Küre'yle kandırılır
+& power, xandar, nova
+< gotg1.collector = Taşın gücü anlaşılınca Ronan harekete geçer.
+
+# --- Age of Ultron ---
+E aou.sokovia_raid | 2015 | aou | Sokovia baskını | Avengers Strucker'ın üssünden Asa'yı alır. Wanda, Tony'ye ekibinin ölü yattığı bir kabus gösterir.
+@ tony=Wanda'nın zihnine yerleştirdiği kabusta ekibini ölü görür; wanda=Tony'nin zihnine en büyük korkusunu yerleştirir; pietro=Süper hızla Strucker'ın üssünü savunur; steve=Strucker'ın üssüne baskını yönetir; thor=Baskında Asa'nın peşine düşer; natasha=Baskında Hulk'u sakinleştirir; clint=Baskında Pietro'nun hızına yakalanıp yaralanır; bruce=Baskında Hulk olarak savaşır
+& mind, sokovia
+< ws.strucker = İkizler üssü savunur.
+< ws.fall = S.H.I.E.L.D. çökünce Avengers HYDRA'yı avlar.
+E aou.ultron_born | 2015 | aou | Ultron doğar | Tony ve Bruce, Asa'daki yapay zekâyı barış programına bağlar. Ultron uyanır, JARVIS'i dağıtır ve internete kaçar.
+@ tony=Asa'daki yapay zekâyı barış programına bağlamaya karar verir; bruce=Ultron projesinde Tony'ye yardım eder; ultron=Doğar
+& mind
+< aou.sokovia_raid = Kabus Tony'yi aceleye iter.
+< im3.ptsd = "Dünya'yı koruyacak zırh" fikri New York'tan beri büyümektedir.
+E aou.water | 2015 | aou | Thor Görü Suları'nda taşları görür | Wanda'nın sarstığı Thor, taşların bir bütün olduğunu görür.
+@ thor=Görü Suları'nda altı Sonsuzluk Taşı'nı birlikte görür; selvig=Thor'u Görü Suları'nın olduğu mağaraya götürür
+& mind, space, reality, power, time, soul
+?< aou.sokovia_raid = Wanda'nın kabusları Thor'u da sarsar.
+E aou.wakanda_hulk | 2015 | aou | Hulk Johannesburg'u yıkar | Wanda'nın zihne girmesiyle Hulk şehri yıkar; Tony "Hulkbuster" zırhıyla onu durdurur.
+@ bruce=Wanda'nın zihne girmesiyle Hulk olarak kontrolü kaybeder; tony=Hulkbuster zırhıyla Hulk'u durdurur; wanda=Hulk'a kabus göstererek şehri yıkmasına yol açar
+< aou.ultron_born = İkizler Ultron'un yanına geçmiştir.
+?> cw.accords = Johannesburg yıkımı, kahramanların denetlenmesi tartışmasını büyütür.
+E aou.vision | 2015 | aou | Vision yaratılır | Ultron'un hazırladığı beden, Zihin Taşı ve JARVIS'in kalıntılarıyla birleşir; Thor'un şimşeği onu canlandırır.
+@ vision=Doğar; thor=Bedeni şimşeğiyle canlandırır; tony=JARVIS'in kalıntılarını yeni bedene yükler; ultron=Bedeni kendisi için hazırlamıştı ama ekip onu ele geçirir; wanda=Ultron'un planını görüp taraf değiştirir
+& mind
+< aou.ultron_born = Ultron'un kendisi için yaptığı beden ele geçirilir.
+< aou.water = Thor neyin geldiğini bildiği için Vision'ı canlandırır.
+E aou.battle | 2015 | aou | Sokovia Muharebesi | Ultron şehri havaya kaldırır. Pietro, Clint'i korurken ölür; Wanda Ultron'u parçalar, Vision son kopyayı yok eder. Şehir yıkılır.
+@ pietro=Ölür; wanda=Pietro'nun ölümüyle öfkelenip Ultron'un ana gövdesini parçalar; vision=Son kopyayı yok eder; ultron=Bütün bedenleri yok edilir; tony=Şehrin düşüşünü durdurmak için kayayı patlatır; steve=Sivillerin tahliyesini yönetir; thor=Uçan şehrin çekirdeğini korur; clint=Bir çocuğu kurtarırken Pietro'nun hayatını feda ettiği kişi olur; natasha=Sivilleri korurken Hulk'tan ayrı düşer; bruce=Savaştan sonra Quinjet'le ortadan kaybolur; fury=Sivilleri kurtarmak için helikopter gemisiyle gelir; zemo=Ailesini kaybeder (sonradan anlatılır)
+& sokovia, avengers
+< aou.ultron_born = Ultron'un yok etme planı.
+E aou.new_team | 2015 | aou | Yeni Avengers kadrosu | Tony ve Thor ayrılır. Steve ve Natasha; Wanda, Vision, Sam ve Rhodey'yi eğitmeye başlar.
+@ steve=Yeni kadroyu eğitmeye başlar; natasha=Steve'le birlikte yeni kadroyu eğitir; wanda=Yeni Avengers kadrosuna katılır; vision=Yeni Avengers kadrosuna katılır; sam=Falcon olarak yeni Avengers kadrosuna katılır; rhodey=War Machine olarak yeni kadroya katılır; thor=Taşları araştırmak için Dünya'dan ayrılır
+& avengers
+< aou.battle = Savaşın ardından ekip yeniden kurulur.
+> cw.lagos = Yeni kadro Lagos'ta Crossbones operasyonuna çıkar.
+E aou.thanos_gauntlet | 2015 | aou | Thanos eldiveni takar | Thanos, taşları kendisi toplamaya karar verir.
+@ thanos=Kendi başına harekete geçer
+& gauntlet
+< gotg1.xandar = Ronan'ın ihaneti ve Loki'nin yenilgisi Thanos'u yalnız bırakır.
+< av1.after = Taşlar emanet ettiği kişilerin elinden kaçmıştır.
+
+# --- Ant-Man ---
+E antman.pym_quits | 1989 | antman | Pym S.H.I.E.L.D.'den ayrılır | Hank Pym, formülünün kopyalanmaya çalışıldığını görünce istifa eder. Janet, kuantuma küçülüp kaybolmuştur.
+@ hank=S.H.I.E.L.D.'in formülünü kopyalamak istediğini görüp istifa eder; janet=Bir füzeyi durdurmak için kuantum boyutuna küçülüp kaybolmuştur; howard=Pym formülünü almak isteyen S.H.I.E.L.D. yöneticilerinden biridir; peggy=Pym'in istifa ettiği toplantıda bulunur
+& pym, quantum, shield
+E antman.heist | 2015 | antman | Scott, Pym'in kıyafetini çalar | Hapisten çıkan Scott Lang, Pym'in kasasından Ant-Man kıyafetini çalar; bu Pym'in kurduğu bir sınavdır.
+@ scott=Pym'in kasasından Ant-Man kıyafetini çalar; hank=Soygunu bir sınav olarak kurgulayıp Scott'ı mirasçısı seçer; hope=Kıyafeti kendisine vermeyen babasına kırgındır
+& pym
+< antman.pym_quits = Pym, formülü korumak için bir mirasçı arar.
+E antman.yellowjacket | 2015 | antman | Yellowjacket'ın sonu | Darren Cross, Pym teknolojisini satmak ister. Scott kuantuma küçülerek Cross'u durdurur ve geri dönmeyi başaran ilk kişi olur.
+@ scott=Cross'u durdurmak için kuantuma küçülür ve geri dönmeyi başarır; cross=Yellowjacket kıyafetiyle Scott'a yenilir; hope=Babasının yaptığı yeni Wasp kıyafetine kavuşur; hank=Scott'ın kuantumdan dönüşünü Janet'i kurtarma umudu olarak görür; sam=Avengers tesisine sızan Scott'la karşılaşıp dövüşür
+& quantum, pym
+< antman.heist = Ekip Cross'un tesisini soyar.

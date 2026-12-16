@@ -1,0 +1,16 @@
+{
+  "name": "marvel-multiverse-graph",
+  "private": true,
+  "description": "Marvel multiverse knowledge graph (MCU films & series), EN/TR",
+  "scripts": {
+    "data": "python3 parse.py && python3 build_i18n.py && node build.js",
+    "check:i18n": "python3 i18n_check.py",
+    "serve": "python3 -m http.server 8000 -d site"
+  },
+  "devDependencies": {
+    "graphology": "0.26.0",
+    "graphology-communities-louvain": "^2.0.2",
+    "graphology-layout-forceatlas2": "^0.10.1",
+    "graphology-layout-noverlap": "^0.4.2"
+  }
+}

@@ -1,0 +1,270 @@
+P loki2 | Loki (Season 2)
+P whatif2 | What If…? (Season 2)
+P whatif3 | What If…? (Season 3)
+P ddba1 | Daredevil: Born Again (Season 1)
+P x97s1 | X-Men '97 (Season 1)
+E quant.janet_secret | Janet and the exiled Kang | Stranded in the Quantum Realm, Janet befriends a time traveler whose ship is broken; realizing he is Kang, she shrinks his ship's core and leaves him in exile.
+R quant.janet_secret@janet | Shrinks Kang's ship core and leaves him exiled in the Quantum Realm
+R quant.janet_secret@kang | Is stranded in the Quantum Realm without his ship
+T antman.pym_quits>quant.janet_secret | Janet vanishes into the quantum realm.
+E quant.signal | Cassie's signal | Cassie's device sending a signal into the quantum realm pulls the family inside.
+R quant.signal@cassie | Switches on her device that signals the Quantum Realm
+R quant.signal@scott | Is pulled into the Quantum Realm by Cassie's device
+R quant.signal@hope | Is pulled into the Quantum Realm with her family
+R quant.signal@hank | Is pulled into the Quantum Realm with his family
+R quant.signal@janet | Pulled back into the quantum realm, has to reveal the Kang secret she kept
+T aw.janet>quant.signal | Quantum research goes on in the family.
+E quant.modok | Darren Cross returns as MODOK | Warped while shrinking in the quantum realm, Cross has become MODOK in Kang's service.
+R quant.modok@cross | Becomes MODOK, finally switches to Scott's side and dies
+T antman.yellowjacket>quant.modok | Cross had fallen into the quantum realm.
+T quant.signal>quant.modok | The family lands in Kang's domain.
+E quant.kang_falls | Kang's defeat | Scott and Hope push Kang into his ship's core; he seems destroyed. The family returns to Earth.
+R quant.kang_falls@kang | Falls into his own ship's core and seems destroyed
+R quant.kang_falls@scott | Trades blows with Kang
+R quant.kang_falls@hope | Fights at Scott's side as Kang is pushed into the core
+R quant.kang_falls@janet | Turns Kang's ship core against him
+R quant.kang_falls@cassie | Leads Kang's prisoners in a quantum uprising
+T quant.janet_secret>quant.kang_falls | Kang wants to escape with Pym particles.
+T quant.modok>quant.kang_falls | MODOK's turn tips the balance.
+E quant.council | The Council of Kangs convenes | Countless Kang variants discuss their exiled brother's fall and say it's time to rule the multiverse.
+R quant.council@kang | Countless variants gather to discuss their exiled brother's fall
+T quant.kang_falls>quant.council | The exile's defeat.
+T loki1.hwr>quant.council | The "other Kangs" He Who Remains warned about.
+E gotg3.rocket | Rocket is wounded | Adam Warlock attacks Knowhere; the kill switch in Rocket's body makes saving him impossible.
+R gotg3.rocket@rocket | Is near death because of his kill switch
+R gotg3.rocket@adam_warlock | Attacks Knowhere and badly wounds Rocket
+R gotg3.rocket@quill | Vows to find the code
+R gotg3.rocket@nebula | Looks for a way around Rocket's kill switch
+R gotg3.rocket@drax | Protects Rocket from Adam on Knowhere
+R gotg3.rocket@mantis | Puts Rocket under to slow his death
+R gotg3.rocket@groot | Fights Adam on Knowhere
+T gotg2.adam>gotg3.rocket | Adam, created by the Sovereign.
+E gotg3.past | Rocket's past | Rocket was a baby raccoon raised with Lylla and his friends in the High Evolutionary's "perfect society" experiments.
+R gotg3.past@rocket | Near death, remembers his past in the High Evolutionary's lab
+R gotg3.past@high_evo | The scientist who used Rocket and his friends in his experiments
+T gotg3.rocket>gotg3.past | His memories surface at death's door.
+T gotg3.past>gotg3.end | Accepting his past, Rocket becomes the new team's leader.
+E gotg3.counter_earth | Counter-Earth and Gamora | With Ravager Gamora, the team infiltrates the High Evolutionary's base and witnesses Counter-Earth's destruction.
+R gotg3.counter_earth@gamora_2014 | Helps as a Ravager
+R gotg3.counter_earth@quill | Infiltrates Orgocorp for Rocket's code
+R gotg3.counter_earth@high_evo | Destroys his own world
+T gotg3.rocket>gotg3.counter_earth | The code is at Orgocorp.
+T eg.battle>gotg3.counter_earth | The 2014 Gamora came to the future and joined the Ravagers.
+E gotg3.end | The Guardians part ways | Rocket is saved and the children and animals are freed. Quill goes home to his grandfather; Rocket becomes the leader of the new Guardians.
+R gotg3.end@rocket | Becomes leader of the new Guardians
+R gotg3.end@quill | Goes back to Earth to his grandfather
+R gotg3.end@adam_warlock | Joins Rocket's new Guardians
+R gotg3.end@mantis | Leaves the team to find her own way
+R gotg3.end@nebula | Stays to rebuild Knowhere
+R gotg3.end@drax | Stays on Knowhere to be a father to the rescued children
+R gotg3.end@groot | Stays on Rocket's new team
+R gotg3.end@high_evo | Is defeated and left on his ship
+T gotg3.counter_earth>gotg3.end | The final battle.
+E si.gravik | Gravik's uprising | Among Skrulls whose promised home never came, Gravik builds a "Harvest" from heroes' DNA to take over Earth.
+R si.gravik@gravik | Leads the uprising of Skrulls whose promised home never came
+R si.gravik@talos | Calls Fury back to stop Gravik's uprising
+R si.gravik@fury | Returns to Earth from space to stop the Skrull uprising
+T cm.skrull_promise>si.gravik | The promise went unkept for years.
+T ffh.skrull_ship>si.gravik | Fury has been working with the Skrulls.
+E si.hill | Maria Hill's death | Posing as Fury, Gravik kills Maria Hill.
+R si.hill@hill | Dies
+R si.hill@gravik | Poses as Fury and kills Maria Hill
+R si.hill@fury | Loses his longtime right hand Maria Hill
+T si.gravik>si.hill | Gravik wants to weaken Fury.
+E si.talos | Talos's death | Talos is killed by Gravik.
+R si.talos@talos | Dies
+R si.talos@gravik | Kills Talos
+T si.gravik>si.talos | The Skrull civil war.
+E si.rhodey | Rhodey turns out to be a Skrull | The Rhodey beside the President has long been a Skrull named Raava; the real Rhodey is held captive.
+R si.rhodey@rhodey | Has been held captive for a long time, a Skrull named Raava in his place
+T si.gravik>si.rhodey | The Skrulls have infiltrated the government.
+E si.giah | G'iah gains power from the Harvest | G'iah uses the Harvest on herself and kills Gravik. The US President declares war on aliens.
+R si.giah@gravik | Dies
+R si.giah@fury | Heads to space with Varra
+T si.talos>si.giah | Her father's death.
+E loki2.slipping | Loki slips through time | Loki slips uncontrollably between past and future; O.B. reveals the Temporal Loom is about to overload.
+R loki2.slipping@loki_2012 | Starts slipping uncontrollably between past and future
+R loki2.slipping@mobius | Turns to O.B. to stop Loki's slipping
+R loki2.slipping@ouroboros | Explains the problem as the Temporal Loom's technician
+T loki1.branches>loki2.slipping | The branching timelines strain the Loom.
+E loki2.timely | Victor Timely | Victor Timely, to whom Miss Minutes gave He Who Remains' plans years ago, is found and brought to the TVA.
+R loki2.timely@timely | Is brought from the 1890s to the TVA to fix the Loom
+R loki2.timely@miss_minutes | Gave Timely He Who Remains' plans when he was a child
+R loki2.timely@ravonna | Wants to use Timely for her own ends with Miss Minutes
+T quant.council>loki2.timely | Post-credits: Loki and Mobius watch Timely in 1901.
+T loki2.slipping>loki2.timely | The one who can fix the Loom is a variant of He Who Remains.
+E loki2.loom_fails | The Loom explodes | Timely is destroyed when he steps into the Loom, and the Loom wipes out the branches.
+R loki2.loom_fails@timely | Dies
+R loki2.loom_fails@loki_2012 | Learns to rewind time
+T loki2.timely>loki2.loom_fails | The plan fails.
+E loki2.god | Loki becomes the God of Stories | After rewinding time again and again, Loki destroys the Loom and holds the branches in his own hands; at the End of Time he becomes Yggdrasil, the multiverse's tree.
+R loki2.god@loki_2012 | Takes the throne at the End of Time
+R loki2.god@sylvie | Witnesses Loki's choice at the End of Time
+R loki2.god@mobius | Keeps protecting the branches Loki holds from the TVA
+T loki2.loom_fails>loki2.god | The only way to hold the branches without the Loom.
+E marvels.entangle | Powers become entangled | When Dar-Benn's quantum band tears a jump point, Carol, Monica and Kamala start swapping places every time they use their powers.
+R marvels.entangle@carol | Starts swapping places with Monica and Kamala when she uses her powers
+R marvels.entangle@monica | Starts swapping places with Carol and Kamala when she uses her powers
+R marvels.entangle@kamala | Starts swapping places with Carol and Monica when she uses her powers
+R marvels.entangle@dar_benn | Finds the band's twin and tears a jump point
+T msmarvel.mutant>marvels.entangle | Kamala and Carol's swap.
+T wv.monica>marvels.entangle | Monica's light powers.
+E marvels.hala | Hala's sun | Carol's destruction of the Supreme Intelligence years ago pushed Hala into civil war and dimmed its sun; Dar-Benn steals other planets' resources.
+R marvels.hala@carol | Is "the Annihilator" in the eyes of the Kree
+R marvels.hala@dar_benn | Dies
+T cm.truth>marvels.hala | Carol's attack on the Supreme Intelligence.
+T marvels.entangle>marvels.hala | The trio stops Dar-Benn together.
+E marvels.monica_838 | Monica in another universe | Closing the tear, Monica lands in a universe where her mother is the superhero Binary and Beast exists.
+R marvels.monica_838@monica | Is stranded in a world where her mother is the superhero Binary
+T marvels.hala>marvels.monica_838 | As the jump point closes.
+E marvels.young | Kamala looks for Kate Bishop | Kamala knocks on Kate Bishop's door to build a team.
+R marvels.young@kamala | Knocks on Kate Bishop's door to build her own team
+R marvels.young@kate | Hears out Kamala's team offer
+T hawkeye.ronin>marvels.young | Kate becomes Hawkeye.
+E whatif2.kahhori | Kahhori | In a world where the Tesseract fell to a Mohawk community before the colonizers, Kahhori gains powers.
+R whatif2.kahhori@kahhori | Gains powers through the Tesseract's energy
+R whatif2.kahhori@uatu | Watches Kahhori's world as the Watcher
+T whatif2.kahhori>whatif2.strange | Kahhori is one of those caught in Strange Supreme's prison.
+E whatif2.strange | Strange Supreme's prison | Captain Carter and Kahhori escape the prison Strange Supreme built on the pretext of protecting universes.
+R whatif2.strange@strange_supreme | Is defeated, along with the prison he built to "protect" universes
+R whatif2.strange@captain_carter | Leads the escape from Strange Supreme's prison
+R whatif2.strange@kahhori | Escapes the prison with Captain Carter
+T whatif1.guardians>whatif2.strange | Strange Supreme was one of the Guardians.
+E whatif3.finale | The Watchers' judgment | Uatu's constant interventions turn into a reckoning among the Watchers.
+R whatif3.finale@uatu | Faces the other Watchers over his interventions
+R whatif3.finale@strange_supreme | Stands with Uatu in the reckoning with the Watchers
+T whatif2.strange>whatif3.finale | The interventions pile up.
+E echo.tamaha | Maya returns to Tamaha | After shooting Fisk, Maya takes refuge with her Choctaw family in Oklahoma and discovers her ancestors' power.
+R echo.tamaha@maya | Discovers her ancestors' power with her Choctaw family
+T hawkeye.fisk>echo.tamaha | Maya shot Fisk.
+E echo.fisk | Fisk returns and eyes the mayor's office | Maya confronts Fisk's trauma and stops him. Fisk watches the New York mayoral race and decides to run.
+R echo.fisk@maya | Reaches Fisk's childhood trauma with her ancestors' power and stops him
+R echo.fisk@kingpin | Watches the mayoral race and decides to run
+T echo.tamaha>echo.fisk | Fisk finds her.
+E dw.anchor | Paradox wants to prune the universe | After Logan's death, Earth-10005 has lost its "anchor being" and is unraveling; the TVA's Paradox wants to speed this up with the Time Ripper.
+R dw.anchor@paradox | Wants to wipe Earth-10005 out fast with the Time Ripper
+R dw.anchor@deadpool | Has tried and failed to join the Avengers
+R dw.anchor@mobius | Runs the TVA unaware that Paradox is overstepping
+T fox.logan>dw.anchor | Logan's death destroys the universe's anchor.
+T loki2.god>dw.anchor | The TVA reorganized after Loki.
+T fox.dp1>dw.anchor | His time-traveling brings Wade to the TVA's attention.
+E dw.variant | Deadpool finds a Wolverine variant | Wade looks for a Logan to replace the anchor and finds a Wolverine who failed his own world.
+R dw.variant@deadpool | Looks for another Logan to be his universe's new anchor
+R dw.variant@wolverine_v | Joins Deadpool carrying the weight of failing the X-Men in his own world
+T dw.anchor>dw.variant | To save his universe.
+E dw.void | The Void and Cassandra Nova | Paradox dumps the pair in the Void. Xavier's twin Cassandra Nova rules there; forgotten heroes like Elektra, Blade, Gambit, X-23 and Johnny Storm are there.
+R dw.void@cassandra | Rules the Void as Xavier's twin
+R dw.void@johnny_05 | Is killed
+R dw.void@elektra | Joins the Void resistance and helps Wade
+R dw.void@blade_snipes | Joins the Void resistance and helps Wade
+R dw.void@gambit | Joins the Void resistance and helps Wade
+R dw.void@x23 | Joins the Void resistance and recognizes Logan
+T dw.variant>dw.void | Paradox doesn't want to lose control.
+T loki1.void>dw.void | The Void is the dump for everything the TVA prunes.
+E dw.time_ripper | The Time Ripper is stopped | Wade and Logan absorb the Ripper's energy with their own bodies; Cassandra dies, Paradox is arrested. Logan stays in Wade's world.
+R dw.time_ripper@deadpool | Absorbs the Time Ripper's energy and saves his universe
+R dw.time_ripper@wolverine_v | Finds a new family
+R dw.time_ripper@cassandra | Dies
+R dw.time_ripper@paradox | Is arrested for overstepping his authority
+R dw.time_ripper@mobius | Has Paradox arrested
+T dw.void>dw.time_ripper | The pair escapes the Void.
+E agatha.road | The Witches' Road | Freed from her Westview spell, Agatha sets out on the legendary Witches' Road with a mysterious teen and a coven of witches.
+R agatha.road@agatha | Sets out on the Witches' Road to regain the power she lost in Westview
+R agatha.road@billy | Joins the road as "Teen"
+R agatha.road@rio | Pursues Agatha as Death
+T wv.end>agatha.road | Wanda's spell breaks.
+E agatha.billy | Billy's identity | Teen turns out to carry the soul of Wanda's son Billy in the body of a boy who died in an accident. Agatha dies and remains as a ghost; Billy starts searching for Tommy.
+R agatha.billy@billy | Remembers he carries the soul of Wanda's son Billy
+R agatha.billy@agatha | Makes a deal with Death, dies and stays at Billy's side as a ghost
+R agatha.billy@rio | Takes Agatha with her as Death
+T agatha.road>agatha.billy | The road awakens Billy's power.
+T wv.end>agatha.billy | Wanda's children vanished.
+E ddba1.foggy | Foggy's death | Bullseye kills Foggy at Josie's bar; Matt gives up the mask.
+R ddba1.foggy@foggy | Dies
+R ddba1.foggy@bullseye | Shoots and kills Foggy at Josie's bar
+R ddba1.foggy@matt | Gives up the mask after Foggy's death
+R ddba1.foggy@karen | Witnesses Foggy's death
+T ddn.s3>ddba1.foggy | Bullseye's origin.
+E ddba1.mayor | Fisk becomes mayor | Wilson Fisk is elected Mayor of New York and sets up a special task force against vigilantes.
+R ddba1.mayor@kingpin | Is elected Mayor of New York and sets up an anti-vigilante task force
+R ddba1.mayor@matt | Opposes Fisk's mayoralty as a lawyer
+T echo.fisk>ddba1.mayor | Fisk had decided to run.
+E ddba1.muse | Muse and the Punisher | Serial killer Muse appears; Matt puts the suit back on. Police start using the Punisher symbol; Frank Castle is caught and held in a secret facility.
+R ddba1.muse@matt | Puts the Daredevil suit back on to stop the serial killer Muse
+R ddba1.muse@muse | Is killed
+R ddba1.muse@punisher | Is held in a secret facility, then escapes
+T ddba1.foggy>ddba1.muse | Matt's grief.
+T pun.origin>ddba1.muse | The Netflix-era Frank Castle reappears in Born Again.
+E ddba1.army | Matt builds an army | As Fisk imposes something close to martial law, Matt starts gathering an army for the resistance in Hell's Kitchen.
+R ddba1.army@matt | Gathers a resistance army against Fisk in Hell's Kitchen
+R ddba1.army@kingpin | Squeezes the city into martial-law order with his task force
+R ddba1.army@karen | Joins Matt's resistance against Fisk
+T ddba1.mayor>ddba1.army | Fisk's task force.
+T ddba1.muse>ddba1.army | Matt is back in the field.
+E bnw.ross | President Ross and Celestial Island | President Ross seeks an international deal for the adamantium from Tiamut's body in the Indian Ocean; Isaiah is framed for an assassination attempt.
+R bnw.ross@ross | Seeks a deal over Celestial Island's adamantium as US President
+R bnw.ross@sam | Agrees to work with President Ross as the new Captain America
+R bnw.ross@isaiah | Is mind-controlled and used in an attempt on the President
+T eternals.unimind>bnw.ross | Tiamut's petrified body.
+T bnw.ross>bnw.leader | Ross becoming President sets Sterns's revenge plan in motion.
+E bnw.leader | Samuel Sterns's plan | Held captive for years, Sterns wants to bring Ross down through mind control; the pills he gave Ross are turning him into the Red Hulk.
+R bnw.leader@sterns | Builds a mind-control plan to take revenge on Ross
+R bnw.leader@ross | Is secretly turning into the Red Hulk because of Sterns's pills
+T ih.sterns>bnw.leader | Sterns, transformed by Banner's blood.
+E bnw.red_hulk | Red Hulk at the White House | Ross turns into the Red Hulk; Sam stops him. Ross resigns and goes to the Raft, Sam decides to rebuild the Avengers. Sterns warns other Earths are coming.
+R bnw.red_hulk@ross | Becomes the Red Hulk and goes to prison
+R bnw.red_hulk@sam | Wants to rebuild the Avengers
+R bnw.red_hulk@sterns | Warns of the multiverse
+R bnw.red_hulk@betty | Visits her father Ross at the Raft
+T bnw.leader>bnw.red_hulk | The transformation Sterns triggered.
+T fatws.cap>bnw.red_hulk | Sam became Captain America.
+E tbolts.vault | A trap in the O.X.E. vault | To erase her criminal trail, Valentina sends Yelena, Walker, Ghost and Taskmaster to the same vault; Taskmaster dies and Bob is found.
+R tbolts.vault@valentina | Sets a trap by sending her agents to the same vault to erase her trail
+R tbolts.vault@yelena | Falls into Valentina's trap and runs into the other agents
+R tbolts.vault@walker | Falls into Valentina's trap and runs into the other agents
+R tbolts.vault@ghost | Falls into Valentina's trap and runs into the other agents
+R tbolts.vault@taskmaster | Dies
+R tbolts.vault@bob | The only survivor of the Sentry project
+T bw.yelena_val>tbolts.vault | Yelena works for Valentina.
+T fatws.walker>tbolts.vault | Walker is Valentina's man.
+T aw.janet>tbolts.vault | Ghost has been healed.
+E tbolts.void | The Void covers New York in shadow | Bob's dark side, the Void, traps people in rooms of shame. Yelena steps into the darkness and saves Bob.
+R tbolts.void@bob | His dark side becomes the Void; Yelena saves him
+R tbolts.void@yelena | Walks into the Void's darkness and pulls Bob out of his loneliness
+R tbolts.void@red_guardian | Protects civilians in New York from the Void
+R tbolts.void@bucky | Joins the team and fights the Void
+R tbolts.void@walker | Rescues civilians from the shadows
+R tbolts.void@ghost | Rescues civilians from the shadows
+T tbolts.vault>tbolts.void | Valentina turns Bob into a weapon.
+E tbolts.new_avengers | "The New Avengers" | Valentina presents the team to the public as the "New Avengers". Fourteen months later the Fantastic Four's ship enters Earth.
+R tbolts.new_avengers@valentina | Introduces the team to the public as the "New Avengers" and claims them
+R tbolts.new_avengers@yelena | Becomes the face of the New Avengers
+R tbolts.new_avengers@bucky | Becomes a member of the New Avengers
+T tbolts.void>tbolts.new_avengers | The team saves New York.
+T bnw.red_hulk>tbolts.new_avengers | The Avengers haven't been rebuilt; the gap gets filled.
+E ironheart.hood | Riri and the Hood | Expelled from MIT, Riri joins Parker Robbins's crew for money; the Hood's cloak has a demonic source.
+R ironheart.hood@riri | Funds her new armor
+R ironheart.hood@hood | Leads the crew Riri joins, wearing an enchanted cloak
+T wf.shuri_bp>ironheart.hood | Riri comes back from Wakanda.
+E ironheart.mephisto | A deal with Mephisto | After stopping the Hood, Riri is faced with Mephisto's offer and makes a deal.
+R ironheart.mephisto@riri | Accepts Mephisto's offer and makes a deal with him
+R ironheart.mephisto@mephisto | Appears before Riri as the source of the Hood's cloak
+R ironheart.mephisto@hood | Is defeated by Riri
+T ironheart.hood>ironheart.mephisto | The cloak's source is Mephisto.
+E x97.genosha | The Genosha massacre | A giant Sentinel attacks Genosha, the mutant homeland; Gambit dies.
+R x97.genosha@magneto_97 | Is wounded in the attack as Genosha's leader
+R x97.genosha@gambit | Dies
+R x97.genosha@bastion | Is behind the Sentinel that attacks Genosha
+E x97.emp | Magneto blacks out the world | Magneto shuts down technology with a worldwide magnetic pulse.
+R x97.emp@magneto_97 | Shuts down technology with a worldwide magnetic pulse
+R x97.emp@cyclops_97 | Leads the X-Men against Magneto
+T x97.genosha>x97.emp | Revenge for the massacre.
+E x97.scatter | The X-Men are scattered through time | After Bastion's defeat, some X-Men are thrown to different points in time; Apocalypse's shadow falls over the future.
+R x97.scatter@cyclops_97 | Is thrown through time after the fight with Bastion
+R x97.scatter@morph | Takes part in the final fight with Bastion
+R x97.scatter@apocalypse_97 | Confronts the scattered X-Men
+R x97.scatter@bastion | Is defeated by the X-Men
+T x97.emp>x97.scatter | The final battle.
+E yfnsm.osborn | Peter, Osborn's intern | In this universe the spider that bites Peter Parker comes from an anomaly; Peter starts interning with Norman Osborn.
+R yfnsm.osborn@peter_yf | Becomes Spider-Man after a bite from a spider that came out of an anomaly
+R yfnsm.osborn@norman_yf | Takes Peter on as an intern

@@ -1,0 +1,126 @@
+# FAZ 1 (2008-2012)
+P im1 | Iron Man | film | 2008 | mcu | Faz 1
+P ih | The Incredible Hulk | film | 2008 | mcu | Faz 1
+P im2 | Iron Man 2 | film | 2010 | mcu | Faz 1
+P thor1 | Thor | film | 2011 | mcu | Faz 1
+P cafa | Captain America: The First Avenger | film | 2011 | mcu | Faz 1
+P av1 | The Avengers | film | 2012 | mcu | Faz 1
+
+# --- Captain America: The First Avenger (zaman olarak en eski) ---
+E cafa.tesseract | 1942 | cafa | Schmidt Tesseract'ı ele geçirir | HYDRA lideri Johann Schmidt, Norveç'teki Tønsberg'de saklanan Tesseract'ı alır ve enerjisiyle çağının ötesinde silahlar yaptırır.
+@ redskull=Taşı bulup HYDRA'nın silah programına bağlar; zola=Taşın enerjisini silaha çevirir
+& space, hydra
+E cafa.serum | 1943 | cafa | Steve süper asker olur | Erskine, cılız ama cesur Steve Rogers'ı serum için seçer. Deneyden hemen sonra HYDRA ajanı Erskine'i öldürür; formül onunla birlikte kaybolur.
+@ steve=Serumu alan tek başarılı denek; erskine=Öldürülür; peggy=Programın subayı olarak Steve'in seçilmesini destekler; howard=Steve'i dönüştüren Vita-Ray makinesini çalıştırır
+& serum
+E cafa.rescue | 1943 | cafa | Steve 107. Piyade'yi kurtarır | Gösteri maskotu olarak kullanılan Steve, yakalanan Bucky ve birliğini kurtarmak için emir dinlemeden HYDRA üssüne sızar.
+@ steve=Tek başına üssü basar; bucky=Zola'nın masasında deney görürken Steve tarafından kurtarılır; redskull=Kaçış sırasında Steve'e maskesinin altındaki kızıl yüzünü gösterir
+< cafa.serum = Serum Steve'e bu baskını yapabilecek gücü verir.
+E cafa.bucky_fall | 1944 | cafa | Bucky trenden düşer | Zola'yı yakalama baskınında Bucky uçuruma düşer. Ölü sanılır; aslında Zola'nın deneyleri onu hayatta tutar.
+@ bucky=Düşer, HYDRA tarafından bulunur; steve=Trenden düşen Bucky'yi yakalayamaz; zola=Trende yakalanıp HYDRA'nın sırlarını anlatmak zorunda kalır
+< cafa.rescue = Bucky'nin daha önceki deneyleri onu düşüşten sağ çıkaracak hâle getirmiştir.
+E cafa.valkyrie | 1945 | cafa | Steve uçağı buza indirir | Schmidt Tesseract'a dokunup kaybolur; Steve bombalı uçağı Arktik'e indirip buzda donar. Howard Stark taşı okyanustan çıkarır.
+@ steve=Bombalı uçağı Arktik buzuna indirip kendini feda eder; redskull=Tesseract tarafından Vormir'e fırlatılır; howard=Okyanusta Steve'i ararken Tesseract'ı bulur; peggy=Son telsiz konuşmasını yapar
+& space, vormir
+< cafa.tesseract = Tesseract'la çalışan uçak ABD'yi hedefler.
+E cafa.wake | 2011 | cafa | Steve 70 yıl sonra uyanır | Buzda bulunan Steve, S.H.I.E.L.D. tesisinde uyanır ve dünyanın onsuz yetmiş yıl ilerlediğini öğrenir.
+@ steve=Yeni bir yüzyılda uyanır; fury=Uyanan Steve'e 70 yıl uyuduğunu söyler
+& shield
+< cafa.valkyrie = Buzdaki uçak bulunur.
+
+# --- Iron Man ---
+E im1.cave | 2008 | im1 | Tony mağarada esir düşer | Afganistan'da kendi silahlarıyla saldırıya uğrayan Tony, On Halka'ya esir düşer. Yinsen'le birlikte göğsündeki şarapneli durduran ark reaktörünü ve ilk zırhı yapar.
+@ tony=Esir düşer, zırhı yapar; yinsen=Tony'nin kalbine mıknatıs takar, kaçışı sağlamak için kendini feda eder
+& ten_rings, arc
+E im1.stark_ind | 2008 | im1 | Stark Industries silah üretimini bırakır | Dönen Tony, şirketin silah üretimini durdurduğunu açıklar ve Mark II, Mark III zırhlarını geliştirir.
+@ tony=Şirketinin silah üretimini basın önünde durdurur; pepper=Asistan olarak Tony'nin kararının şirketteki yükünü taşır; rhodey=Ordu adına Tony'nin silahları bırakma kararına itiraz eder
+< im1.cave = Kendi silahlarının teröristlerde olduğunu görmek Tony'yi değiştirir.
+E im1.obadiah | 2008 | im1 | Obadiah'ın ihaneti | Tony'nin kaçırılmasını Obadiah'ın düzenlediği ortaya çıkar. Obadiah ark reaktörünü sökerek Iron Monger zırhına geçer, yenilir.
+@ obadiah=Ölür; tony=Reaktörünü geri alıp kazanır; pepper=Reaktörü aşırı yükleyerek Obadiah'ı durdurur; coulson=S.H.I.E.L.D. adına destek verir
+& arc, shield
+< im1.stark_ind = Silah işini bırakmak Obadiah'ı harekete geçirir.
+E im1.reveal | 2008 | im1 | "Ben Iron Man'im" | Tony basın toplantısında kimliğini açıklar. Evinde bekleyen Fury, Avengers Girişimi'nden söz eder.
+@ tony=Basın toplantısında "Iron Man benim" diyerek kimliğini açıklar; fury=Tony'nin evinde belirip ona Avengers Girişimi'nden söz eder
+< im1.obadiah = Savaşın ardından gizlilik imkânsızlaşır.
+
+# --- The Incredible Hulk ---
+E ih.origin | 2003 | ih | Gama deneyi Hulk'u doğurur | Ross'un süper asker programını yeniden canlandırma denemesinde Banner gama ışınına maruz kalır ve Hulk ortaya çıkar.
+@ bruce=Gama ışınına maruz kalıp ilk kez Hulk'a dönüşür; ross=Süper asker serumunu yeniden yaratmayı amaçlayan programı yönetir; betty=Laboratuvardaki dönüşüm sırasında yaralanır
+& serum
+?< cafa.serum = Ordunun kayıp serumu yeniden yaratma çabası Banner'ın deneyinin arka planıdır.
+> shehulk.origin = Bruce'un gama ışınlı kanı Jennifer'ı da dönüştürür.
+E ih.blonsky | 2008 | ih | Blonsky Abomination'a dönüşür | Hulk'a yenilen asker Emil Blonsky, önce serumu, ardından Banner'ın kanını alıp Abomination'a dönüşür; Harlem'i yıkar.
+@ blonsky=Serum ve Banner'ın kanıyla Abomination'a dönüşür, Hulk'a yenilir; bruce=Harlem'i yıkan Abomination'ı Hulk olarak durdurur; sterns=Banner'ın kanını Blonsky'ye verir; ross=Hulk'u yakalamak için Blonsky'ye serum verdirir
+& nyc
+< ih.origin = Ross Hulk'u yakalamak için Blonsky'yi güçlendirir.
+E ih.sterns | 2008 | ih | Sterns'in dönüşümü başlar | Banner'ın kanı Sterns'in açık yarasına damlar ve kafatası büyümeye başlar.
+@ sterns=Banner'ın kanı yarasına bulaşınca kafatası büyümeye başlar
+< ih.blonsky = Harlem kaosunda kan Sterns'e bulaşır.
+E ih.tony_ross | 2008 | ih | Tony, Ross'la konuşur | Tony bir barda Ross'a bir ekip kurulduğunu söyler.
+@ tony=Barda Ross'a bir süper kahraman ekibi kurulduğunu söyler; ross=Tony'nin ekip kurma sözlerini kuşkuyla dinler
+
+?> av1.assemble = Tony'nin Ross'a söz ettiği ekip, Avengers Girişimi olarak toplanır.
+# --- Iron Man 2 ---
+E im2.vanko | 2010 | im2 | Whiplash Monako'da saldırır | Babası Anton'un Howard tarafından dışlandığını düşünen Ivan Vanko, kendi ark reaktörüyle Monako yarışında Tony'ye saldırır.
+@ vanko=Babası Anton'un intikamını almak için Tony'ye Monako yarışında saldırır; tony=Pistte Vanko'nun elektrik kırbaçlarından zırhıyla kurtulur; hammer=Rakibi Tony'ye karşı kullanmak için Vanko'yu hapisten kaçırır
+& arc
+< im1.reveal = Tony'nin kimliğini açıklaması onu hedef yapar.
+E im2.palladium | 2010 | im2 | Palladyum zehirlenmesi ve yeni element | Reaktör Tony'yi zehirler. Howard'ın bıraktığı kayıttan ipucuyla Tony yeni bir element sentezler.
+@ tony=Yeni bir element sentezleyerek reaktör zehirlenmesinden kurtulur; fury=Tony'ye babası Howard'ın notlarını ve film kayıtlarını getirir; natasha=Natalie Rushman kimliğiyle izler; howard=Bıraktığı kayıtta Tony'ye yeni elementin ipucunu verir
+& arc, shield
+E im2.war_machine | 2010 | im2 | Rhodey War Machine olur | Sarhoş Tony'nin partisi kavgaya dönünce Rhodey bir zırhı alıp orduya götürür.
+@ rhodey=Tony'nin zırhlarından birini alıp orduya teslim eder; tony=Doğum günü partisinde sarhoş hâlde zırhla kontrolden çıkar
+< im2.palladium = Ölümcül zehirlenme Tony'yi savurur.
+E im2.expo | 2010 | im2 | Stark Expo saldırısı | Vanko, Hammer'ın dronlarını ele geçirir; Tony ve Rhodey birlikte onları durdurur.
+@ vanko=Ölür; tony=Ele geçirilmiş dron ordusundan Expo'yu kurtarır; rhodey=War Machine zırhıyla Tony'nin yanında dronlara karşı savaşır; hammer=Vanko'yla işbirliği ortaya çıkınca tutuklanır; natasha=Hammer'ın tesisine sızıp Rhodey'nin zırhını Vanko'dan kurtarır
+< im2.vanko = Hammer'ın kaçırdığı Vanko dron ordusunu kurar.
+< im2.war_machine = War Machine zırhı Hammer'ın silahlarıyla donatılır.
+
+?> av1.assemble = Expo'dan sonra Fury, Tony'yi girişime danışman olarak alır.
+# --- Thor ---
+E thor1.coronation | 2011 | thor1 | Thor'un taç giyme töreni bozulur | Buz devlerinin sızması üzerine Thor emre karşı gelip Jotunheim'a saldırır ve savaş çıkarır.
+@ thor=Emre karşı gelip Jotunheim'a saldırarak barışı bozar; loki=Buz devlerini gizlice içeri sokar; odin=Jotunheim'da oğlunu kurtarıp savaşı durdurur
+& asgard
+E thor1.exile | 2011 | thor1 | Thor Dünya'ya sürülür | Odin, Thor'un gücünü ve Mjölnir'i alıp onu Dünya'ya sürer. Çekiç New Mexico'ya düşer.
+@ thor=Gücü elinden alınmış bir ölümlü olarak Dünya'ya sürülür; odin=Thor'u kibri yüzünden gücünü ve çekicini alarak cezalandırır; jane=Çölde arabasıyla çarptığı Thor'u bulur; selvig=Jane'le birlikte gökyüzündeki anomaliyi inceler; darcy=İlk karşılaşmada Thor'u elektroşok tabancasıyla bayıltır
+& mjolnir
+< thor1.coronation = Jotunheim saldırısının bedeli.
+E thor1.loki_truth | 2011 | thor1 | Loki kökenini öğrenir | Loki, Laufey'nin oğlu bir buz devi olduğunu öğrenir; Odin uykuya dalınca tahtı alır.
+@ loki=Gerçeği öğrenir, tahta geçer; odin=Loki'yle tartışırken Odin uykusuna dalar; frigga=Odin uyurken tahtı Loki'ye bırakır
+< thor1.coronation = Jotunheim'daki temas Loki'nin gerçek doğasını açığa çıkarır.
+E thor1.destroyer | 2011 | thor1 | Destroyer ve Thor'un layık oluşu | Loki, Destroyer'ı Dünya'ya yollar. Thor masumları korumak için kendini feda edince layık olur ve çekici geri çağırır.
+@ thor=Kasabayı korumak için kendini feda edince çekice layık olur; loki=Thor'u öldürmek için Destroyer zırhını Dünya'ya yollar; coulson=S.H.I.E.L.D. adına çekicin düştüğü bölgeyi kuşatır
+& mjolnir, shield
+< thor1.exile = Sürgün Thor'u alçakgönüllü yapar.
+< thor1.loki_truth = Tahttaki Loki, Thor'u yok etmeye çalışır.
+E thor1.bifrost | 2011 | thor1 | Bifrost kırılır, Loki düşer | Thor, Jotunheim'ı yok etmeye kalkan Loki'yi durdurmak için Bifrost'u kırar. Loki boşluğa düşer; Thanos'un eline geçecektir.
+@ thor=Köprüyü kırar, Jane'den ayrı kalır; loki=Bifrost kırılırken köprüden boşluğa düşer; odin=Uykusundan uyanıp düşen iki oğlunu tutar
+< thor1.destroyer = Thor'un dönüşü Loki'nin planını çökertir.
+E thor1.selvig | 2011 | thor1 | Fury, Selvig'e Tesseract'ı gösterir | Sahne sonunda Fury, Selvig'e Tesseract'ı gösterir; Selvig'in zihninde görünmeyen Loki vardır.
+@ selvig=Fury'nin Tesseract projesinde çalışmayı kabul eder; fury=Selvig'e S.H.I.E.L.D.'in sakladığı Tesseract'ı gösterir; loki=Görünmeden Selvig'in zihnine sızmıştır
+& space, shield
+< thor1.bifrost = Boşluğa düşen Loki hayatta kalıp Dünya'ya göz diker.
+< cafa.valkyrie = Howard'ın bulduğu Tesseract S.H.I.E.L.D.'dedir.
+
+# --- The Avengers ---
+E av1.loki_arrives | 2012 | av1 | Loki Asa ile gelir | Thanos'un desteklediği Loki, Tesseract'ın açtığı geçitten S.H.I.E.L.D. tesisine iner, taşı çalar, Clint ve Selvig'in zihnini Asa'yla ele geçirir.
+@ loki=Geçitten inip Tesseract'ı S.H.I.E.L.D. tesisinden çalar; thanos=Asa'yı ve Chitauri'yi sağlar; clint=Asa'nın dokunuşuyla zihni Loki'nin kontrolüne geçer; selvig=Asa'yla zihni ele geçirilip portal için çalışmaya başlar; fury=Çöken tesisten Tesseract'ı kaybederek kaçar; hill=Çökmekte olan tesisin tahliyesini yönetir
+& space, mind, shield
+< thor1.selvig = S.H.I.E.L.D.'in Tesseract deneyleri Loki'ye kapı açar.
+E av1.assemble | 2012 | av1 | Fury ekibi toplar | Fury, Natasha, Steve, Bruce ve Tony'yi toplar. Loki Stuttgart'ta yakalanır; Thor kardeşini almak için gelir.
+@ fury=Loki'ye karşı Avengers Girişimi'ni harekete geçirir; natasha=Kalküta'da saklanan Bruce'u ekibe getirir; steve=Ekibin saha lideri olur; tony=Coulson'ın getirdiği dosyayla girişime katılır; bruce=Tesseract'ı bulmak için helikopter gemisindeki laboratuvara gelir; thor=Kardeşi Loki'yi Asgard'a götürmek için gelir
+& avengers
+< im1.reveal = Avengers Girişimi'nin adayları belirlenmiştir.
+< cafa.wake = Steve artık modern dünyadadır.
+< av1.loki_arrives = Loki'nin saldırısı girişimi zorunlu kılar.
+E av1.coulson | 2012 | av1 | Coulson ölür | Loki helikopter gemisine saldırır, Coulson'ı öldürür ve kaçar. Fury bu ölümü ekibi birleştirmek için kullanır.
+@ coulson=Öldürülür; loki=Coulson'ı öldürüp helikopter gemisinden kaçar; bruce=Saldırıda kontrolü kaybedip Hulk'a dönüşür; natasha=Kafasına vurarak Clint'i Loki'nin kontrolünden kurtarır; clint=Loki'nin zihin kontrolünden kurtulup ekibe döner
+< av1.assemble = Loki bilerek yakalanıp ekibi içeriden böler.
+E av1.nyc | 2012 | av1 | New York Muharebesi | Chitauri portalı açılır, Avengers ilk kez birlikte savaşır. Tony nükleer füzeyi portalın içine taşır ve Thanos'un ordusunu görür; Natasha portalı Asa'yla kapatır.
+@ tony=Şehre atılan nükleer füzeyi portaldan uzaya geçirir; steve=Sokak sokak savaşı yönetip ekibe görev dağıtır; thor=Chitauri dalgasını şimşekle durdurur; bruce=İlk kez Hulk'u isteyerek ortaya çıkarıp kontrol eder; natasha=Selvig'in kurduğu cihazdaki portalı Asa'yla kapatır; clint=Çatılardan oklarla Chitauri'yi avlar; loki=Hulk'a yenilip Avengers'a teslim olur
+& nyc, space, mind, avengers
+< av1.coulson = Coulson'ın ölümü ekibi birleştirir.
+E av1.after | 2012 | av1 | Tesseract Asgard'a, Asa S.H.I.E.L.D.'e | Thor, Loki'yi ve Tesseract'ı Asgard'a götürür. Asa S.H.I.E.L.D.'de kalır; içerideki HYDRA'ya geçecektir. Thanos'a başarısızlık haber verilir.
+@ thor=Taşı ve Loki'yi götürür; thanos=Loki'nin yenildiği haberini alır
+& space, mind, asgard
+< av1.nyc = Savaşın sonunda taşlar dağıtılır.

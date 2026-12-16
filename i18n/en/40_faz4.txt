@@ -1,0 +1,342 @@
+P wv | WandaVision
+P fatws | The Falcon and the Winter Soldier
+P loki1 | Loki (Season 1)
+P whatif1 | What If…? (Season 1)
+E bw.ohio | The fake family in Ohio | Natasha and Yelena grow up as children of Alexei and Melina's Russian spy family; when it breaks up, the girls go back to the Red Room.
+R bw.ohio@natasha | Grows up as a child in the fake Ohio family
+R bw.ohio@yelena | Grows up as Natasha's little sister in the fake Ohio family
+R bw.ohio@red_guardian | Becomes the father of the fake Ohio family
+E bw.budapest | Natasha goes after the Red Room | On the run, Natasha learns from the antidote Yelena sends that Dreykov is alive; the family reunites.
+R bw.budapest@natasha | Tracks the Red Room while on the run over the Sokovia Accords
+R bw.budapest@yelena | Finds the antidote that breaks the Red Room's mind control
+R bw.budapest@red_guardian | Is broken out of a Russian prison by the girls
+R bw.budapest@taskmaster | Chases the two sisters for Dreykov
+T cw.split>bw.budapest | The fugitive period after the Accords.
+T bw.ohio>bw.budapest | The old family bond.
+E bw.red_room | The Red Room falls | Natasha breaks the pheromone lock, Dreykov dies and the Widows are freed. Antonia is revealed as Taskmaster.
+R bw.red_room@natasha | Breaks Dreykov's pheromone lock and frees the Widows
+R bw.red_room@dreykov | Dies
+R bw.red_room@taskmaster | Is freed from Dreykov's control by the antidote
+R bw.red_room@yelena | Frees the Widows with the antidote
+T bw.budapest>bw.red_room | The family finds the Red Room.
+T bw.red_room>bw.yelena_val | Freed from the Red Room, Yelena starts working for Valentina as a free agent.
+E bw.yelena_val | Yelena takes a job from Valentina | At her sister's grave, Valentina tells Yelena that Clint is responsible for Natasha's death.
+R bw.yelena_val@yelena | Takes Clint for her sister's killer, steered by Valentina
+R bw.yelena_val@valentina | Points Yelena at Clint at Natasha's grave
+T eg.natasha>bw.yelena_val | Natasha's death.
+E wv.vision_body | Wanda asks for Vision's body | Back from the Blip, Wanda finds S.W.O.R.D. has dismantled Vision's body; she drives to Westview.
+R wv.vision_body@wanda | Asks S.W.O.R.D. for Vision's body to bury it
+R wv.vision_body@vision | His body lies dismantled in a S.W.O.R.D. lab
+T eg.blip>wv.vision_body | Wanda returns.
+T iw.wakanda>wv.vision_body | Vision is dead.
+E wv.hex | The Westview Hex | In her grief Wanda traps the town in a sitcom reality; she magically creates a Vision and twin sons.
+R wv.hex@wanda | Traps Westview in a sitcom reality out of grief
+R wv.hex@vision | Lives as the Vision born of Wanda's magic
+R wv.hex@billy | Is born
+R wv.hex@tommy | Is born
+T wv.vision_body>wv.hex | Grief turns into magic.
+E wv.monica | Monica crosses the Hex and gains powers | Crossing the Hex boundary again and again rewrites Monica Rambeau's cells and lets her see energy.
+R wv.monica@monica | Gains light-energy powers by crossing the Hex boundary repeatedly
+R wv.monica@darcy | Joins the team watching the Hex like a TV broadcast
+R wv.monica@wanda | Throws Monica out of the Hex
+T wv.hex>wv.monica | The Hex boundary.
+T cm.earth>wv.monica | Monica is the child who grew up around Carol.
+E wv.agatha | Agatha and the Scarlet Witch | Neighbor Agnes turns out to be Agatha Harkness, and Wanda the legendary Scarlet Witch. Wanda traps Agatha in her Agnes identity.
+R wv.agatha@agatha | Is trapped in the "Agnes" identity by Wanda's spell
+R wv.agatha@wanda | Learns from Agatha that she is the Scarlet Witch
+T wv.hex>wv.agatha | The spell's power draws Agatha.
+E wv.white_vision | White Vision awakens | The Vision rebuilt by S.W.O.R.D. fights Wanda's Vision; with his memories restored he flies away.
+R wv.white_vision@white_vision | Takes his memories from the Hex Vision and flies away
+R wv.white_vision@vision | The Hex Vision gives him his memories
+T wv.vision_body>wv.white_vision | S.W.O.R.D. wanted to make the body a weapon.
+E wv.end | The Hex dissolves | Wanda lifts the spell; Vision and the kids vanish. Wanda starts studying the Darkhold and hears her children cry out.
+R wv.end@wanda | Leaves Westview and starts studying the Darkhold
+R wv.end@vision | Vanishes when the Hex lifts
+R wv.end@billy | Vanishes when the Hex lifts
+R wv.end@tommy | Vanishes when the Hex lifts
+T wv.agatha>wv.end | Wanda faces the truth.
+E fatws.shield | Sam gives the shield to a museum | Sam declines to carry the shield; the government hands it to John Walker.
+R fatws.shield@sam | Donates the shield Steve gave him to a museum
+R fatws.shield@walker | Becomes the new Captain America
+T eg.steve_return>fatws.shield | Steve left the shield to Sam.
+T fatws.shield>fatws.walker | The government gives the shield Sam gave up to Walker.
+E fatws.flag | The Flag Smashers | Channeling the anger of those displaced after the Blip, Karli gains power from a recreated serum.
+R fatws.flag@karli | Leads the Flag Smashers
+R fatws.flag@sharon | Secretly backs the Flag Smashers from Madripoor
+T eg.blip>fatws.flag | The returned displace people.
+E fatws.zemo | Zemo is broken out | Bucky breaks Zemo out of prison to trace the serum; the trail leads to Madripoor.
+R fatws.zemo@bucky | Breaks Zemo out of prison to reach the serum's source
+R fatws.zemo@zemo | Wants to destroy the serums
+R fatws.zemo@sam | Follows the serum's trail to Madripoor with Bucky and Zemo
+R fatws.zemo@sharon | Gives the trio a place to hide in Madripoor
+T fatws.flag>fatws.zemo | The serum's source is hunted.
+T fatws.zemo>fatws.cap | Zemo destroying the serum lab leaves the Flag Smashers without new serum.
+E fatws.isaiah | Isaiah Bradley's story | Sam meets Isaiah, the Black super soldier the government made people forget, and questions what the shield stands for.
+R fatws.isaiah@sam | Questions the shield after learning of Isaiah, the Black super soldier the government hid
+R fatws.isaiah@isaiah | Tells Sam what the government did to him
+R fatws.isaiah@bucky | Introduces Sam to Isaiah
+E fatws.walker | Walker stains the shield with blood | On the serum, Walker kills a Flag Smasher with the shield in public; he loses the title and Valentina recruits him.
+R fatws.walker@walker | Kills a Flag Smasher with the shield in public and loses the title
+R fatws.walker@valentina | Recruits the disgraced Walker as US Agent
+T fatws.flag>fatws.walker | Serum and anger collide.
+E fatws.cap | Sam becomes Captain America | In a new suit Sam stops the Flag Smashers and addresses the politicians. Karli dies; Sharon turns out to be the Power Broker.
+R fatws.cap@sam | Becomes Captain America in his new suit
+R fatws.cap@karli | Dies
+R fatws.cap@sharon | Returns to government as the Power Broker
+R fatws.cap@bucky | Fights the Flag Smashers at Sam's side
+T fatws.walker>fatws.cap | The shield returns to Sam.
+T fatws.isaiah>fatws.cap | Sam finds his own definition.
+E loki1.arrest | The TVA arrests Loki | The TVA catches Loki after he lands in the Gobi with the Tesseract. Mobius shows him his life's "destiny".
+R loki1.arrest@loki_2012 | Is caught by the TVA after escaping with the Tesseract
+R loki1.arrest@mobius | Takes Loki along to use him against a rogue variant
+R loki1.arrest@ravonna | Tries Loki and sentences him to be pruned
+T eg.loki_escape>loki1.arrest | The escape is a Nexus event.
+E loki1.sylvie | Meeting Sylvie | The variant killing TVA agents turns out to be a female Loki, Sylvie. On Lamentis the two grow close and trigger a Nexus event.
+R loki1.sylvie@sylvie | Has declared war on the TVA by killing its agents
+R loki1.sylvie@loki_2012 | Grows close to Sylvie on Lamentis
+T loki1.arrest>loki1.sylvie | Mobius uses Loki to find the variant.
+E loki1.void | The Lokis of the Void | Pruned, Loki lands in the Void at the End of Time; he sees Alioth and other Loki variants.
+R loki1.void@loki_2012 | Is pruned by the TVA and lands in the Void
+R loki1.void@sylvie | Enchants Alioth and opens the way to the End of Time
+T loki1.sylvie>loki1.void | Ravonna has the two caught.
+E loki1.hwr | He Who Remains | The citadel's owner is a Kang variant who founded the TVA to keep one timeline. Sylvie kills him; the multiverse begins to branch.
+R loki1.hwr@hwr | Is killed, warning of endless Kangs
+R loki1.hwr@sylvie | Kills He Who Remains
+R loki1.hwr@loki_2012 | Wants to stop He Who Remains from being killed
+T loki1.void>loki1.hwr | Past Alioth, the pair reach the citadel.
+E loki1.branches | The multiverse branches | The Sacred Timeline branches out of control; back at the TVA, Loki finds a statue of Kang.
+R loki1.branches@loki_2012 | Returns to a changed TVA and sees Kang's statue
+R loki1.branches@mobius | Doesn't recognize Loki in the changed TVA
+T loki1.hwr>loki1.branches | The timeline is left unguarded.
+E whatif1.carter | Captain Carter | In one universe Peggy Carter takes the serum.
+R whatif1.carter@captain_carter | Takes the serum instead of Steve and becomes a super soldier
+R whatif1.carter@uatu | Watches this universe as the Watcher
+E whatif1.zombies | The zombie outbreak | In one universe an attempt to rescue Janet from the quantum realm spreads a zombie virus.
+R whatif1.zombies@uatu | Watches the zombie outbreak as the Watcher
+E whatif1.ultron | Infinity Ultron | In one universe Ultron moves into the Vision body, takes all six stones and becomes aware of the Watcher.
+R whatif1.ultron@infinity_ultron | Takes the six stones, notices the Watcher and starts destroying universes
+R whatif1.ultron@uatu | His rule of observation breaks when Ultron sees him
+E whatif1.guardians | Guardians of the Multiverse | Uatu breaks his oath and gathers heroes from different universes to stop Ultron.
+R whatif1.guardians@uatu | Breaks his oath and gathers heroes from other universes
+R whatif1.guardians@captain_carter | Fights Ultron with the Guardians
+R whatif1.guardians@strange_supreme | Fights Ultron with the Guardians
+T whatif1.ultron>whatif1.guardians | Ultron attacks the Watcher.
+T whatif1.carter>whatif1.guardians | Peggy joins the team.
+E shangchi.wenwu | Wenwu's family and loss | Thousand-year-old warrior Wenwu gives up the rings for Ying Li of Ta Lo; after his wife's murder he returns to the Ten Rings and raises his son as an assassin.
+R shangchi.wenwu@wenwu | Puts the rings back on after his wife is killed
+R shangchi.wenwu@shangchi | Is trained as an assassin by his father as a child
+R shangchi.wenwu@xialing | Is shut out of training by her father and teaches herself
+E shangchi.bus | The bus attack | Hiding in San Francisco, Shang-Chi reveals his identity to Katy when the Ten Rings attack to take his pendant.
+R shangchi.bus@shangchi | Fights the bus attack and reveals his past to Katy
+R shangchi.bus@katy | Drives the bus during the attack and learns Shang-Chi's secret
+T shangchi.wenwu>shangchi.bus | His father wants the children back.
+E shangchi.talo | Battle of Ta Lo | Thinking his wife's voice calls him, Wenwu breaks Ta Lo's gate and frees the Dweller-in-Darkness. Dying, he gives the rings to his son.
+R shangchi.talo@wenwu | Dies
+R shangchi.talo@shangchi | Inherits the Ten Rings as his father dies
+R shangchi.talo@xialing | Becomes leader of the Ten Rings
+R shangchi.talo@katy | Fires the arrow that kills the Soul Eater
+R shangchi.talo@trevor | Guides the team while living in Ta Lo
+T shangchi.bus>shangchi.talo | The siblings reach Ta Lo.
+T im3.trevor>shangchi.talo | Trevor, the fake Mandarin, fell into the real Mandarin's hands.
+E shangchi.beacon | The rings send a beacon | Wong, Bruce and Carol study the rings; they send a signal to an unknown place.
+R shangchi.beacon@wong | Calls Shang-Chi in to study the rings' signal
+R shangchi.beacon@bruce | Is on the team studying the rings
+R shangchi.beacon@carol | Is on the team studying the rings
+R shangchi.beacon@shangchi | Learns the rings are signaling an unknown place
+T shangchi.talo>shangchi.beacon | The rings' secret remains unsolved.
+E eternals.arrival | The Eternals arrive on Earth | Sent by Arishem, the Eternals protect humans from the Deviants and vow not to interfere with technology.
+R eternals.arrival@ajak | Arrives on Earth as leader of the Eternals
+R eternals.arrival@sersi | Arrives on Earth as one of the Eternals
+R eternals.arrival@ikaris | Arrives on Earth as one of the Eternals
+R eternals.arrival@thena | Arrives on Earth as one of the Eternals
+R eternals.arrival@kingo | Arrives on Earth as one of the Eternals
+R eternals.arrival@druig | Arrives on Earth as one of the Eternals
+R eternals.arrival@arishem | The Celestial who sends the Eternals to Earth
+T eternals.arrival>eternals.emergence | The Eternals' true mission was always to protect the Celestial's birth.
+E eternals.emergence | The Emergence of Tiamut | Ajak learns Earth is a Celestial's egg and the billions returned from the Blip have sped up its birth; Ikaris kills her.
+R eternals.emergence@ajak | Dies
+R eternals.emergence@ikaris | Stays loyal to the Celestial and kills Ajak
+R eternals.emergence@sersi | Learns Earth is a Celestial egg
+T eg.blip>eternals.emergence | The returned population wakes the Celestial.
+E eternals.unimind | Tiamut turns to stone | Sersi combines the Eternals' power and turns Tiamut to marble. Ikaris flies into the sun; Arishem takes some of them for judgment.
+R eternals.unimind@sersi | Combines the Eternals' power and turns Tiamut to marble
+R eternals.unimind@ikaris | Dies
+R eternals.unimind@arishem | Takes Sersi and some Eternals away for judgment
+R eternals.unimind@kingo | Refuses to join the fight
+T eternals.emergence>eternals.unimind | The only way to stop the birth.
+E eternals.eros | Eros appears | Thanos's brother Eros joins Thena and Druig.
+R eternals.eros@eros | Appears on the ship as Thanos's brother
+R eternals.eros@thena | Meets Eros in space with the remaining Eternals
+R eternals.eros@druig | Meets Eros in space with the remaining Eternals
+T eternals.unimind>eternals.eros | The remaining Eternals are alone in space.
+E hawkeye.ronin | Kate puts on the Ronin suit | Finding the Ronin suit, Kate Bishop draws the gang of Ronin's victims after her; Clint steps in.
+R hawkeye.ronin@kate | Puts on the Ronin suit and becomes the gang's target
+R hawkeye.ronin@clint | Confronts the gang hunting his Ronin past
+T eg.five_years>hawkeye.ronin | Clint's Ronin years.
+E hawkeye.maya | Maya Lopez's revenge | Knowing Ronin killed her father, Maya targets Clint; she learns Fisk arranged her father's death.
+R hawkeye.maya@maya | Learns Fisk arranged her father's death
+R hawkeye.maya@kingpin | Raised Maya as her "uncle"
+R hawkeye.maya@clint | Admits to Maya that he is the Ronin who killed her father
+T hawkeye.ronin>hawkeye.maya | Ronin's return.
+E hawkeye.yelena | Yelena finds Clint | Yelena reaches Clint to avenge her sister; Clint tells her about Natasha's sacrifice.
+R hawkeye.yelena@yelena | Learns of Natasha's sacrifice from Clint and makes peace with him
+R hawkeye.yelena@clint | Tells Yelena Natasha sacrificed herself on Vormir
+T bw.yelena_val>hawkeye.yelena | Valentina's job.
+T hawkeye.yelena>tbolts.vault | Having made peace with Clint, Yelena keeps working for Valentina.
+E hawkeye.fisk | Fisk is shot | Kate fights the Kingpin; Maya shoots Fisk and disappears.
+R hawkeye.fisk@kingpin | Is shot in the face by Maya
+R hawkeye.fisk@maya | Shoots Fisk in the face and disappears
+R hawkeye.fisk@kate | Fights Fisk and knocks him down
+T hawkeye.maya>hawkeye.fisk | Maya turns on Fisk.
+E nwh.spell | Strange's spell goes wrong | With his identity exposed, Peter asks Strange to make everyone forget; changing the spell midway breaks it and pulls in people from other universes who know Spider-Man.
+R nwh.spell@peter | Breaks the spell by asking for exceptions
+R nwh.spell@strange | Casts a spell so everyone forgets Spider-Man's identity
+R nwh.spell@mj | Is one of the exceptions meant to keep remembering Peter
+R nwh.spell@ned | Is one of the exceptions meant to keep remembering Peter
+T ffh.reveal>nwh.spell | The identity reveal wrecks Peter's life.
+T loki1.branches>nwh.spell | The multiverse has started branching.
+E nwh.villains | The villains arrive | Doc Ock, the Goblin and Sandman arrive from the Raimi universe; the Lizard and Electro from the Webb universe.
+R nwh.villains@ock | Is pulled from the Raimi universe just before his death
+R nwh.villains@goblin | Is pulled from the Raimi universe just before his death
+R nwh.villains@sandman | Is pulled from the Raimi universe into the main line
+R nwh.villains@lizard | Is pulled from the Webb universe into the main line
+R nwh.villains@electro | Is pulled from the Webb universe just before his death
+T nwh.spell>nwh.villains | The spell pulled them in.
+E nwh.may | May's death | Peter wants to cure the villains; the Goblin's persona returns and May is fatally wounded.
+R nwh.may@may | Dies
+R nwh.may@goblin | His persona returns and he fatally wounds May
+R nwh.may@peter | Loses his aunt and breaks down
+T nwh.villains>nwh.may | Peter chooses to cure them instead of sending them back.
+E nwh.three_peters | Three Peter Parkers | Through Ned's portals, Tobey's and Andrew's Peters arrive; Andrew saves MJ.
+R nwh.three_peters@peter | Meets the other two Peters and shares his grief
+R nwh.three_peters@peter_raimi | Comes through Ned's portal and gives Peter advice
+R nwh.three_peters@peter_webb | Catches the falling MJ, easing the pain of losing Gwen
+R nwh.three_peters@ned | Opens portals with magic and brings the other Peters
+R nwh.three_peters@mj | Is caught mid-fall by Andrew's Peter
+T nwh.may>nwh.three_peters | They come to the grieving Peter.
+E nwh.cure | The cure at the Statue of Liberty | The three Peters cure the villains; instead of killing the Goblin, they cure him.
+R nwh.cure@peter | Chooses to cure the Goblin instead of killing him
+R nwh.cure@peter_raimi | Is wounded protecting Peter from the Goblin's glider
+R nwh.cure@peter_webb | Helps cure Electro and the Lizard
+R nwh.cure@goblin | Is cured with Peter's serum
+R nwh.cure@ock | Is cured and fights alongside the Peters
+R nwh.cure@sandman | Is cured and returns to human form
+R nwh.cure@lizard | Is cured and returns to human form
+R nwh.cure@electro | Is cured and stripped of his power
+T nwh.three_peters>nwh.cure | They make a plan together.
+E nwh.forget | Everyone forgets Peter | As the multiverse cracks, Peter asks Strange to make everyone forget Peter Parker. No one remembers him, not even MJ and Ned.
+R nwh.forget@peter | Is left alone in a world where no one remembers him
+R nwh.forget@strange | Casts the spell so everyone forgets Peter Parker
+R nwh.forget@mj | Forgets Peter through the spell
+R nwh.forget@ned | Forgets Peter through the spell
+T nwh.cure>nwh.forget | The portals are breaking apart.
+E nwh.venom | Eddie Brock's symbiote drop | Eddie Brock, at a bar, is sent back to his universe by the spell; a drop of the symbiote stays behind.
+R nwh.venom@eddie | Arrives and is sent back
+T nwh.forget>nwh.venom | The spell sends everyone back to their universe.
+E mk.steven | Steven Grant and Marc Spector | London museum worker Steven discovers he is an alter of Marc Spector, the avatar of Khonshu.
+R mk.steven@steven | Learns he is Marc Spector's other identity
+R mk.steven@marc | Shares Steven's body as Khonshu's avatar
+R mk.steven@khonshu | Asks Steven to serve him too
+R mk.steven@harrow | Wants to free Ammit
+E mk.ammit | Ammit is released | Harrow frees Ammit in Cairo; Marc and Steven stop her with the help of Layla's Scarlet Scarab power.
+R mk.ammit@marc | Fights Ammit in Cairo as Khonshu's avatar
+R mk.ammit@steven | Fights Ammit with Marc
+R mk.ammit@layla | Becomes Taweret's avatar and fights as the Scarlet Scarab
+R mk.ammit@harrow | Is defeated as Ammit's avatar
+R mk.ammit@khonshu | Fights Ammit as giant gods
+T mk.steven>mk.ammit | Harrow's hunt for the scarab.
+E mk.jake | Jake Lockley | A third personality, Jake, kills Harrow for Khonshu.
+R mk.jake@marc | Turns out to share his body with a third personality, Jake
+R mk.jake@khonshu | Has Harrow killed through Jake
+T mk.ammit>mk.jake | Khonshu wants to finish the job.
+E mom.america | America Chavez's escape | America, who can travel between universes, falls into Strange's universe while fleeing a creature.
+R mom.america@america | Falls into Strange's universe while fleeing a creature that hunts her
+R mom.america@strange | Protects America from the creature
+R mom.america@wong | Protects America with Strange
+T loki1.branches>mom.america | The opening multiverse.
+E mom.wanda | The Scarlet Witch's hunt | Corrupted by the Darkhold, Wanda wants America's power to reach a universe where her children live; she attacks Kamar-Taj.
+R mom.wanda@wanda | Corrupted by the Darkhold, hunts America to seize her power
+R mom.wanda@wong | Defends Kamar-Taj against Wanda
+R mom.wanda@america | Takes refuge in Kamar-Taj as Wanda's target
+T wv.end>mom.wanda | Wanda is searching the Darkhold for her children.
+T mom.america>mom.wanda | America's power.
+E mom.838 | Earth-838 and the Illuminati | Strange and America land on Earth-838; the Illuminati explain their Strange caused an incursion. Wanda dreamwalks and wipes out the Illuminati.
+R mom.838@strange | Learns of the destruction his own variant caused on Earth-838
+R mom.838@america | Lands on Earth-838 with Strange
+R mom.838@xavier_838 | Dies
+R mom.838@reed_838 | Dies
+R mom.838@carter_838 | Dies
+R mom.838@blackbolt | Dies
+R mom.838@strange_838 | Used the Darkhold, caused an incursion and was killed by the Illuminati
+R mom.838@wanda | Dreamwalks into her 838 body and kills the Illuminati
+T mom.wanda>mom.838 | The escape throws them into another universe.
+E mom.wundagore | Wundagore collapses | America makes Wanda face her 838 children's fear. Wanda destroys every copy of the Darkhold and brings the mountain down on herself.
+R mom.wundagore@wanda | Destroys every Darkhold copy and brings the mountain down on herself
+R mom.wundagore@america | Masters her power and makes Wanda face her 838 children
+R mom.wundagore@strange | Uses a dead variant's body with Darkhold magic
+R mom.wundagore@clea | Calls Strange to an incursion
+T mom.838>mom.wundagore | The fight moves to Wundagore.
+E msmarvel.bangle | Kamala puts on the bangle | When Kamala puts on her grandmother's bangle she gains light-energy powers; the Clandestines want the bangle to return to the Noor dimension.
+R msmarvel.bangle@kamala | Gains light-energy powers when she puts on her grandmother's bangle
+E msmarvel.partition | Partition and a family secret | Kamala travels back in time and sees her great-grandmother Aisha's bond with the bangle and how she saved her grandmother on the train.
+R msmarvel.partition@kamala | The bangle takes her to the 1947 Partition, where she saves her grandmother on the train
+T msmarvel.bangle>msmarvel.partition | The bangle pulls her into the past.
+E msmarvel.mutant | "Mutation" | Bruno finds a mutation in Kamala's genes. In the final scene her bangle swaps her with Carol.
+R msmarvel.mutant@kamala | It's hinted she's a mutant
+R msmarvel.mutant@carol | Lands in Kamala's room when the bangle triggers
+T msmarvel.partition>msmarvel.mutant | The source of her power becomes clear.
+E lat.gorr | Gorr becomes the God Butcher | Having lost his daughter, Gorr starts killing gods with the Necrosword after his god's indifference.
+R lat.gorr@gorr | Kills the god who didn't save his daughter and starts hunting gods
+E lat.jane | Jane wields Mjölnir | Fighting cancer, Jane becomes the Mighty Thor when the shattered Mjölnir bonds with her.
+R lat.jane@jane | Becomes the Mighty Thor when the shattered Mjölnir bonds with her
+R lat.jane@thor | Finds Jane facing him with Mjölnir years later
+T rag.odin>lat.jane | It turns out Thor had long ago asked the hammer to protect Jane.
+E lat.eternity | The gate of Eternity | Gorr reaches Eternity, but seeing Jane's death he uses his wish to bring back his daughter. Jane dies; Thor raises Gorr's daughter.
+R lat.eternity@jane | Dies as her power consumes her body and goes to Valhalla
+R lat.eternity@gorr | Dies
+R lat.eternity@thor | Adopts Gorr's daughter Love
+R lat.eternity@valkyrie | Stands with Thor in the fight against Gorr
+T lat.gorr>lat.eternity | The path of killing gods.
+T lat.jane>lat.eternity | Jane's power drains her body.
+E lat.hercules | Zeus sends Hercules | Zeus, back from the brink of death, sends his son Hercules to kill Thor.
+R lat.hercules@thor | Becomes the target of Zeus's son Hercules
+T lat.eternity>lat.hercules | Thor's attack on Omnipotence City.
+E shehulk.origin | Jennifer becomes a Hulk | Exposed to Bruce's blood, Jennifer Walters becomes She-Hulk but chooses to keep practicing law.
+R shehulk.origin@jennifer | Turns into She-Hulk after exposure to Bruce's blood
+R shehulk.origin@bruce | Tries to teach his cousin Jennifer to control her transformation
+E shehulk.blonsky | Blonsky's parole | Jennifer represents Blonsky, known as the Abomination, at his parole hearing.
+R shehulk.blonsky@jennifer | Becomes Blonsky's lawyer at his parole hearing
+R shehulk.blonsky@blonsky | Is released on parole
+R shehulk.blonsky@wong | Reveals he broke Blonsky out of prison for Kamar-Taj
+T ih.blonsky>shehulk.blonsky | Blonsky has been in prison for years.
+E shehulk.daredevil | Meeting Matt Murdock | Jennifer faces Matt Murdock in a case; the two then fight side by side.
+R shehulk.daredevil@jennifer | Faces Matt Murdock in a case, then fights alongside him
+R shehulk.daredevil@matt | Meets Jennifer as both lawyer and Daredevil
+T def.midland>shehulk.daredevil | The Netflix-era Matt appears on the main line.
+E wbn.hunt | The Bloodstone hunt | After Ulysses Bloodstone's death, monster hunters compete for the Bloodstone; Jack Russell is exposed as a werewolf.
+R wbn.hunt@jack_russell | Turns into a werewolf during the Bloodstone hunt
+R wbn.hunt@elsa | Wins the Bloodstone and inherits the family legacy
+E wf.tchalla | T'Challa's death | King T'Challa dies of an illness; Shuri can't save him.
+R wf.tchalla@tchalla | Dies
+R wf.tchalla@shuri | Mourns not being able to save her brother
+R wf.tchalla@ramonda | Takes Wakanda's throne after T'Challa's death
+T wf.tchalla>wf.namor | Without T'Challa, world powers press Wakanda for vibranium.
+T wf.tchalla>wf.shuri_bp | Grieving her brother, Shuri prepares to take his place.
+E wf.namor | Namor's threat | Demanding the scientist who built a vibranium detector, Namor wants Riri Williams; Wakanda and Talokan are pulled toward war.
+R wf.namor@namor | Demands that Riri, who built the vibranium detector, be handed over
+R wf.namor@riri | Becomes Namor's target for building the vibranium detector
+R wf.namor@shuri | Protects Riri instead of handing her to Namor
+R wf.namor@ramonda | Dies
+R wf.namor@okoye | Loses her rank for failing to protect Shuri
+T bp.open>wf.namor | Wakanda's opening sends the world after vibranium.
+E wf.shuri_bp | Shuri becomes Black Panther | Shuri recreates the heart-shaped herb synthetically and becomes Black Panther; she defeats Namor but spares him, forming an alliance.
+R wf.shuri_bp@shuri | Recreates the heart-shaped herb synthetically and becomes Black Panther
+R wf.shuri_bp@namor | Yields to Shuri and allies with Wakanda
+R wf.shuri_bp@mbaku | Fights Talokan at Shuri's side
+R wf.shuri_bp@nakia | Reveals she is raising T'Challa's son Toussaint in Haiti
+T wf.namor>wf.shuri_bp | The end of the war.
+E gotgxmas.kevin | A Christmas gift for Quill | To cheer Quill up, the Guardians kidnap Kevin Bacon from Earth. Mantis is revealed to be Quill's sister.
+R gotgxmas.kevin@quill | Is given Kevin Bacon though he doesn't love Christmas
+R gotgxmas.kevin@mantis | Tells Quill she is his sister
+R gotgxmas.kevin@drax | Kidnaps Kevin Bacon with Mantis
+T gotg2.ego>gotgxmas.kevin | Both are Ego's children.

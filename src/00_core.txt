@@ -1,0 +1,157 @@
+# ÇEKİRDEK: evrenler, kurumlar, yerler, nesneler
+# Biçim: U evren | O varlık (org|yer|nesne) | C karakter | R ilişki | P yapım | E olay (+ @ & < > ~ satırları)
+
+U mcu | Kutsal Zaman Çizgisi (Earth-616) | MCU'nun ana zaman çizgisi. TVA yıllarca tek bu çizgiyi korudu.
+U u838 | Earth-838 | Illuminati'nin yönettiği, Strange'in Multiverse of Madness'ta ziyaret ettiği evren.
+U u828 | Earth-828 | Fantastic Four'un 1960'lar retro-fütürist dünyası.
+U raimi | Raimi evreni (Earth-96283) | Tobey Maguire'ın Spider-Man'i ve Sam Raimi üçlemesi.
+U webb | Webb evreni (Earth-120703) | Andrew Garfield'ın Spider-Man'i ve Amazing Spider-Man filmleri.
+U ssu | Sony'nin Spider-Man evreni | Venom ve Sony'nin Spider-Man'siz kötü adam filmleri.
+U fox | Fox X-Men evreni (Earth-10005) | Fox'un X-Men ve Deadpool filmlerinin dünyası.
+U ff05 | Fox Fantastic Four evreni | 2005-2007 Fantastic Four filmleri.
+U dd03 | Fox Daredevil evreni | 2003 Daredevil ve 2005 Elektra.
+U blade98 | Blade üçlemesi evreni | 1998-2004 Blade filmleri.
+U whatif | What If…? evrenleri | Gözcü Uatu'nun izlediği alternatif zaman çizgileri.
+U zombie | Zombi evreni | What If'in zombi salgını dünyası; Marvel Zombies burada geçer.
+U carter | Captain Carter evreni | Serumu Steve yerine Peggy Carter'ın aldığı dünya.
+U x97 | X-Men '97 evreni | 90'ların animasyon dizisinin devam ettiği evren.
+U yfnsm | Your Friendly Neighborhood Spider-Man evreni | Peter'ın Norman Osborn'un yanında yetiştiği animasyon evreni.
+U aos | S.H.I.E.L.D. Ajanları çizgisi | ABC dizisinin, ana çizgiyle bağı tartışmalı dalı.
+U animverse | Örümcek-Evreni | Sony'nin animasyon Spider-Verse çoklu evreni.
+
+O avengers | Avengers | org | Dünya'nın en güçlü kahramanlarının ekibi.
+O shield | S.H.I.E.L.D. | org | Uluslararası istihbarat ve güvenlik teşkilatı.
+O hydra | HYDRA | org | Nazi biliminden doğup S.H.I.E.L.D.'in içine sızan örgüt.
+O tva | TVA | org | Zaman Değişkenlik Ajansı; zaman çizgisini budar.
+O guardians | Guardians of the Galaxy | org | Galaksinin kanun kaçağı kahramanları.
+O ten_rings | On Halka örgütü | org | Wenwu'nun bin yıllık suç örgütü.
+O kamar_taj | Kamar-Taj | org | Mistik sanatlar ustalarının tapınağı ve tarikatı.
+O wakanda | Wakanda | yer | Vibranyum zengini, gizli Afrika ülkesi.
+O damage_control | Hasar Kontrol Dairesi (DODC) | org | Süper insan olaylarının ardını toplayan devlet dairesi.
+O sword | S.W.O.R.D. | org | Uzay tehditlerine bakan devlet kurumu.
+O flag_smashers | Bayrak Yıkıcılar | org | Blip sonrası sınırsız dünya isteyen süper asker grubu.
+O kree | Kree İmparatorluğu | org | Hala merkezli, Yüce Zekâ'nın yönettiği imparatorluk.
+O skrull | Skrull'lar | org | Şekil değiştiren, yurtsuz kalmış ırk.
+O nova | Nova Kolordusu | org | Xandar'ın galaktik polisi.
+O ravagers | Ravager'lar | org | Yondu'nun da bağlı olduğu uzay korsanları.
+O eternals | Eternals | org | Celestial'ların Dünya'ya yerleştirdiği ölümsüzler.
+O celestials | Celestial'lar | org | Gezegenleri tohum gibi kullanan kozmik varlıklar.
+O illuminati | Illuminati (838) | org | Earth-838'in kahramanlar konseyi.
+O new_avengers | Thunderbolts* / Yeni Avengers | org | Valentina'nın elinde başlayıp kendi yoluna giden ekip.
+O hand | El (The Hand) | org | Ölümsüzlük peşindeki kadim suç tarikatı.
+O xmen | X-Men | org | Charles Xavier'ın mutant ekibi.
+O fantastic4 | Fantastic Four | org | Reed, Sue, Johnny ve Ben'in ekibi.
+O kang_council | Kang Konseyi | org | Kang varyantlarının çok-evrenli konseyi.
+O watchers | Gözcüler | org | Çok-evreni yalnızca izlemeye yemin etmiş varlıklar.
+O red_room | Kızıl Oda | org | Kızları Kara Dul olarak yetiştiren gizli program.
+O aim | A.I.M. | org | Aldrich Killian'ın bilim kuruluşu.
+O talokan | Talokan | yer | Namor'un su altındaki krallığı.
+O asgard | Asgard | yer | Odin'in krallığı; Ragnarok'ta yok olur.
+O new_asgard | Yeni Asgard | yer | Asgardlıların Norveç'teki yeni yurdu.
+O sakaar | Sakaar | yer | Evrenin çöplüğü; Grandmaster'ın gezegeni.
+O titan | Titan | yer | Thanos'un yok olmuş ana gezegeni.
+O vormir | Vormir | yer | Ruh Taşı'nın saklandığı gezegen.
+O xandar | Xandar | yer | Nova İmparatorluğu'nun başkenti.
+O knowhere | Knowhere | yer | Bir Celestial kafatası içinde kurulu madencilik kolonisi.
+O sokovia | Sokovia | yer | Doğu Avrupa'da küçük bir ülke.
+O hala | Hala | yer | Kree İmparatorluğu'nun ana gezegeni.
+O ego_planet | Ego'nun gezegeni | yer | Bir Celestial'ın kendi bedeni olan gezegen.
+O nyc | New York | yer | Kahramanların en çok çarpıştığı şehir.
+O wundagore | Wundagore Dağı | yer | Darkhold'un doğduğu ve Wanda'nın üstüne çöktüğü dağ.
+O westview | Westview | yer | Wanda'nın büyüyle sitcom'a çevirdiği kasaba.
+O quantum | Kuantum Alemi | yer | Zamanın ve ölçeğin bozulduğu atom altı dünya.
+O void | Boşluk (Void) | yer | TVA'nın budadığı her şeyin atıldığı Zamanın Sonu çöplüğü.
+O end_of_time | Zamanın Sonu | yer | He Who Remains'in kalesi; sonra Loki'nin tahtı.
+O ta_lo | Ta Lo | yer | Mitolojik yaratıkların gizli köyü.
+O madripoor | Madripoor | yer | Suçluların liman şehri.
+O dark_dimension | Karanlık Boyut | yer | Dormammu'nun boyutu.
+O space | Uzay Taşı (Tesseract) | nesne | Altı Sonsuzluk Taşı'ndan biri.
+O mind | Zihin Taşı | nesne | Asa'nın içindeki, sonra Vision'ın alnındaki taş.
+O reality | Gerçeklik Taşı (Aether) | nesne | Sıvı biçimli Sonsuzluk Taşı.
+O power | Güç Taşı (Küre) | nesne | Gezegen yakabilen Sonsuzluk Taşı.
+O time | Zaman Taşı | nesne | Agamotto'nun Gözü'nde saklanan taş.
+O soul | Ruh Taşı | nesne | Sevilen bir can karşılığında alınan taş.
+O gauntlet | Sonsuzluk Eldiveni | nesne | Altı taşı bir arada kullanmayı sağlayan eldiven.
+O mjolnir | Mjölnir | nesne | Thor'un çekici; yalnızca layık olan kaldırır.
+O stormbreaker | Stormbreaker | nesne | Nidavellir'de dövülen balta.
+O cap_shield | Captain America kalkanı | nesne | Vibranyum kalkan; Steve'den Sam'e geçer.
+O serum | Süper asker serumu | nesne | Erskine'in formülü ve kopyaları.
+O vibranium | Vibranyum | nesne | Wakanda'ya düşen göktaşından gelen metal.
+O darkhold | Darkhold | nesne | Lanetli büyüler kitabı.
+O rings | On Halka | nesne | Wenwu'ya ölümsüzlük ve güç veren halkalar.
+O pym | Pym parçacıkları | nesne | Boyut değiştirmeyi ve kuantuma girişi sağlayan parçacıklar.
+O loom | Zaman Dokuma Tezgâhı | nesne | Zaman çizgilerini dokuyan makine.
+O symbiote | Venom ortakyaşarı | nesne | Konak arayan uzaylı organizma.
+O bangle | Kamala'nın bileziği | nesne | Clandestine'lerin peşinde olduğu kadim bilezik.
+O scarab | Skarabe | nesne | Altın Skarabe, Ammit'in mezarının anahtarı.
+O arc | Ark reaktörü | nesne | Tony'nin göğsündeki enerji kaynağı.
+O nexus | Nexus olayı | nesne | TVA'nın budadığı sapma; bir dalın başlangıcı.
+
+R tony | avengers | üye
+R steve | avengers | üye
+R thor | avengers | üye
+R bruce | avengers | üye
+R natasha | avengers | üye
+R clint | avengers | üye
+R wanda | avengers | üye
+R vision | avengers | üye
+R sam | avengers | üye
+R rhodey | avengers | üye
+R scott | avengers | üye
+R peter | avengers | stajyer
+R carol | avengers | üye
+R fury | shield | direktör
+R coulson | shield | ajan
+R hill | shield | ajan
+R natasha | shield | ajan
+R clint | shield | ajan
+R peggy | shield | kurucu
+R howard | shield | kurucu
+R redskull | hydra | lider
+R zola | hydra | bilim insanı
+R pierce | hydra | gizli lider
+R bucky | hydra | zorla Kış Askeri
+R quill | guardians | lider
+R gamora | guardians | üye
+R drax | guardians | üye
+R rocket | guardians | üye
+R groot | guardians | üye
+R mantis | guardians | üye
+R nebula | guardians | üye
+R mobius | tva | analist
+R ravonna | tva | yargıç
+R hwr | tva | kurucu
+R wenwu | ten_rings | lider
+R strange | kamar_taj | büyücü
+R wong | kamar_taj | Yüce Büyücü
+R ancient_one | kamar_taj | Yüce Büyücü
+R tchalla | wakanda | kral
+R shuri | wakanda | prenses, sonra Black Panther
+R okoye | wakanda | Dora Milaje generali
+R namor | talokan | kral
+R odin | asgard | kral
+R thor | asgard | prens
+R loki | asgard | prens
+R valkyrie | new_asgard | kral
+R yelena | new_avengers | üye
+R bucky | new_avengers | üye
+R walker | new_avengers | üye
+R ghost | new_avengers | üye
+R red_guardian | new_avengers | üye
+R bob | new_avengers | üye
+R reed | fantastic4 | lider
+R sue | fantastic4 | üye
+R johnny | fantastic4 | üye
+R ben | fantastic4 | üye
+R xavier_fox | xmen | kurucu
+R wolverine_fox | xmen | üye
+R uatu | watchers | gözcü
+R talos | skrull | general
+R ronan | kree | yargıç
+R yon_rogg | kree | komutan
+R yondu | ravagers | kaptan
+R ikaris | eternals | üye
+R sersi | eternals | üye
+R arishem | celestials | Önder Celestial
+R kang | kang_council | varyant
+R hwr | kang_council | varyant

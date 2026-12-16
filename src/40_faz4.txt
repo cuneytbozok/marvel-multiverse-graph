@@ -1,0 +1,305 @@
+# FAZ 4 (2021-2022) — Multiverse Saga başlar
+P wv | WandaVision | dizi | 2021 | mcu | Faz 4
+P fatws | The Falcon and the Winter Soldier | dizi | 2021 | mcu | Faz 4
+P loki1 | Loki (1. sezon) | dizi | 2021 | mcu | Faz 4
+P bw | Black Widow | film | 2021 | mcu | Faz 4
+P whatif1 | What If…? (1. sezon) | dizi | 2021 | whatif | Faz 4
+P sc | Shang-Chi and the Legend of the Ten Rings | film | 2021 | mcu | Faz 4
+P etr | Eternals | film | 2021 | mcu | Faz 4
+P hawkeye | Hawkeye | dizi | 2021 | mcu | Faz 4
+P nwh | Spider-Man: No Way Home | film | 2021 | mcu | Faz 4
+P mk | Moon Knight | dizi | 2022 | mcu | Faz 4
+P mom | Doctor Strange in the Multiverse of Madness | film | 2022 | mcu | Faz 4
+P msmarvel | Ms. Marvel | dizi | 2022 | mcu | Faz 4
+P lat | Thor: Love and Thunder | film | 2022 | mcu | Faz 4
+P shehulk | She-Hulk: Attorney at Law | dizi | 2022 | mcu | Faz 4
+P wbn | Werewolf by Night | özel | 2022 | mcu | Faz 4
+P wf | Black Panther: Wakanda Forever | film | 2022 | mcu | Faz 4
+P gotgxmas | The Guardians of the Galaxy Holiday Special | özel | 2022 | mcu | Faz 4
+
+# --- Black Widow (2016'da geçer) ---
+E bw.ohio | 1995 | bw | Ohio'daki sahte aile | Natasha ve Yelena, Alexei ile Melina'nın Rus ajan ailesinde çocuk olarak büyür; aile dağılınca kızlar Kızıl Oda'ya döner.
+@ natasha=Ohio'daki sahte ailede çocuk olarak büyür; yelena=Ohio'daki sahte ailede Natasha'nın küçük kardeşi olarak büyür; red_guardian=Ohio'daki sahte ailenin babası olur
+& red_room
+E bw.budapest | 2016 | bw | Natasha Kızıl Oda'nın peşinde | Kaçak Natasha, Yelena'nın yolladığı panzehirle Dreykov'un yaşadığını öğrenir; aile yeniden bir araya gelir.
+@ natasha=Sokovia Anlaşmaları yüzünden kaçakken Kızıl Oda'nın izini sürer; yelena=Kızıl Oda'nın zihin kontrolünü kıran panzehiri bulur; red_guardian=Kızlar tarafından Rus hapishanesinden kurtarılır; taskmaster=Dreykov adına iki kardeşi kovalar
+& red_room
+< cw.split = Anlaşmalar sonrası kaçak dönem.
+< bw.ohio = Geçmiş aile bağı.
+E bw.red_room | 2016 | bw | Kızıl Oda yıkılır | Natasha feromon kilidini kırar, Dreykov ölür, Dullar özgür kalır. Antonia'nın Taskmaster olduğu ortaya çıkar.
+@ natasha=Dreykov'un feromon kilidini kırıp Dulları özgür bırakır; dreykov=Ölür; taskmaster=Panzehirle Dreykov'un kontrolünden kurtulur; yelena=Dulları panzehirle özgürleştirir
+& red_room
+< bw.budapest = Aile Kızıl Oda'yı bulur.
+?> bw.yelena_val = Kızıl Oda'dan kurtulan Yelena serbest ajan olarak Valentina için çalışmaya başlar.
+E bw.yelena_val | 2023 | bw | Yelena, Valentina'dan iş alır | Kız kardeşinin mezarında Yelena'ya Valentina, Natasha'nın ölümünden Clint'in sorumlu olduğunu söyler.
+@ yelena=Valentina'nın yönlendirmesiyle Clint'i kardeşinin katili sanır; valentina=Natasha'nın mezarında Yelena'ya Clint'i hedef gösterir
+< eg.natasha = Natasha'nın ölümü.
+
+# --- WandaVision ---
+E wv.vision_body | 2023 | wv | Wanda, Vision'ın bedenini görmek ister | Blip'ten dönen Wanda, S.W.O.R.D.'un Vision'ın bedenini parçaladığını görür; Westview'e gider.
+@ wanda=S.W.O.R.D.'dan Vision'ın bedenini gömmek için ister; vision=Bedeni S.W.O.R.D. laboratuvarında parçalanmış durumdadır
+& sword, westview
+< eg.blip = Wanda geri döner.
+< iw.wakanda = Vision ölmüştür.
+E wv.hex | 2023 | wv | Westview Hex'i | Wanda acısıyla kasabayı bir sitcom gerçekliğine hapseder; sihirle bir Vision ve ikiz oğullar yaratır.
+@ wanda=Yasıyla Westview'i bir sitcom gerçekliğine hapseder; vision=Wanda'nın büyüsünden doğan Vision olarak yaşar; billy=Doğar; tommy=Doğar
+& westview
+< wv.vision_body = Yas büyüye dönüşür.
+E wv.monica | 2023 | wv | Monica Hex'ten geçip güç kazanır | Monica Rambeau Hex sınırından tekrar tekrar geçerek hücreleri yeniden yazılır ve enerjiyi görür.
+@ monica=Hex sınırından tekrar tekrar geçip ışık enerjisi gücü kazanır; darcy=Hex'i televizyon yayını gibi izleyen ekibe katılır; wanda=Monica'yı Hex'in dışına fırlatır
+& sword
+< wv.hex = Hex'in sınırı.
+< cm.earth = Monica, Carol'ın yanında büyüyen çocuktur.
+E wv.agatha | 2023 | wv | Agatha ve Scarlet Witch | Komşu Agnes'in Agatha Harkness olduğu, Wanda'nın efsanevi Scarlet Witch olduğu ortaya çıkar. Wanda, Agatha'yı Agnes kimliğine hapseder.
+@ agatha=Wanda'nın büyüsüyle "Agnes" kimliğine hapsedilir; wanda=Agatha'dan Scarlet Witch olduğunu öğrenir
+& westview, darkhold
+< wv.hex = Büyünün gücü Agatha'yı çeker.
+E wv.white_vision | 2023 | wv | Beyaz Vision uyanır | S.W.O.R.D.'un yeniden kurduğu Vision, Wanda'nın Vision'ıyla dövüşür; anıları geri yüklenince uçup gider.
+@ white_vision=Hex'teki Vision'dan anılarını alıp uçup gider; vision=Hex'teki Vision ona anılarını verir
+& sword
+< wv.vision_body = S.W.O.R.D. bedeni silah yapmak istemiştir.
+E wv.end | 2023 | wv | Hex çözülür | Wanda büyüyü kaldırır; Vision ve çocuklar kaybolur. Wanda Darkhold'u incelemeye başlar ve çocuklarının çığlığını duyar.
+@ wanda=Westview'den ayrılıp Darkhold'u incelemeye başlar; vision=Hex kalkınca kaybolur; billy=Hex kalkınca kaybolur; tommy=Hex kalkınca kaybolur
+& darkhold
+< wv.agatha = Gerçeğiyle yüzleşen Wanda.
+
+# --- Falcon and the Winter Soldier ---
+E fatws.shield | 2023 | fatws | Sam kalkanı müzeye verir | Sam kalkanı taşımayı reddeder; hükümet onu John Walker'a verir.
+@ sam=Steve'in verdiği kalkanı müzeye bağışlar; walker=Yeni Captain America olur
+& cap_shield
+< eg.steve_return = Steve kalkanı Sam'e bırakmıştır.
+> fatws.walker = Sam'in bıraktığı kalkanı hükümet Walker'a verir.
+E fatws.flag | 2023 | fatws | Bayrak Yıkıcılar | Blip sonrası yerinden edilenlerin öfkesini taşıyan Karli, yeniden yapılmış serumla güçlenir.
+@ karli=Bayrak Yıkıcılar'ın liderliğini yapar; sharon=Madripoor'dan Bayrak Yıkıcılar'a gizlice destek verir
+& flag_smashers, serum
+< eg.blip = Geri dönenler yüzünden insanlar yerinden edilir.
+E fatws.zemo | 2023 | fatws | Zemo hapisten çıkarılır | Bucky, serumun izini sürmek için Zemo'yu kaçırır; yol Madripoor'a uzanır.
+@ bucky=Serumun kaynağına ulaşmak için Zemo'yu hapisten kaçırır; zemo=Serumları yok etmek ister; sam=Bucky ve Zemo'yla serumun izini Madripoor'a kadar sürer; sharon=Madripoor'da üçlüye saklanacak yer sağlar
+& madripoor, serum
+< fatws.flag = Serumun kaynağı aranır.
+?> fatws.cap = Zemo'nun serum laboratuvarını yok etmesi Bayrak Yıkıcılar'ı yeni serumdan yoksun bırakır.
+E fatws.isaiah | 2023 | fatws | Isaiah Bradley'nin hikâyesi | Sam, devletin unutturduğu siyah süper asker Isaiah'ı tanır ve kalkanın ne anlama geldiğini sorgular.
+@ sam=Devletin sakladığı siyah süper asker Isaiah'ı öğrenince kalkanı sorgular; isaiah=Devletin ona yaptıklarını Sam'e anlatır; bucky=Sam'i Isaiah'la tanıştırır
+& serum
+E fatws.walker | 2023 | fatws | Walker kalkanı kana bular | Serumu alan Walker, halkın önünde bir Bayrak Yıkıcı'yı kalkanla öldürür; unvanı elinden alınır, Valentina onu işe alır.
+@ walker=Halkın önünde bir Bayrak Yıkıcı'yı kalkanla öldürüp unvanını kaybeder; valentina=Unvanı alınan Walker'ı US Agent olarak işe alır
+& cap_shield, serum
+< fatws.flag = Serum ve öfke çarpışır.
+E fatws.cap | 2023 | fatws | Sam, Captain America olur | Sam yeni kostümüyle Bayrak Yıkıcılar'ı durdurur ve politikacılara konuşur. Karli ölür; Sharon'ın Güç Komisyoncusu olduğu anlaşılır.
+@ sam=Yeni kostümüyle Captain America olur; karli=Ölür; sharon=Güç Komisyoncusu olarak hükümete döner; bucky=Bayrak Yıkıcılar'a karşı Sam'in yanında savaşır
+& cap_shield
+< fatws.walker = Kalkan Sam'e geri döner.
+< fatws.isaiah = Sam kendi tanımını bulur.
+
+# --- Loki S1 ---
+E loki1.arrest | 2012 | loki1 | TVA, Loki'yi yakalar | Tesseract'la Gobi'ye düşen Loki'yi TVA yakalar. Mobius, Loki'ye hayatının "kaderini" izletir.
+@ loki_2012=Tesseract'la kaçtıktan sonra TVA'ya yakalanır; mobius=Loki'yi kaçak bir varyantın peşinde kullanmak için yanına alır; ravonna=Loki'yi yargılayıp budanmaya mahkûm eder
+& tva, nexus
+< eg.loki_escape = Kaçış bir Nexus olayıdır.
+E loki1.sylvie | 2021 | loki1 | Sylvie ile tanışma | TVA ajanlarını öldüren varyantın kadın bir Loki, Sylvie, olduğu anlaşılır. Lamentis'te ikisi yakınlaşır ve bir Nexus olayı tetiklenir.
+@ sylvie=TVA ajanlarını öldürerek TVA'ya savaş açmıştır; loki_2012=Lamentis'te Sylvie'ye yaklaşıp ona bağlanır
+& tva, nexus
+< loki1.arrest = Mobius, Loki'yi varyantı bulmak için kullanır.
+E loki1.void | 2021 | loki1 | Boşluk'taki Lokiler | Budanan Loki, Zamanın Sonu'ndaki Boşluk'a düşer; Alioth'u ve öbür Loki varyantlarını görür.
+@ loki_2012=TVA tarafından budanıp Boşluk'a düşer; sylvie=Alioth'u büyüleyip Zamanın Sonu'na geçidi açar
+& void
+< loki1.sylvie = Ravonna ikisini yakalatır.
+E loki1.hwr | 2021 | loki1 | He Who Remains | Kalenin sahibi, TVA'yı kurup zaman çizgisini tek tutan Kang varyantıdır. Sylvie onu öldürür; çoklu evren dallanmaya başlar.
+@ hwr=Öldürülür, sonsuz Kang'lardan uyarır; sylvie=He Who Remains'i öldürür; loki_2012=He Who Remains'in öldürülmesini durdurmak ister
+& end_of_time, tva, kang_council
+< loki1.void = Alioth'u aşan ikili kaleye varır.
+E loki1.branches | 2021 | loki1 | Çoklu evren dallanır | Kutsal Zaman Çizgisi kontrolsüzce dallanır; Loki döndüğü TVA'da Kang'ın heykelini bulur.
+@ loki_2012=Değişmiş bir TVA'ya dönüp Kang'ın heykelini görür; mobius=Değişmiş TVA'da Loki'yi tanımaz
+& tva
+< loki1.hwr = Bekçisiz kalan zaman çizgisi.
+
+# --- What If S1 ---
+E whatif1.carter | 1943 | whatif1 | Captain Carter | Bir evrende serumu Peggy Carter alır.
+~ carter
+@ captain_carter=Steve yerine serumu alıp süper asker olur; uatu=Bu evreni Gözcü olarak izler
+& serum
+E whatif1.zombies | 2018 | whatif1 | Zombi salgını | Bir evrende Janet'i kuantumdan kurtarma girişimi zombi virüsünü dünyaya yayar.
+~ zombie
+@ uatu=Zombi salgınını Gözcü olarak izler
+& quantum
+E whatif1.ultron | 2015 | whatif1 | Sonsuzluk Ultron'u | Bir evrende Ultron Vision bedenine geçip altı taşı alır ve Gözcü'nün varlığını fark eder.
+@ infinity_ultron=Altı taşı alıp Gözcü'yü fark eder ve evrenleri yok etmeye başlar; uatu=Ultron'un kendisini görmesiyle izleme kuralı yıkılır
+& gauntlet
+E whatif1.guardians | 2021 | whatif1 | Çok-evrenin Muhafızları | Uatu kuralını çiğner; farklı evrenlerden kahramanlar toplayıp Ultron'u durdurur.
+@ uatu=Kuralını çiğneyip farklı evrenlerden kahraman toplar; captain_carter=Muhafızlar ekibinde Ultron'a karşı savaşır; strange_supreme=Muhafızlar ekibinde Ultron'a karşı savaşır
+& watchers
+< whatif1.ultron = Ultron Gözcü'ye saldırır.
+< whatif1.carter = Peggy ekibe katılır.
+
+# --- Shang-Chi ---
+E shangchi.wenwu | 1996 | sc | Wenwu'nun ailesi ve kaybı | Bin yıllık savaşçı Wenwu, Ta Lo'dan Ying Li için halkaları bırakır; karısının öldürülmesiyle yeniden On Halka'ya döner ve oğlunu suikastçı yetiştirir.
+@ wenwu=Karısı öldürülünce halkaları yeniden takar; shangchi=Babası tarafından çocukken suikastçı olarak eğitilir; xialing=Babası tarafından eğitimden dışlanır, kendi kendine öğrenir
+& ten_rings, rings, ta_lo
+E shangchi.bus | 2024 | sc | Otobüs saldırısı | San Francisco'da saklanan Shang-Chi, On Halka'nın kolyesini almak için saldırınca kimliğini Katy'ye açar.
+@ shangchi=Otobüsteki saldırıda dövüşüp geçmişini Katy'ye açıklar; katy=Saldırı sırasında otobüsü kullanır, Shang-Chi'nin sırrını öğrenir
+< shangchi.wenwu = Babası çocuklarına geri dönmelerini ister.
+E shangchi.talo | 2024 | sc | Ta Lo Muharebesi | Wenwu, karısının sesinin çağırdığını sanıp Ta Lo'nun kapısını kırar; Ruh Emicisi serbest kalır. Wenwu ölürken halkaları oğluna verir.
+@ wenwu=Ölür; shangchi=Babası ölürken On Halka'yı devralır; xialing=On Halka'nın lideri olur; katy=Ruh Emicisi'ni öldüren oku atar; trevor=Ta Lo'da yaşarken ekibe yol gösterir
+& ta_lo, rings
+< shangchi.bus = Çocuklar Ta Lo'ya ulaşır.
+?< im3.trevor = Sahte Mandarin Trevor gerçek Mandarin'in eline düşmüştür.
+E shangchi.beacon | 2024 | sc | Halkalar bir işaret yayar | Wong, Bruce ve Carol halkaları inceler; halkalar bilinmeyen bir yere sinyal gönderir.
+@ wong=Halkaların sinyalini incelemek için Shang-Chi'yi çağırır; bruce=Halkaları inceleyen ekipte yer alır; carol=Halkaları inceleyen ekipte yer alır; shangchi=Halkaların bilinmeyen bir yere sinyal yaydığını öğrenir
+& rings
+< shangchi.talo = Halkaların sırrı çözülmez.
+
+# --- Eternals ---
+E eternals.arrival | -5000 | etr | Eternals Dünya'ya gelir | Arishem'in gönderdiği Eternals, insanları Deviant'lardan korur ve teknolojiye karışmamaya yemin eder.
+@ ajak=Eternals'ın önderi olarak Dünya'ya gelir; sersi=Eternals'tan biri olarak Dünya'ya gelir; ikaris=Eternals'tan biri olarak Dünya'ya gelir; thena=Eternals'tan biri olarak Dünya'ya gelir; kingo=Eternals'tan biri olarak Dünya'ya gelir; druig=Eternals'tan biri olarak Dünya'ya gelir; arishem=Eternals'ı Dünya'ya yollayan Celestial'dır
+& eternals, celestials
+> eternals.emergence = Eternals'ın gerçek görevi baştan beri Celestial'ın doğumunu korumaktır.
+E eternals.emergence | 2024 | etr | Tiamut'un Yükselişi | Ajak, Dünya'nın bir Celestial'ın yumurtası olduğunu ve Blip'ten dönen milyarlarca canın yükselişi hızlandırdığını öğrenir; Ikaris onu öldürür.
+@ ajak=Ölür; ikaris=Celestial'a sadık kalıp Ajak'ı öldürür; sersi=Dünya'nın bir Celestial yumurtası olduğunu öğrenir
+& celestials
+< eg.blip = Dönen nüfus Celestial'ı uyandırır.
+E eternals.unimind | 2024 | etr | Tiamut taşa döner | Sersi, Eternals'ın gücünü birleştirip Tiamut'u mermere çevirir. Ikaris kendini güneşe bırakır; Arishem birkaçını yargılanmak üzere alır.
+@ sersi=Eternals'ın gücünü birleştirip Tiamut'u mermere çevirir; ikaris=Ölür; arishem=Sersi'yi ve birkaç Eternal'ı yargılanmak üzere götürür; kingo=Savaşa katılmayı reddeder
+& celestials
+< eternals.emergence = Doğumu durdurmanın tek yolu.
+E eternals.eros | 2024 | etr | Eros ortaya çıkar | Thanos'un kardeşi Eros, Thena ve Druig'e katılır.
+@ eros=Thanos'un kardeşi olarak gemide belirir; thena=Kalan Eternals'la uzayda Eros'la tanışır; druig=Kalan Eternals'la uzayda Eros'la tanışır
+< eternals.unimind = Kalan Eternals uzayda yalnızdır.
+
+# --- Hawkeye ---
+E hawkeye.ronin | 2024 | hawkeye | Kate, Ronin kıyafetini giyer | Ronin kıyafetini bulan Kate Bishop, Ronin'in kurbanlarının çetesinin peşine düşmesine yol açar; Clint işin içine girer.
+@ kate=Bulduğu Ronin kıyafetini giyip çetenin hedefi olur; clint=Ronin geçmişinin peşine düşen çeteyle yüzleşir
+< eg.five_years = Clint'in Ronin yılları.
+E hawkeye.maya | 2024 | hawkeye | Maya Lopez'in intikamı | Babasını Ronin'in öldürdüğünü bilen Maya, Clint'i hedefler; babasının ölümünü Fisk'in ayarladığını öğrenir.
+@ maya=Babasının ölümünü Fisk'in ayarladığını öğrenir; kingpin=Maya'nın "amcası" olarak onu yetiştirmiştir; clint=Maya'ya babasını öldüren Ronin olduğunu itiraf eder
+< hawkeye.ronin = Ronin'in dönüşü.
+E hawkeye.yelena | 2024 | hawkeye | Yelena, Clint'i bulur | Yelena, kardeşinin ölümünün intikamı için Clint'e ulaşır; Clint ona Natasha'nın fedakârlığını anlatır.
+@ yelena=Clint'ten Natasha'nın fedakârlığını öğrenip onunla barışır; clint=Yelena'ya Natasha'nın Vormir'de kendini feda ettiğini anlatır
+< bw.yelena_val = Valentina'nın işi.
+?> tbolts.vault = Clint'le barışan Yelena, Valentina için çalışmayı sürdürür.
+E hawkeye.fisk | 2024 | hawkeye | Fisk vurulur | Kate, Kingpin'le dövüşür; Maya, Fisk'i vurur ve ortadan kaybolur.
+@ kingpin=Maya tarafından yüzünden vurulur; maya=Fisk'i yüzünden vurup ortadan kaybolur; kate=Fisk'le dövüşüp onu yere serer
+< hawkeye.maya = Maya Fisk'e döner.
+
+# --- No Way Home ---
+E nwh.spell | 2024 | nwh | Strange'in büyüsü bozulur | Kimliği ifşa olan Peter, Strange'den herkesin unutmasını ister; büyü sırasında değişiklik isteyince büyü bozulur ve Spider-Man'i bilenler başka evrenlerden çekilir.
+@ peter=Büyü sırasında istisna isteyip büyüyü bozar; strange=Herkesin Spider-Man'in kimliğini unutması için büyü yapar; mj=Peter'ı hatırlamaya devam etmesi için istisna istenir; ned=Peter'ı hatırlamaya devam etmesi için istisna istenir
+& nexus
+< ffh.reveal = Kimlik ifşası Peter'ın hayatını mahveder.
+< loki1.branches = Dallanmaya başlayan çoklu evren.
+E nwh.villains | 2024 | nwh | Kötü adamlar gelir | Raimi evreninden Doc Ock, Goblin ve Sandman; Webb evreninden Lizard ve Electro gelir.
+@ ock=Raimi evreninden ölümünden hemen önce çekilir; goblin=Raimi evreninden ölümünden hemen önce çekilir; sandman=Raimi evreninden ana çizgiye çekilir; lizard=Webb evreninden ana çizgiye çekilir; electro=Webb evreninden ölümünden hemen önce çekilir
+& nexus
+< nwh.spell = Büyü onları çekmiştir.
+E nwh.may | 2024 | nwh | May'in ölümü | Peter kötü adamları iyileştirmek ister; Goblin'in kişiliği geri gelir ve May ölümcül yaralanır.
+@ may=Ölür; goblin=Kişiliği geri gelip May'i ölümcül yaralar; peter=Halasını kaybedip yıkılır
+< nwh.villains = Peter onları geri göndermek yerine iyileştirmeyi seçer.
+E nwh.three_peters | 2024 | nwh | Üç Peter Parker | Ned'in açtığı geçitlerden Tobey ve Andrew'un Peter'ları gelir; Andrew, MJ'yi kurtarır.
+@ peter=Öbür iki Peter'la tanışıp yasını paylaşır; peter_raimi=Ned'in açtığı geçitten gelip Peter'a öğüt verir; peter_webb=Düşen MJ'yi yakalayıp Gwen'i kurtaramamanın acısını dindirir; ned=Büyüyle geçit açıp öbür Peter'ları getirir; mj=Düşerken Andrew'un Peter'ı tarafından yakalanır
+& nexus
+< nwh.may = Yas tutan Peter'ın yanına gelirler.
+E nwh.cure | 2024 | nwh | Özgürlük Heykeli'nde tedavi | Üç Peter kötü adamları iyileştirir; Goblin'i öldürmek yerine iyileştirirler.
+@ peter=Goblin'i öldürmek yerine iyileştirmeyi seçer; peter_raimi=Goblin'in planöründen Peter'ı korurken yaralanır; peter_webb=Electro ve Lizard'ın tedavisine yardım eder; goblin=Peter'ın serumuyla iyileştirilir; ock=Tedavi edilip Peter'ların yanında savaşır; sandman=Tedavi edilip insan hâline döner; lizard=Tedavi edilip insan hâline döner; electro=Tedavi edilip gücünden arınır
+< nwh.three_peters = Birlikte plan kurarlar.
+E nwh.forget | 2024 | nwh | Herkes Peter'ı unutur | Çoklu evren yarılırken Peter, Strange'den herkesin Peter Parker'ı unutmasını ister. MJ ve Ned dahil kimse onu hatırlamaz.
+@ peter=Kendisini kimsenin hatırlamadığı bir dünyada yalnız kalır; strange=Herkesin Peter Parker'ı unutması için büyüyü yapar; mj=Büyüyle Peter'ı unutur; ned=Büyüyle Peter'ı unutur
+& nexus
+< nwh.cure = Geçitler parçalanmaktadır.
+E nwh.venom | 2024 | nwh | Eddie Brock'un ortakyaşar damlası | Barda olan Eddie Brock büyüyle evrenine geri gönderilir; geride bir ortakyaşar damlası kalır.
+@ eddie=Gelir ve geri gider
+& symbiote
+< nwh.forget = Büyü herkesi evrenine döndürür.
+
+# --- Moon Knight ---
+E mk.steven | 2025 | mk | Steven Grant ve Marc Spector | Londra'da müze çalışanı Steven, Marc Spector'ın öbür kişiliği olduğunu ve Khonshu'nun avatarı olduğunu keşfeder.
+@ steven=Kendisinin Marc Spector'ın öbür kişiliği olduğunu öğrenir; marc=Khonshu'nun avatarı olarak Steven'ın bedenini paylaşır; khonshu=Steven'dan da kendisine hizmet etmesini ister; harrow=Ammit'i serbest bırakmak ister
+& scarab
+E mk.ammit | 2025 | mk | Ammit'in serbest kalışı | Harrow, Ammit'i Kahire'de serbest bırakır; Marc ve Steven, Layla'nın Scarlet Scarab gücüyle onu durdurur.
+@ marc=Kahire'de Ammit'e karşı Khonshu'nun avatarı olarak savaşır; steven=Marc'la birlikte Ammit'e karşı savaşır; layla=Taweret'in avatarı olup Scarlet Scarab olarak savaşır; harrow=Ammit'in avatarı olarak yenilir; khonshu=Ammit'le dev tanrılar olarak dövüşür
+& scarab
+< mk.steven = Harrow'un skarabe arayışı.
+E mk.jake | 2025 | mk | Jake Lockley | Üçüncü kişilik Jake, Khonshu adına Harrow'u öldürür.
+@ marc=Bedenini üçüncü kişiliği Jake'le paylaştığı ortaya çıkar; khonshu=Jake aracılığıyla Harrow'u öldürtür
+< mk.ammit = Khonshu işi bitirmek ister.
+
+# --- Multiverse of Madness ---
+E mom.america | 2024 | mom | America Chavez'in kaçışı | Evrenler arası geçiş yapan America, onu avlayan bir yaratıktan kaçarken Strange'in evrenine düşer.
+@ america=Onu avlayan bir yaratıktan kaçarken Strange'in evrenine düşer; strange=America'yı yaratığa karşı korur; wong=Strange'le birlikte America'yı korur
+& nexus
+?< loki1.branches = Açılan çoklu evren.
+E mom.wanda | 2024 | mom | Scarlet Witch'in avı | Darkhold'la bozulan Wanda, çocuklarının yaşadığı bir evrene geçmek için America'nın gücünü ister; Kamar-Taj'ı basar.
+@ wanda=Darkhold'la bozulup America'nın gücünü ele geçirmek için avlanır; wong=Kamar-Taj'ı Wanda'ya karşı savunur; america=Wanda'nın hedefi olarak Kamar-Taj'a sığınır
+& darkhold, kamar_taj
+< wv.end = Wanda, Darkhold'da çocuklarını aramaktadır.
+< mom.america = America'nın gücü.
+E mom.838 | 2024 | mom | Earth-838 ve Illuminati | Strange ve America Earth-838'e düşer; Illuminati, kendi Strange'lerinin bir girişime yol açtığını anlatır. Wanda dreamwalk ile Illuminati'yi yok eder.
+@ strange=Earth-838'de kendi varyantının yol açtığı yıkımı öğrenir; america=Strange'le birlikte Earth-838'e düşer; xavier_838=Ölür; reed_838=Ölür; carter_838=Ölür; blackbolt=Ölür; strange_838=Darkhold'u kullanıp bir girişime yol açmış, Illuminati tarafından öldürülmüştür; wanda=Dreamwalk ile 838'deki kendi bedenine geçip Illuminati'yi öldürür
+& illuminati
+~ u838
+< mom.wanda = Kaçış onları başka evrene atar.
+E mom.wundagore | 2024 | mom | Wundagore çöker | America, Wanda'yı 838'deki çocuklarının korkusuyla yüzleştirir. Wanda tüm Darkhold kopyalarını yok edip dağı üstüne çökertir.
+@ wanda=Darkhold'un bütün kopyalarını yok edip dağı kendi üstüne çökertir; america=Gücünü kontrol edip Wanda'yı 838'deki çocuklarıyla yüzleştirir; strange=Bir ölü varyantının bedenini Darkhold büyüsüyle kullanır; clea=Strange'i bir girişime çağırır
+& wundagore, darkhold
+< mom.838 = Savaş Wundagore'a taşınır.
+
+# --- Ms. Marvel ---
+E msmarvel.bangle | 2025 | msmarvel | Kamala bileziği takar | Kamala, büyükannesinin bileziğini takınca ışık enerjisi gücü kazanır; Clandestine'ler bilezikle Noor boyutuna dönmek ister.
+@ kamala=Büyükannesinin bileziğini takınca ışık enerjisi gücü kazanır
+& bangle
+E msmarvel.partition | 1947 | msmarvel | Bölünme ve aile sırrı | Kamala zamanda geri dönüp büyük-büyükannesi Aisha'nın bilezikle bağını ve büyükannesini trende nasıl kurtardığını görür.
+@ kamala=Bilezik onu 1947 Bölünmesi'ne götürür, büyükannesini trende kurtarır
+& bangle
+< msmarvel.bangle = Bilezik onu geçmişe çeker.
+E msmarvel.mutant | 2025 | msmarvel | "Mutasyon" | Bruno, Kamala'nın genlerinde bir mutasyon bulur. Son sahnede bileziği Carol'la yer değiştirir.
+@ kamala=Mutant olduğu ima edilir; carol=Kamala'nın bileziği tetiklenince Kamala'nın odasına düşer
+& bangle
+< msmarvel.partition = Gücünün kaynağı netleşir.
+
+# --- Love and Thunder ---
+E lat.gorr | 2025 | lat | Gorr Tanrı Kasabı olur | Kızını kaybeden Gorr, tanrısının ilgisizliği üzerine Necrosword'la tanrıları öldürmeye başlar.
+@ gorr=Kızını kurtarmayan tanrısını öldürüp tanrıları avlamaya başlar
+E lat.jane | 2025 | lat | Jane, Mjölnir'i taşır | Kanserle savaşan Jane, parçalanmış Mjölnir'in kendisine bağlanmasıyla Mighty Thor olur.
+@ jane=Parçalanmış Mjölnir'in kendisine bağlanmasıyla Mighty Thor olur; thor=Yıllar sonra Jane'i Mjölnir'le karşısında bulur
+& mjolnir
+< rag.odin = Thor'un çekiciyi yıllar önce Jane'i koruması için bağladığı ortaya çıkar.
+E lat.eternity | 2025 | lat | Ebediyet'in kapısı | Gorr Ebediyet'e ulaşır ama Jane'in ölümünü gören Gorr, dileğini kızını geri getirmek için kullanır. Jane ölür; Thor, Gorr'un kızını büyütür.
+@ jane=Gücünün bedenini tüketmesiyle ölür ve Valhalla'ya gider; gorr=Ölür; thor=Gorr'un kızı Love'ı evlat edinir; valkyrie=Gorr'a karşı savaşta Thor'un yanında yer alır
+< lat.gorr = Tanrıları öldürme yolu.
+< lat.jane = Jane'in gücü bedenini tüketir.
+E lat.hercules | 2025 | lat | Zeus, Herkül'ü gönderir | Ölümünün eşiğinden dönen Zeus, oğlu Herkül'ü Thor'u öldürmeye yollar.
+@ thor=Zeus'un oğlu Herkül'ün hedefi olur
+< lat.eternity = Thor'un Omnipotence City'deki saldırısı.
+
+# --- She-Hulk ---
+E shehulk.origin | 2025 | shehulk | Jennifer Hulk olur | Bruce'un kanının bulaştığı Jennifer Walters She-Hulk olur ama avukatlığı seçer.
+@ jennifer=Bruce'un kanı bulaşınca She-Hulk'a dönüşür; bruce=Kuzeni Jennifer'a dönüşümünü kontrol etmeyi öğretmeye çalışır
+E shehulk.blonsky | 2025 | shehulk | Blonsky'nin şartlı tahliyesi | Jennifer, Abomination olarak bilinen Blonsky'yi şartlı tahliye davasında savunur.
+@ jennifer=Blonsky'nin şartlı tahliye davasında avukatı olur; blonsky=Şartlı tahliyeyle serbest kalır; wong=Blonsky'yi Kamar-Taj'dan kaçırdığını açıklar
+< ih.blonsky = Blonsky yıllardır hapistedir.
+E shehulk.daredevil | 2025 | shehulk | Matt Murdock ile karşılaşma | Jennifer bir davada Matt Murdock ile karşı karşıya gelir; ikisi birlikte savaşır.
+@ jennifer=Bir davada Matt Murdock'la karşı karşıya gelip sonra onunla birlikte savaşır; matt=Avukat ve Daredevil olarak Jennifer'la karşılaşır
+?< def.midland = Netflix döneminin Matt'i ana çizgide görünür.
+
+# --- Werewolf by Night ---
+E wbn.hunt | 2022 | wbn | Bloodstone avı | Ulysses Bloodstone'un ölümünün ardından canavar avcıları Bloodstone taşı için avlanır; Jack Russell kurt adam olduğu için açığa çıkar.
+@ jack_russell=Bloodstone avında kurt adama dönüşür; elsa=Bloodstone taşını kazanıp ailenin mirasını devralır
+
+# --- Wakanda Forever ---
+E wf.tchalla | 2025 | wf | T'Challa'nın ölümü | Kral T'Challa bir hastalıktan ölür; Shuri onu kurtaramaz.
+@ tchalla=Ölür; shuri=Ağabeyini kurtaramamanın yasını tutar; ramonda=T'Challa'nın ölümünden sonra Wakanda'nın tahtına oturur
+& wakanda
+> wf.namor = T'Challa'sız kalan Wakanda'yı dünya güçleri vibranyum için sıkıştırır.
+> wf.shuri_bp = Ağabeyinin yasını tutan Shuri, onun yerini almaya hazırlanır.
+E wf.namor | 2025 | wf | Namor'un tehdidi | Vibranyum dedektörünü yapan bilim insanını isteyen Namor, Riri Williams'ı ister; Wakanda ile Talokan savaşa sürüklenir.
+@ namor=Vibranyum dedektörünü yapan Riri'nin kendisine teslim edilmesini ister; riri=Vibranyum dedektörünü yaptığı için Namor'un hedefi olur; shuri=Riri'yi Namor'a teslim etmek yerine korur; ramonda=Ölür; okoye=Shuri'yi koruyamadığı için rütbesini kaybeder
+& talokan, vibranium
+< bp.open = Wakanda'nın açılması dünyayı vibranyum peşine düşürür.
+E wf.shuri_bp | 2025 | wf | Shuri, Black Panther olur | Shuri kalp biçimli bitkiyi sentetik olarak yeniden yaratıp Black Panther olur; Namor'u yener ama öldürmez, ittifak kurar.
+@ shuri=Kalp biçimli bitkiyi sentetik olarak yeniden yaratıp Black Panther olur; namor=Shuri'ye teslim olup Wakanda'yla ittifak kurar; mbaku=Shuri'nin yanında Talokan'a karşı savaşır; nakia=T'Challa'dan olan oğlu Toussaint'i Haiti'de büyüttüğünü açıklar
+& wakanda, talokan
+< wf.namor = Savaşın sonu.
+
+# --- Holiday Special ---
+E gotgxmas.kevin | 2025 | gotgxmas | Quill'e Noel hediyesi | Guardians, Quill'i neşelendirmek için Dünya'dan Kevin Bacon'ı kaçırır. Mantis'in Quill'in kız kardeşi olduğu açıklanır.
+@ quill=Noel'i sevmeyen Quill'e Kevin Bacon hediye edilir; mantis=Quill'e kız kardeşi olduğunu açıklar; drax=Mantis'le birlikte Kevin Bacon'ı kaçırır
+& knowhere
+< gotg2.ego = İkisi de Ego'nun çocuklarıdır.

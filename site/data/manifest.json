@@ -1,0 +1,14 @@
+{
+ "version": 1,
+ "packs": [
+  "00_core.json",
+  "05_characters.json",
+  "10_faz1.json",
+  "20_faz2.json",
+  "30_faz3.json",
+  "40_faz4.json",
+  "50_faz5.json",
+  "60_faz6.json",
+  "70_diger_evrenler.json"
+ ]
+}

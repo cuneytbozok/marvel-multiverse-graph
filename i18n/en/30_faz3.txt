@@ -1,0 +1,431 @@
+E cm.pegasus | The PEGASUS engine explodes | Mar-Vell builds a light-speed engine with the Tesseract. In a Kree attack Carol shoots the engine and absorbs its energy; the Kree take her without her memory and make her a soldier.
+R cm.pegasus@carol | Gains her powers and loses her memory
+R cm.pegasus@lawson | Is killed
+R cm.pegasus@yon_rogg | Takes the amnesiac Carol to Hala after the explosion
+T cafa.valkyrie>cm.pegasus | The Tesseract Howard found passes to Project PEGASUS.
+E cm.earth | Carol crashes on Earth | Fighting Skrulls, Vers crashes on Earth; she meets a young Fury and traces her past.
+R cm.earth@carol | As the Kree soldier Vers, traces her past on Earth
+R cm.earth@fury | As a young S.H.I.E.L.D. agent, travels with Carol
+R cm.earth@talos | Skrull leader fleeing the Kree
+R cm.earth@maria_r | Recognizes Carol and tells her about her real past
+R cm.earth@goose | Joins the group as the cat-like Flerken Fury adopts
+T cm.pegasus>cm.earth | The past the Kree hid.
+E cm.truth | The Kree lie collapses | Carol learns the Skrulls are refugees and the Kree used her; she breaks the Supreme Intelligence's inhibitor.
+R cm.truth@carol | Breaks the Supreme Intelligence's inhibitor and reaches full power
+R cm.truth@yon_rogg | Is beaten by Carol and sent back to Hala
+R cm.truth@talos | Is reunited with his family hidden in Lawson's secret lab
+T cm.earth>cm.truth | The truth comes out in Lawson's lab.
+E cm.pager | Fury's pager and the Avengers name | Carol leaves to find the Skrulls a home and gives Fury a pager. Fury names his initiative after Carol's "Avenger" call sign; Goose coughs the Tesseract onto Fury's desk.
+R cm.pager@carol | Leaves Earth to find the Skrulls a home
+R cm.pager@fury | Loses an eye to Goose and names the initiative
+R cm.pager@goose | Coughs up the swallowed Tesseract onto Fury's desk
+T cm.truth>cm.pager | After the battle Carol leaves for space.
+E cm.skrull_promise | A promise of a home for the Skrulls | Carol promises the Skrulls a new home; the promise will go unkept for years.
+R cm.skrull_promise@carol | Promises to find the Skrulls a new home
+R cm.skrull_promise@talos | Trusts Carol's promise and sets out with his people
+T cm.truth>cm.skrull_promise | The Skrulls are refugees.
+E cw.lagos | The Lagos incident | When Crossbones blows himself up, Wanda deflects the blast upward; it hits a building and Wakandan aid workers die.
+R cw.lagos@wanda | Deflects Crossbones's blast upward but into a building
+R cw.lagos@steve | Leads the Crossbones operation in Lagos
+R cw.lagos@natasha | Is on the team chasing Crossbones
+R cw.lagos@sam | Gives air support in the Lagos operation
+E cw.accords | The Sokovia Accords | 117 countries put the Avengers under UN oversight. Tony signs; Steve refuses.
+R cw.accords@tony | Signs the Accords, shaken by a mother who lost her son in Sokovia
+R cw.accords@steve | Refuses to sign rather than hand his conscience to a committee
+R cw.accords@ross | Presents the Accords that put the Avengers under UN oversight
+R cw.accords@natasha | Signs the Accords but is caught between both sides
+R cw.accords@vision | Supports the Accords on logical grounds
+R cw.accords@wanda | Is effectively confined to the Avengers facility after Lagos
+T cw.lagos>cw.accords | Lagos is the last straw.
+T aou.battle>cw.accords | Civilian deaths in Sokovia become the justification.
+E cw.vienna | The Vienna bombing | A bomb goes off at the UN meeting, killing King T'Chaka. Zemo frames Bucky.
+R cw.vienna@zemo | Bombs the UN meeting in Vienna and frames Bucky
+R cw.vienna@tchaka | Dies
+R cw.vienna@tchalla | Hunts Bucky, believing he killed his father
+R cw.vienna@bucky | Is taken for the Vienna bomber thanks to Zemo's setup
+T cw.accords>cw.vienna | The signing meeting becomes the target.
+T aou.battle>cw.vienna | Zemo, who lost his family in Sokovia, seeks revenge.
+E cw.leipzig | The Leipzig airport fight | The two sides fight at the airport. Peter Parker, brought in by Tony, makes his debut; Rhodey is badly hurt.
+R cw.leipzig@tony | Leads the pro-Accords team at Leipzig
+R cw.leipzig@steve | Leads the other side at the airport to get Bucky to Siberia
+R cw.leipzig@peter | Goes on his first big mission
+R cw.leipzig@scott | Turns giant for the first time on Steve's side
+R cw.leipzig@rhodey | Falls after Vision's errant shot and is paralyzed
+R cw.leipzig@vision | Accidentally hits Rhodey while aiming at Sam
+R cw.leipzig@wanda | Sides with Steve and escapes the facility
+R cw.leipzig@clint | Comes out of retirement to fight on Steve's side
+R cw.leipzig@sam | Fights on Steve's side
+R cw.leipzig@natasha | Lets Steve get away
+R cw.leipzig@tchalla | Fights on Tony's side to catch Bucky
+R cw.leipzig@bucky | Reaches the Quinjet with Steve and flees to Siberia
+T cw.vienna>cw.leipzig | Protecting Bucky pushes Steve outside the law.
+E cw.siberia | Siberia: the Starks' deaths come out | Zemo shows Tony footage of Bucky killing Howard and Maria Stark in 1991. Tony fights Steve and Bucky; Steve leaves the shield behind.
+R cw.siberia@tony | Learns who killed his parents
+R cw.siberia@steve | Leaves his shield on the ground after fighting Tony
+R cw.siberia@bucky | Loses his metal arm fighting Tony
+R cw.siberia@zemo | Tries to take his own life once his plan is done; T'Challa stops him
+R cw.siberia@tchalla | Realizes Zemo is the real killer and turns him in
+T cw.leipzig>cw.siberia | Steve and Bucky reach Siberia.
+E cw.split | The Avengers break apart | Steve breaks his friends out of the Raft; the team stays split and estranged. Bucky takes refuge in Wakanda.
+R cw.split@steve | Breaks his friends out of the Raft and lives as a fugitive
+R cw.split@tony | Receives Steve's letter of apology and a phone
+R cw.split@bucky | Is frozen in Wakanda until his HYDRA programming is cleared
+R cw.split@tchalla | Gives Bucky refuge in Wakanda
+T cw.siberia>cw.split | The rift becomes permanent.
+E ds.accident | Strange's accident | Star surgeon Stephen Strange loses the use of his hands in a car crash and, looking for a cure, reaches Kamar-Taj.
+R ds.accident@strange | Loses the nerves in his hands in a car crash
+E ds.training | Training at Kamar-Taj | The Ancient One trains Strange; he learns to use the Eye of Agamotto.
+R ds.training@strange | Learns the mystic arts and the Eye of Agamotto from the Ancient One
+R ds.training@ancient_one | Accepts Strange as a student and trains him
+R ds.training@mordo | Gives Strange his first lessons
+R ds.training@wong | As keeper of the Kamar-Taj library, gives Strange the books
+T ds.accident>ds.training | Desperation leads him to Kamar-Taj.
+E ds.dormammu | Bargaining with Dormammu | Kaecilius kills the Ancient One. Strange traps Dormammu in an endless time loop with the Time Stone and makes him give up. Mordo leaves the order.
+R ds.dormammu@strange | Traps Dormammu in an endless time loop with the Time Stone
+R ds.dormammu@ancient_one | Dies
+R ds.dormammu@kaecilius | Is pulled into the Dark Dimension by Dormammu
+R ds.dormammu@dormammu | Gives up Earth to escape the loop
+R ds.dormammu@mordo | Leaves, disgusted at broken rules
+T ds.training>ds.dormammu | Strange has learned to use the stone.
+E ds.guardian | Strange becomes the stone's guardian | Strange becomes guardian of the Sanctum and the Time Stone; he helps Thor find Odin.
+R ds.guardian@strange | Becomes keeper of the New York Sanctum and the Time Stone
+R ds.guardian@thor | Searches for Odin with Loki
+T ds.dormammu>ds.guardian | With the Ancient One dead, the duty passes to him.
+E gotg2.ego | Quill meets his father Ego | Fleeing the Sovereign, the team meets Quill's father Ego. Ego wants to seed the universe with himself; it turns out he killed Quill's mother.
+R gotg2.ego@quill | Learns his father is the Celestial Ego
+R gotg2.ego@ego | Reveals his plan to cover the universe with his seedlings
+R gotg2.ego@mantis | Hints to the team at Ego's dark intent
+R gotg2.ego@gamora | Grows suspicious of Ego's planet and finds the graveyard
+R gotg2.ego@nebula | Fights Gamora and starts rebuilding their sisterhood
+T gotg1.abduct>gotg2.ego | Ego has been searching for Quill for years.
+E gotg2.yondu | Yondu's death | Quill destroys Ego. Yondu dies saving Quill; the Ravagers send him off.
+R gotg2.yondu@yondu | Dies
+R gotg2.yondu@quill | Destroys his father Ego with Celestial-like power
+R gotg2.yondu@ego | Dies
+R gotg2.yondu@rocket | Plants a bomb in Ego's core
+R gotg2.yondu@groot | Carries the bomb to Ego's core
+T gotg2.ego>gotg2.yondu | When Ego's plan comes out, the fight begins.
+T gotg2.yondu>gotgxmas.kevin | Yondu's absence is behind Quill's holiday blues and the story Kraglin tells.
+E gotg2.adam | The birth of Adam Warlock | The Sovereign's Ayesha creates Adam to destroy the Guardians.
+R gotg2.adam@adam_warlock | Is born in the Sovereign's birthing pod to destroy the Guardians
+T gotg2.ego>gotg2.adam | The Sovereign's revenge.
+E homecoming.vulture | Toomes goes from salvage to weapons | Fired from the New York cleanup, Adrian Toomes starts stealing alien scrap to build weapons.
+R homecoming.vulture@vulture | Fired from the New York cleanup, starts selling weapons made from alien scrap
+T av1.nyc>homecoming.vulture | The battle debris and the founding of Damage Control.
+E homecoming.ferry | The ferry incident | Trying to stop Vulture's deal, Peter splits a ferry in two; Tony takes back his suit.
+R homecoming.ferry@peter | Splits the ferry in two while stopping Vulture's deal
+R homecoming.ferry@tony | Takes Peter's suit back after the ferry incident
+R homecoming.ferry@vulture | Is caught by Peter during a weapons deal on the ferry
+T cw.leipzig>homecoming.ferry | Back from Leipzig, Peter wants to prove himself.
+T homecoming.vulture>homecoming.ferry | Vulture's arms trade.
+E homecoming.final | Peter stops the Vulture | In his old suit Peter stops Vulture's plane heist, saves Toomes's life and turns down the offer to join the Avengers.
+R homecoming.final@peter | Stops Vulture's plane heist alone in his old suit
+R homecoming.final@vulture | Is arrested but keeps Spider-Man's identity secret in prison
+R homecoming.final@tony | Offers Peter a place in the Avengers and a new suit; Peter declines
+R homecoming.final@may | Sees Peter in costume and learns he is Spider-Man
+T homecoming.ferry>homecoming.final | Without his suit, Peter learns to be a hero on his own.
+T homecoming.final>iw.sanctum | Having proven himself, Peter rushes to Tony's side when Thanos attacks.
+E rag.odin | Odin's death and Hela | Thor catches Loki posing as Odin in Asgard and finds the real Odin in Norway. Odin dies and Hela, whom he imprisoned, is freed; she shatters Mjölnir.
+R rag.odin@odin | Dies
+R rag.odin@hela | Is freed when Odin dies and shatters Mjölnir
+R rag.odin@thor | Loses Mjölnir to Hela
+R rag.odin@loki | Witnesses his father's death with Thor
+R rag.odin@strange | Shows the brothers that Odin is in Norway
+T tdw.loki_death>rag.odin | Loki, posing as Odin, had left the real Odin on Earth.
+T ds.guardian>rag.odin | Strange finds where Odin is.
+E rag.sakaar | Thor the gladiator on Sakaar | Thor crashes on Sakaar and meets the Hulk, who has fought in the Grandmaster's arena for years. He escapes with Valkyrie, Hulk and Loki.
+R rag.sakaar@thor | Is captured on Sakaar as a gladiator
+R rag.sakaar@bruce | Has stayed the Hulk for years
+R rag.sakaar@valkyrie | Sells Thor to the Grandmaster, then joins the team
+R rag.sakaar@grandmaster | Pits Thor against the Hulk in the arena
+R rag.sakaar@korg | Befriends Thor in the gladiator cell
+R rag.sakaar@loki | Has settled in the Grandmaster's palace, finally joins the escape
+T rag.odin>rag.sakaar | Thor is knocked into space in the Bifrost fight.
+T aou.battle>rag.sakaar | The Hulk, gone in a Quinjet after Sokovia, has reached Sakaar.
+E rag.ragnarok | Ragnarok: Asgard is destroyed | To beat Hela, Thor wakes Surtur and has Asgard destroyed. Loki secretly takes the Tesseract from the vault; the people head for Earth on the Statesman.
+R rag.ragnarok@thor | Sacrifices Asgard to save his people and becomes king
+R rag.ragnarok@hela | Is destroyed along with Surtur's fire
+R rag.ragnarok@surtur | Burns Asgard to the ground once Thor wakes him
+R rag.ragnarok@loki | Secretly takes the Tesseract from the vault while waking Surtur
+R rag.ragnarok@heimdall | Hides the people of Asgard from Hela and gets them on the ship
+R rag.ragnarok@valkyrie | Fights Hela's army at Thor's side
+R rag.ragnarok@bruce | Stops the Fenris wolf as the Hulk
+T rag.sakaar>rag.ragnarok | Thor returns with allies.
+T av1.after>rag.ragnarok | The Tesseract is in Odin's vault.
+T aou.water>rag.ragnarok | Thor left Earth to investigate the stones.
+E rag.sanctuary | The Sanctuary II appears | Thanos's huge ship appears in front of the Asgardian vessel.
+R rag.sanctuary@thor | Meets Thanos's ship while taking his people to Earth as king
+R rag.sanctuary@loki | Is secretly carrying the Tesseract aboard
+T rag.ragnarok>rag.sanctuary | The Tesseract is aboard.
+E bp.njobu | N'Jobu's death | King T'Chaka kills his brother N'Jobu, a vibranium smuggler, in Oakland and leaves his young son behind.
+R bp.njobu@tchaka | Kills his vibranium-smuggling brother N'Jobu in Oakland
+R bp.njobu@killmonger | His father is killed and he is left behind in America
+E bp.coronation | T'Challa becomes king | After his father's death T'Challa wins the ritual combat and takes the throne.
+R bp.coronation@tchalla | Wins the ritual combat and takes the throne
+R bp.coronation@mbaku | Challenges for the throne on behalf of the Jabari and loses
+R bp.coronation@ramonda | Witnesses her son's coronation
+R bp.coronation@shuri | Stands by her brother at his coronation
+R bp.coronation@okoye | Keeps order at the throne as head of the Dora Milaje
+R bp.coronation@nakia | Returns from her mission for the ceremony at T'Challa's request
+T cw.vienna>bp.coronation | T'Chaka's death leaves the throne empty.
+T bp.coronation>bp.killmonger | The tradition of ritual combat gives Killmonger the right to challenge for the throne.
+E bp.killmonger | Killmonger takes the throne | Killmonger arrives in Wakanda with Klaue's body, throws T'Challa off the falls in combat and has the heart-shaped herbs burned.
+R bp.killmonger@killmonger | Wins the combat and takes Wakanda's throne
+R bp.killmonger@tchalla | Loses to Killmonger, falls from the cliff and is believed dead
+R bp.killmonger@mbaku | Hides the unconscious T'Challa in the snow and revives him
+T bp.njobu>bp.killmonger | Revenge for his father and a plan to arm the world.
+E bp.open | Wakanda opens to the world | T'Challa defeats Killmonger, reveals Wakanda's secret at the UN and opens a center in Oakland.
+R bp.open@tchalla | Reveals Wakanda's secret at the UN and opens his country to the world
+R bp.open@killmonger | Chooses death over captivity
+R bp.open@shuri | Takes charge of the first Wakandan center in Oakland
+R bp.open@bucky | Is freed of his HYDRA programming by Shuri's treatment
+T bp.killmonger>bp.open | Killmonger's critique changes T'Challa.
+T cw.split>bp.open | Bucky has been given a place in Wakanda.
+E iw.xandar | Thanos destroys Xandar | Thanos levels Xandar for the Power Stone. It happens offscreen and is recounted.
+R iw.xandar@thanos | Destroys Xandar and takes the Power Stone from the Nova Corps
+T gotg1.xandar>iw.xandar | The stone is with the Nova Corps.
+T aou.thanos_gauntlet>iw.xandar | Thanos has started collecting the stones.
+E iw.statesman | The Statesman massacre | Thanos raids the refugee ship. The Hulk is beaten; Heimdall sends Banner to Earth with the Bifrost and dies; Loki hands over the stone and is then killed.
+R iw.statesman@thanos | Takes the Space Stone Loki surrenders
+R iw.statesman@loki | Dies
+R iw.statesman@heimdall | Dies
+R iw.statesman@bruce | Is sent to Earth by Heimdall's Bifrost
+R iw.statesman@thor | Is left alone in the wreckage after his brother's death
+T rag.sanctuary>iw.statesman | Thanos's ship catches the Asgardians.
+T iw.xandar>iw.statesman | He is armed with the Power Stone.
+E iw.sanctum | Attack on the Time Stone in New York | Banner crashes into the Sanctum and warns them. Ebony Maw kidnaps Strange; Tony and Peter sneak aboard the ship.
+R iw.sanctum@bruce | Crashes into the Sanctum and warns Strange that Thanos is coming
+R iw.sanctum@strange | Is kidnapped by Ebony Maw but won't give up the stone
+R iw.sanctum@tony | Sneaks onto Maw's ship to rescue Strange
+R iw.sanctum@peter | Hangs on to Maw's ship and heads into space with Tony
+R iw.sanctum@wong | Stays behind to guard the Sanctum during the attack
+T iw.statesman>iw.sanctum | The Banner Heimdall sent.
+T ds.guardian>iw.sanctum | The stone is with Strange.
+T cw.split>iw.sanctum | Tony hesitates to reach out to Steve.
+E iw.thor_guardians | Thor meets the Guardians | The Guardians pull Thor from the wreckage. Thor and Rocket head to Nidavellir for an axe; the rest go to Knowhere.
+R iw.thor_guardians@thor | Comes up with the Nidavellir plan for a weapon to kill Thanos
+R iw.thor_guardians@rocket | Goes to Nidavellir with Thor
+R iw.thor_guardians@groot | Joins Rocket in escorting Thor
+R iw.thor_guardians@quill | Goes to Knowhere with the rest of the team
+R iw.thor_guardians@gamora | Goes to Knowhere to stop Thanos
+R iw.thor_guardians@drax | Goes to Knowhere for revenge on Thanos
+R iw.thor_guardians@mantis | Wakes Thor as he drifts in space
+T iw.statesman>iw.thor_guardians | Thor is adrift in space.
+E iw.knowhere | Knowhere: the Reality Stone and Gamora | Thanos already has the Reality Stone from the Collector. Quill can't keep his promise to kill Gamora; Thanos takes her.
+R iw.knowhere@thanos | Takes the stone and kidnaps Gamora
+R iw.knowhere@gamora | Tries to keep the secret of Vormir
+R iw.knowhere@quill | Pulls the trigger, but the stone turns the bullets into bubbles
+T tdw.collector>iw.knowhere | The Aether is with the Collector.
+T iw.statesman>iw.knowhere | The Space Stone lets Thanos travel instantly.
+T iw.thor_guardians>iw.knowhere | The Guardians head to Knowhere.
+E iw.nebula | Gamora reveals Vormir | To save Nebula, tortured on Thanos's ship, Gamora says the Soul Stone is on Vormir. Nebula escapes and sends the Guardians to Titan.
+R iw.nebula@gamora | Reveals the Soul Stone is on Vormir to save her sister
+R iw.nebula@nebula | Escapes the ship where she was tortured and calls the Guardians to Titan
+R iw.nebula@thanos | Tortures Nebula to make Gamora talk
+T iw.knowhere>iw.nebula | Gamora is in Thanos's hands.
+E iw.vormir | Vormir: Gamora is sacrificed | The Stonekeeper, Red Skull, explains the price; Thanos throws Gamora off the cliff and takes the Soul Stone.
+R iw.vormir@thanos | Throws Gamora off the cliff for the Soul Stone
+R iw.vormir@gamora | Dies
+R iw.vormir@redskull | Explains the Soul Stone is taken in exchange for a loved one's life
+T iw.nebula>iw.vormir | Vormir's location is revealed.
+T cafa.valkyrie>iw.vormir | Schmidt is Vormir's keeper.
+E iw.stormbreaker | Stormbreaker is forged | On Nidavellir Thor shields himself against a dead star's energy to have the axe forged; Groot provides the handle.
+R iw.stormbreaker@thor | Withstands the dead star's energy to have Stormbreaker forged
+R iw.stormbreaker@rocket | Escorts Thor on Nidavellir
+R iw.stormbreaker@groot | Makes the handle from his own arm
+T iw.thor_guardians>iw.stormbreaker | The plan leads to Nidavellir.
+E iw.titan | Battle on Titan | Strange views 14,000,605 futures and sees a win in only one. Quill ruins the plan on learning of Gamora's death; Strange gives up the Time Stone for Tony's life.
+R iw.titan@strange | Sees the single winning future and gives up the stone
+R iw.titan@tony | Is badly wounded by Thanos and survives thanks to Strange
+R iw.titan@quill | Hits Thanos on learning Gamora is dead and ruins the plan
+R iw.titan@nebula | Reveals on Titan that Thanos took Gamora to Vormir
+R iw.titan@mantis | Numbs Thanos's mind to help get the gauntlet off
+R iw.titan@drax | Holds Thanos's arm to get the gauntlet off
+R iw.titan@peter | Comes closest to pulling the gauntlet off
+R iw.titan@thanos | Takes the Time Stone from Strange
+T iw.sanctum>iw.titan | Maw's ship carries Tony and Strange to Titan.
+T iw.nebula>iw.titan | Nebula sends the Guardians to Titan.
+T iw.vormir>iw.titan | Gamora's death turns into Quill's rage.
+E iw.wakanda | Battle of Wakanda and Vision's death | Wanda destroys Vision's stone; Thanos rewinds the moment with the Time Stone and rips it out. Thor strikes his chest, not his head.
+R iw.wakanda@wanda | Destroys the Mind Stone with her own hands at Vision's request
+R iw.wakanda@vision | Dies
+R iw.wakanda@thanos | Rewinds time, takes the Mind Stone and completes the six
+R iw.wakanda@thor | Drives Stormbreaker into Thanos's chest instead of his head
+R iw.wakanda@steve | Leads Wakanda's defense and holds Thanos back for a moment
+R iw.wakanda@natasha | Defends Wakanda with Steve's team
+R iw.wakanda@sam | Supports Wakanda's defense from the air
+R iw.wakanda@bucky | Fights Thanos's army in Wakanda with a new arm
+R iw.wakanda@tchalla | Sends Wakanda's army into battle against Thanos
+R iw.wakanda@okoye | Fights in the field with the Dora Milaje
+R iw.wakanda@shuri | Tries to safely remove the stone from Vision's forehead
+R iw.wakanda@bruce | Fights in the Hulkbuster armor when the Hulk won't come out
+R iw.wakanda@rhodey | Defends Wakanda as War Machine
+T aou.vision>iw.wakanda | The Mind Stone is in Vision.
+T iw.titan>iw.wakanda | The Time Stone has passed to Thanos.
+T iw.stormbreaker>iw.wakanda | Thor arrives with the axe.
+T cw.split>iw.wakanda | Steve's team takes refuge in Wakanda.
+E iw.snap | The Snap | Thanos snaps his fingers; half of all life in the universe turns to dust.
+R iw.snap@thanos | Snaps, erasing half the universe, then retreats to the Garden
+R iw.snap@bucky | Turns to dust
+R iw.snap@tchalla | Turns to dust
+R iw.snap@wanda | Turns to dust
+R iw.snap@sam | Turns to dust
+R iw.snap@strange | Turns to dust
+R iw.snap@peter | Turns to dust
+R iw.snap@quill | Turns to dust
+R iw.snap@groot | Turns to dust
+R iw.snap@drax | Turns to dust on Titan
+R iw.snap@mantis | Turns to dust on Titan
+R iw.snap@fury | Turns to dust
+R iw.snap@hill | Turns to dust
+T iw.wakanda>iw.snap | Six stones complete and Thanos still standing.
+E iw.pager | Fury's page | Before turning to dust, Fury activates the 1995 pager.
+R iw.pager@fury | Activates the pager Carol left before he turns to dust
+R iw.pager@carol | Picks up Fury's signal in space and heads for Earth
+T iw.snap>iw.pager | As the vanishing begins.
+T cm.pager>iw.pager | Fury has had the device for 23 years.
+E aw.janet | Janet is rescued from the quantum realm | Scott's dream under house arrest becomes a clue; Hank and Hope bring Janet back from the Quantum Realm despite Ghost's interference.
+R aw.janet@janet | Returns after 30 years
+R aw.janet@hank | Brings his wife Janet back from the Quantum Realm after 30 years
+R aw.janet@hope | Works with her father to rescue her mother from the quantum realm
+R aw.janet@scott | Makes the connection while under house arrest
+R aw.janet@ghost | Wants Janet's quantum energy to cure her condition
+T antman.yellowjacket>aw.janet | Scott's return from the quantum realm shows there is a way.
+T cw.leipzig>aw.janet | Scott is under house arrest because of Leipzig.
+E aw.trapped | Scott is trapped in the quantum realm | While Scott is in the quantum realm, Hank, Janet and Hope turn to dust; Scott is stuck inside.
+R aw.trapped@scott | Is stranded inside when everyone outside vanishes
+R aw.trapped@hank | Turns to dust while about to pull Scott out
+R aw.trapped@janet | Turns to dust while about to pull Scott out
+R aw.trapped@hope | Turns to dust while about to pull Scott out
+T iw.snap>aw.trapped | Everyone who could pull him back vanishes.
+T aw.janet>aw.trapped | The quantum tunnel has been built.
+E eg.rescue | Carol rescues Tony and Nebula | Carol brings home Tony and Nebula, drifting in space on the Benatar.
+R eg.rescue@carol | Finds the drifting Benatar and brings Tony and Nebula to Earth
+R eg.rescue@tony | Is rescued by Carol as his oxygen runs out
+R eg.rescue@nebula | Is rescued with Tony while drifting in space on the Benatar
+T iw.pager>eg.rescue | Carol answers the page.
+T iw.titan>eg.rescue | Tony and Nebula were left on Titan.
+E eg.garden | The Garden: Thanos is killed | The Avengers find Thanos; he says he used the stones to destroy the stones. This time Thor goes for the head.
+R eg.garden@thanos | Is killed
+R eg.garden@thor | This time cuts off Thanos's head
+R eg.garden@carol | Joins the raid on Thanos's Garden
+R eg.garden@nebula | Shows the team where Thanos's Garden is
+R eg.garden@steve | Leads the Garden raid
+R eg.garden@natasha | Joins the Garden raid
+R eg.garden@rhodey | Joins the Garden raid
+R eg.garden@bruce | Pins Thanos's arm in the Garden raid
+R eg.garden@rocket | Joins the Garden raid
+T eg.rescue>eg.garden | The team assembles.
+T iw.snap>eg.garden | Thanos has finished his work and retired.
+E eg.five_years | Five years of grief | Thor loses himself in New Asgard, Clint becomes Ronin, Natasha keeps the team going, Tony builds a new life with Morgan.
+R eg.five_years@thor | Sinks into grief and drink in New Asgard
+R eg.five_years@clint | Having lost his family, kills criminals as Ronin
+R eg.five_years@natasha | Coordinates the remaining heroes at Avengers HQ
+R eg.five_years@tony | Marries Pepper and raises their daughter Morgan
+R eg.five_years@pepper | Marries Tony and raises their daughter Morgan
+R eg.five_years@bruce | Merges Hulk and Banner into one body
+T eg.garden>eg.five_years | There's no hope left of undoing it.
+E eg.scott_back | Scott returns | A rat triggers the quantum tunnel and Scott emerges after five years; for him five hours have passed.
+R eg.scott_back@scott | Emerges from the quantum realm after five years, though only five hours passed for him
+R eg.scott_back@steve | Is the first to believe Scott's time-travel idea
+R eg.scott_back@natasha | Welcomes Scott at Avengers HQ
+T aw.trapped>eg.scott_back | The stranded Scott.
+E eg.time_travel | Tony cracks time travel | Tony solves the math; the team prepares for the Time Heist.
+R eg.time_travel@tony | Solves safe time travel with a Möbius-strip calculation
+R eg.time_travel@bruce | Runs the earlier failed time-travel attempt
+R eg.time_travel@scott | Serves as test subject in the time-travel trials
+R eg.time_travel@rocket | Helps build the time machine
+T eg.scott_back>eg.time_travel | The quantum time difference sparks the idea.
+E eg.heist | The Time Heist | Teams go to 2012 New York, 2013 Asgard and 2014 Morag/Vormir; Tony and Steve also stop in 1970.
+R eg.heist@tony | Tries for the Tesseract in 2012 New York, then goes to 1970
+R eg.heist@steve | Takes the Scepter in 2012, then goes to 1970 with Tony
+R eg.heist@bruce | Persuades the Ancient One and takes the Time Stone
+R eg.heist@thor | Talks to his mother Frigga one last time in 2013 Asgard
+R eg.heist@rocket | Extracts the Aether from Jane's body in 2013 Asgard
+R eg.heist@natasha | Goes to 2014 Vormir for the Soul Stone
+R eg.heist@clint | Goes to 2014 Vormir for the Soul Stone
+R eg.heist@nebula | Goes to 2014 Morag for the Power Stone
+R eg.heist@rhodey | Takes the Power Stone on 2014 Morag
+R eg.heist@scott | Takes part in the 2012 New York Tesseract operation
+R eg.heist@ancient_one | Gives Bruce the Time Stone in 2012 on his promise to return it
+T eg.time_travel>eg.heist | The method is ready.
+T eg.garden>eg.heist | The stones no longer exist in the present.
+E eg.loki_escape | 2012 Loki escapes with the Tesseract | In the heist chaos the Tesseract hits the floor; the captive Loki grabs it and vanishes, creating a branch the TVA will catch.
+R eg.loki_escape@loki_2012 | Grabs the fallen Tesseract and teleports away
+R eg.loki_escape@tony | Loses the Tesseract case when the 2012 Hulk crashes into him
+T eg.heist>eg.loki_escape | The 2012 operation goes wrong.
+E eg.natasha | Natasha's sacrifice | On Vormir, Clint and Natasha race to sacrifice themselves for each other; Natasha lets go.
+R eg.natasha@natasha | Dies
+R eg.natasha@clint | Takes the Soul Stone through Natasha's sacrifice
+R eg.natasha@redskull | Explains again that the price is a loved one's life
+T eg.heist>eg.natasha | They go to Vormir for the Soul Stone.
+E eg.nebula_leak | Nebula's memories leak | 2023 Nebula's memory links to her 2014 self; 2014 Thanos sees the plan and sends 2014 Nebula into the future.
+R eg.nebula_leak@nebula | Her cyborg memory links up with her 2014 self
+R eg.nebula_leak@thanos | His 2014 self learns the future
+R eg.nebula_leak@gamora_2014 | Starts believing Nebula after seeing the future
+T eg.heist>eg.nebula_leak | The 2014 Morag operation.
+E eg.blip | Hulk snaps, the Blip is undone | Banner brings back the vanished with the new gauntlet; his arm is burned. 2014 Nebula lets Thanos's ship through.
+R eg.blip@bruce | Snaps with the new gauntlet and brings back the vanished, burning his arm
+R eg.blip@clint | Realizes his family is back when his phone rings
+T eg.natasha>eg.blip | The Soul Stone is secured.
+T eg.heist>eg.blip | All six stones are gathered.
+E eg.battle | Battle of Earth | 2014 Thanos bombs the compound. Steve lifts Mjölnir, returned heroes pour in through portals; Strange holds up one finger to Tony.
+R eg.battle@thanos | Bombs the Avengers compound as his 2014 self
+R eg.battle@steve | Lifts Mjölnir and fights Thanos alone
+R eg.battle@strange | Holds up one finger to Tony to signal this is the winning future
+R eg.battle@carol | Tears through Thanos's ship single-handed
+R eg.battle@wanda | Pushes Thanos to the brink to avenge Vision
+R eg.battle@tchalla | Comes through a portal with Wakanda's army
+R eg.battle@peter | Tries to keep the gauntlet away from Thanos
+R eg.battle@thor | Fights Thanos with Mjölnir and Stormbreaker
+R eg.battle@sam | Calls out "on your left" to the heroes arriving through portals
+R eg.battle@bucky | Returns to the fight with Wakanda's army
+R eg.battle@valkyrie | Joins the battle with Asgard's army
+R eg.battle@okoye | Joins the battle with Wakanda's army
+R eg.battle@gamora_2014 | Sides with Nebula against Thanos
+R eg.battle@wong | Opens portals with the sorcerers of Kamar-Taj
+R eg.battle@pepper | Fights beside Tony in the Rescue armor
+T eg.nebula_leak>eg.battle | 2014 Thanos knows the future.
+T eg.blip>eg.battle | The returned join the fight.
+E eg.tony_snap | Tony's snap | Having pulled the stones into his own suit, Tony snaps; Thanos and his army turn to dust. Tony dies.
+R eg.tony_snap@tony | Dies
+R eg.tony_snap@thanos | Turns to dust
+R eg.tony_snap@pepper | Stays at the dying Tony's side
+R eg.tony_snap@peter | Runs to Tony and says goodbye
+T eg.battle>eg.tony_snap | The moment of the one winning future.
+T iw.titan>eg.tony_snap | This is the future Strange saw.
+E eg.steve_return | Steve returns the stones | Steve puts the stones back in their times, stays in the past and comes back old; he gives the shield to Sam.
+R eg.steve_return@steve | Returns the stones to their times and chooses to live in the past with Peggy
+R eg.steve_return@sam | Takes the shield from the old Steve
+R eg.steve_return@bucky | Says goodbye to Steve, knowing he'll stay in the past
+R eg.steve_return@peggy | Builds a life with Steve
+T eg.tony_snap>eg.steve_return | The stones must return to their timelines.
+E eg.thor_leaves | Thor gives up the throne | Thor leaves New Asgard to Valkyrie and heads off with the Guardians.
+R eg.thor_leaves@thor | Leaves New Asgard's throne and goes to space with the Guardians
+R eg.thor_leaves@valkyrie | Becomes King of New Asgard in Thor's place
+R eg.thor_leaves@quill | Lets Thor aboard the Guardians' ship
+T eg.battle>eg.thor_leaves | After the battle Thor picks a new path.
+T eg.thor_leaves>lat.jane | A distress call while traveling with the Guardians brings Thor back to New Asgard and to Jane.
+E ffh.edith | Peter gives E.D.I.T.H. to Beck | Grieving Tony, Peter trusts Quentin Beck, who appears with Fury on a European trip, and hands him E.D.I.T.H.
+R ffh.edith@peter | Hands Tony's E.D.I.T.H. over to Beck
+R ffh.edith@mysterio | Plays the hero and gets E.D.I.T.H. from Peter
+R ffh.edith@edith | The AI Tony left Peter, which falls into Beck's hands
+R ffh.edith@fury | Is actually in space; the Fury guiding Peter is a Skrull
+R ffh.edith@talos | Introduces Peter to Beck while posing as Fury
+R ffh.edith@happy | Backs Peter in Europe against Beck
+T eg.tony_snap>ffh.edith | Tony's death leaves Peter adrift.
+E ffh.london | The London illusion | Beck's illusions and drones threaten London; Peter beats the illusion with his spider-sense and defeats Beck.
+R ffh.london@peter | Gets past the illusions with his spider-sense and defeats Beck
+R ffh.london@mysterio | Dies
+R ffh.london@mj | Tells Peter she knows he's Spider-Man
+R ffh.london@happy | Brings Peter a jet in London where he can make a new suit
+T ffh.edith>ffh.london | E.D.I.T.H. is in Beck's hands.
+E ffh.reveal | The identity reveal | Using Beck's doctored footage, J. Jonah Jameson broadcasts that Spider-Man is Peter Parker and that he killed Beck.
+R ffh.reveal@jjj | Airs Beck's doctored footage and exposes Peter's identity
+R ffh.reveal@mysterio | Frames Peter after his death
+R ffh.reveal@peter | His identity is revealed to the world and he's taken for Beck's killer
+T ffh.london>ffh.reveal | Beck's backup plan.
+E ffh.skrull_ship | Fury's Skrull ship | The real Fury is on holiday aboard a Skrull ship in space; Talos and Soren have been standing in for him.
+R ffh.skrull_ship@fury | Is aboard a ship in space with the Skrulls
+R ffh.skrull_ship@talos | Has been standing in for Fury on Earth
+T cm.skrull_promise>ffh.skrull_ship | Fury is working with the Skrulls.

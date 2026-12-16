@@ -1,0 +1,230 @@
+# KARAKTERLER: C id | Ad | evren | kısa tanım
+C tony | Tony Stark / Iron Man | mcu | Silah sanayicisinden kahramana dönen mühendis.
+C steve | Steve Rogers / Captain America | mcu | İkinci Dünya Savaşı'nın süper askeri.
+C thor | Thor | mcu | Asgard'ın şimşek tanrısı, sonra kralı.
+C bruce | Bruce Banner / Hulk | mcu | Gama ışınıyla Hulk'a dönüşen bilim insanı.
+C natasha | Natasha Romanoff / Black Widow | mcu | Kızıl Oda'dan kaçan casus.
+C clint | Clint Barton / Hawkeye | mcu | Okçu ajan, sonra Ronin.
+C loki | Loki | mcu | Hile tanrısı; Thor'un evlatlık kardeşi.
+C loki_2012 | Loki (2012 varyantı) | mcu | Tesseract'la kaçıp TVA'ya düşen, sonra Zamanın Sonu'nun bekçisi olan Loki.
+C sylvie | Sylvie | mcu | Çocukken TVA'dan kaçan kadın Loki varyantı.
+C thanos | Thanos | mcu | Evrenin yarısını silmeye kararlı Titanlı.
+C wanda | Wanda Maximoff / Scarlet Witch | mcu | Kaos büyüsünü taşıyan Sokovyalı.
+C pietro | Pietro Maximoff / Quicksilver | mcu | Wanda'nın ikiz kardeşi.
+C vision | Vision | mcu | Zihin Taşı'ndan doğan sentetik varlık.
+C white_vision | Beyaz Vision | mcu | S.W.O.R.D.'un yeniden kurduğu Vision bedeni.
+C ultron | Ultron | mcu | Tony ve Bruce'un yarattığı yapay zekâ.
+C strange | Stephen Strange / Doctor Strange | mcu | Cerrahtan Yüce Büyücü adayına.
+C wong | Wong | mcu | Kamar-Taj'ın kütüphanecisi, sonra Yüce Büyücü.
+C ancient_one | Ancient One | mcu | Kamar-Taj'ın yüzyıllık Yüce Büyücüsü.
+C mordo | Karl Mordo | mcu | Strange'in yol arkadaşı, sonra karşıtı.
+C kaecilius | Kaecilius | mcu | Dormammu'ya hizmet eden eski öğrenci.
+C dormammu | Dormammu | mcu | Karanlık Boyut'un hükümdarı.
+C clea | Clea | mcu | Karanlık Boyut'tan gelen büyücü.
+C gamora | Gamora | mcu | Thanos'un evlatlık kızı.
+C gamora_2014 | Gamora (2014 varyantı) | mcu | Endgame'de geleceğe gelip kalan Gamora.
+C nebula | Nebula | mcu | Thanos'un siborg evlatlık kızı.
+C quill | Peter Quill / Star-Lord | mcu | Dünya kökenli Ravager.
+C drax | Drax | mcu | Ailesinin intikamını arayan savaşçı.
+C rocket | Rocket | mcu | Yüksek Evrimci'nin deney hayvanı, dâhi.
+C groot | Groot | mcu | Konuşan ağaç; ölüp filizden yeniden büyür.
+C mantis | Mantis | mcu | Ego'nun empat kızı.
+C yondu | Yondu | mcu | Quill'i büyüten Ravager kaptanı.
+C ego | Ego | mcu | Quill'in babası Celestial.
+C high_evo | Yüksek Evrimci | mcu | Mükemmel toplumu arayan çılgın genetikçi.
+C adam_warlock | Adam Warlock | mcu | Egemenlerin yarattığı altın varlık.
+C ronan | Ronan | mcu | Fanatik Kree yargıcı.
+C collector | Koleksiyoncu | mcu | Knowhere'deki koleksiyoner.
+C grandmaster | Grandmaster | mcu | Sakaar'ın hükümdarı.
+C redskull | Kızıl Kafatası | mcu | HYDRA lideri Johann Schmidt, sonra Vormir bekçisi.
+C zola | Arnim Zola | mcu | HYDRA bilim insanı; bilinci bilgisayarda yaşar.
+C pierce | Alexander Pierce | mcu | S.H.I.E.L.D. içindeki HYDRA lideri.
+C bucky | Bucky Barnes / Kış Askeri | mcu | Steve'in arkadaşı; HYDRA'nın tetikçisi, sonra kongre üyesi.
+C sam | Sam Wilson / Falcon, Captain America | mcu | Steve'in kalkanını devralan pilot.
+C peggy | Peggy Carter | mcu | S.H.I.E.L.D.'in kurucusu, Steve'in aşkı.
+C erskine | Abraham Erskine | mcu | Süper asker serumunun mucidi.
+C howard | Howard Stark | mcu | Tony'nin babası, mucit.
+C fury | Nick Fury | mcu | S.H.I.E.L.D. direktörü.
+C coulson | Phil Coulson | mcu | S.H.I.E.L.D. ajanı.
+C hill | Maria Hill | mcu | Fury'nin yardımcısı.
+C rhodey | James Rhodes / War Machine | mcu | Tony'nin en yakın arkadaşı, albay.
+C pepper | Pepper Potts / Rescue | mcu | Stark Industries CEO'su, Tony'nin eşi.
+C happy | Happy Hogan | mcu | Tony'nin güvenlik şefi.
+C obadiah | Obadiah Stane | mcu | Stark Industries'in hain ortağı.
+C yinsen | Ho Yinsen | mcu | Tony'yle mağarada zırhı yapan doktor.
+C vanko | Ivan Vanko / Whiplash | mcu | Babası adına Starklardan intikam arayan fizikçi.
+C hammer | Justin Hammer | mcu | Rakip silah sanayicisi.
+C killian | Aldrich Killian | mcu | Extremis'i yaratan A.I.M. kurucusu.
+C trevor | Trevor Slattery | mcu | Sahte Mandarin'i oynayan aktör.
+C ross | Thaddeus Ross | mcu | General, sonra ABD Başkanı ve Red Hulk.
+C blonsky | Emil Blonsky / Abomination | mcu | Hulk'la savaşmak için serum alan asker.
+C sterns | Samuel Sterns / Leader | mcu | Banner'ın kanıyla dönüşen bilim insanı.
+C betty | Betty Ross | mcu | Bruce'un sevgilisi, Ross'un kızı.
+C odin | Odin | mcu | Asgard'ın Her Şeyin Babası.
+C frigga | Frigga | mcu | Asgard kraliçesi.
+C hela | Hela | mcu | Odin'in ilk çocuğu, ölüm tanrıçası.
+C heimdall | Heimdall | mcu | Bifrost'un bekçisi.
+C jane | Jane Foster / Mighty Thor | mcu | Astrofizikçi, sonra Mjölnir'in taşıyıcısı.
+C valkyrie | Valkyrie | mcu | Yeni Asgard'ın kralı.
+C malekith | Malekith | mcu | Kara Elflerin lideri.
+C surtur | Surtur | mcu | Ragnarok'u getiren ateş devi.
+C gorr | Gorr | mcu | Tanrı Kasabı.
+C korg | Korg | mcu | Kronan gladyatör.
+C selvig | Erik Selvig | mcu | Astrofizikçi.
+C darcy | Darcy Lewis | mcu | Jane'in asistanı, sonra bilim insanı.
+C carol | Carol Danvers / Captain Marvel | mcu | Tesseract enerjisiyle güçlenen pilot.
+C lawson | Mar-Vell / Wendy Lawson | mcu | Dünya'da çalışan Kree bilim insanı.
+C yon_rogg | Yon-Rogg | mcu | Carol'ı kandıran Kree komutanı.
+C talos | Talos | mcu | Skrull generali.
+C goose | Goose | mcu | Kedi görünümlü Flerken.
+C monica | Monica Rambeau / Photon | mcu | S.W.O.R.D. ajanı, ışık enerjisi gücü kazanır.
+C maria_r | Maria Rambeau | mcu | Carol'ın en yakın arkadaşı pilot.
+C kamala | Kamala Khan / Ms. Marvel | mcu | Bileziğiyle güç kazanan Jersey'li genç.
+C dar_benn | Dar-Benn | mcu | Hala'yı kurtarmaya çalışan Kree lideri.
+C gravik | Gravik | mcu | Dünya'yı ele geçirmek isteyen Skrull.
+C peter | Peter Parker / Spider-Man | mcu | Queens'li örümcek genç.
+C may | May Parker | mcu | Peter'ın halası.
+C ned | Ned Leeds | mcu | Peter'ın en iyi arkadaşı.
+C mj | MJ (Michelle Jones-Watson) | mcu | Peter'ın sevgilisi.
+C vulture | Adrian Toomes / Vulture | mcu | Uzaylı hurdasından silah yapan iş adamı.
+C mysterio | Quentin Beck / Mysterio | mcu | Yanılsama ustası eski Stark çalışanı.
+C jjj | J. Jonah Jameson | mcu | Peter'ın kimliğini ifşa eden yayıncı.
+C scott | Scott Lang / Ant-Man | mcu | Hank Pym'in mirasçısı eski hırsız.
+C hank | Hank Pym | mcu | Pym parçacıklarının mucidi.
+C hope | Hope van Dyne / Wasp | mcu | Hank'in kızı.
+C janet | Janet van Dyne | mcu | Kuantum Alemi'nde 30 yıl kalan ilk Wasp.
+C cassie | Cassie Lang | mcu | Scott'ın kızı.
+C cross | Darren Cross / Yellowjacket, MODOK | mcu | Pym'in eski öğrencisi.
+C ghost | Ava Starr / Ghost | mcu | Kuantum kazasıyla fazlara bölünen kadın.
+C tchalla | T'Challa / Black Panther | mcu | Wakanda kralı.
+C tchaka | T'Chaka | mcu | T'Challa'nın babası.
+C shuri | Shuri | mcu | Wakanda'nın dâhi prensesi, sonra Black Panther.
+C okoye | Okoye | mcu | Dora Milaje generali.
+C nakia | Nakia | mcu | Wakandalı casus, Toussaint'in annesi.
+C ramonda | Ramonda | mcu | Wakanda kraliçesi.
+C killmonger | Erik Killmonger | mcu | N'Jobu'nun oğlu, tahta oynayan asker.
+C mbaku | M'Baku | mcu | Jabari kabilesinin lideri.
+C namor | Namor | mcu | Talokan'ın kralı.
+C riri | Riri Williams / Ironheart | mcu | Zırh yapan MIT öğrencisi.
+C hood | Parker Robbins / The Hood | mcu | Pelerini büyülü suç lideri.
+C mephisto | Mephisto | mcu | Ruhlar üzerine anlaşma yapan iblis.
+C zemo | Helmut Zemo | mcu | Ailesini Sokovia'da kaybeden baron.
+C sharon | Sharon Carter | mcu | Ajan, sonra Madripoor'un Güç Komisyoncusu.
+C walker | John Walker / US Agent | mcu | Hükümetin seçtiği yeni Captain America.
+C karli | Karli Morgenthau | mcu | Bayrak Yıkıcılar'ın lideri.
+C isaiah | Isaiah Bradley | mcu | Unutturulmuş siyah süper asker.
+C valentina | Valentina Allegra de Fontaine | mcu | CIA direktörü, gölge oyuncu.
+C yelena | Yelena Belova | mcu | Natasha'nın kardeşi Kara Dul.
+C red_guardian | Alexei / Red Guardian | mcu | Sovyet süper askeri, aile babası.
+C dreykov | Dreykov | mcu | Kızıl Oda'nın kurucusu.
+C taskmaster | Antonia / Taskmaster | mcu | Dreykov'un kızı, kopya savaşçı.
+C bob | Bob / Sentry / Void | mcu | Kendi karanlığıyla boğuşan süper güçlü adam.
+C mobius | Mobius | mcu | TVA analisti.
+C ravonna | Ravonna Renslayer | mcu | TVA yargıcı.
+C hwr | He Who Remains | mcu | Zamanın Sonu'ndaki Kang varyantı; TVA'nın kurucusu.
+C kang | Kang the Conqueror | mcu | Kuantum Alemi'ne sürgün edilen Kang.
+C timely | Victor Timely | mcu | 1800'lerde yaşayan Kang varyantı mucit.
+C ouroboros | Ouroboros (O.B.) | mcu | TVA'nın teknisyeni.
+C miss_minutes | Miss Minutes | mcu | TVA'nın yapay zekâ maskotu.
+C agatha | Agatha Harkness | mcu | Westview'de saklanan cadı.
+C billy | Billy Kaplan / Wiccan | mcu | Wanda'nın oğlu Billy'nin ruhunu taşıyan genç.
+C tommy | Tommy Shepherd / Speed | mcu | Wanda'nın öbür oğlunun ruhunu taşıyan genç.
+C rio | Rio Vidal / Ölüm | mcu | Ölümün kendisi.
+C america | America Chavez | mcu | Evrenler arası geçit açabilen genç.
+C strange_838 | Doctor Strange (838) | u838 | Kendi evrenini tehlikeye atan Strange varyantı.
+C xavier_838 | Charles Xavier (838) | u838 | Illuminati üyesi.
+C reed_838 | Reed Richards (838) | u838 | Illuminati üyesi.
+C carter_838 | Captain Carter (838) | u838 | Illuminati üyesi.
+C blackbolt | Black Bolt (838) | u838 | Illuminati üyesi Inhuman kralı.
+C wenwu | Wenwu | mcu | On Halka'nın bin yıllık efendisi.
+C shangchi | Shang-Chi | mcu | Wenwu'nun oğlu.
+C xialing | Xialing | mcu | Shang-Chi'nin kardeşi, On Halka'nın yeni lideri.
+C katy | Katy | mcu | Shang-Chi'nin arkadaşı.
+C sersi | Sersi | mcu | Maddeyi dönüştüren Eternal.
+C ikaris | Ikaris | mcu | Celestial'a sadık Eternal.
+C ajak | Ajak | mcu | Eternals'ın önderi.
+C thena | Thena | mcu | Savaşçı Eternal.
+C kingo | Kingo | mcu | Bollywood yıldızı Eternal.
+C druig | Druig | mcu | Zihin kontrolü yapan Eternal.
+C eros | Eros / Starfox | mcu | Thanos'un kardeşi.
+C arishem | Arishem | mcu | Önder Celestial.
+C kate | Kate Bishop / Hawkeye | mcu | Clint'in çırağı okçu.
+C maya | Maya Lopez / Echo | mcu | Kingpin'in evlatlık yeğeni, sonra Echo.
+C kingpin | Wilson Fisk / Kingpin | mcu | Suç patronu, sonra New York belediye başkanı.
+C matt | Matt Murdock / Daredevil | mcu | Kör avukat, Hell's Kitchen'ın şeytanı.
+C karen | Karen Page | mcu | Matt'in dostu, gazeteci.
+C foggy | Foggy Nelson | mcu | Matt'in ortağı avukat.
+C bullseye | Benjamin Poindexter / Bullseye | mcu | Hiç ıskalamayan katil.
+C punisher | Frank Castle / Punisher | mcu | Ailesinin intikamını alan kanunsuz.
+C jessica | Jessica Jones | mcu | Süper güçlü dedektif.
+C luke | Luke Cage | mcu | Kurşun geçirmez Harlem kahramanı.
+C danny | Danny Rand / Iron Fist | mcu | K'un-Lun'un Demir Yumruğu.
+C muse | Muse | mcu | Kanla duvar resmi yapan seri katil.
+C white_tiger | Angela del Toro / White Tiger | mcu | Amcasının tılsımını taşıyan kahraman.
+C marc | Marc Spector / Moon Knight | mcu | Khonshu'nun avatarı.
+C steven | Steven Grant | mcu | Marc'ın öbür kişiliği.
+C layla | Layla El-Faouly / Scarlet Scarab | mcu | Marc'ın eşi.
+C harrow | Arthur Harrow | mcu | Ammit'in avatarı.
+C khonshu | Khonshu | mcu | Mısır'ın ay tanrısı.
+C jennifer | Jennifer Walters / She-Hulk | mcu | Bruce'un kuzeni avukat.
+C jack_russell | Jack Russell / Werewolf by Night | mcu | Kurt adam canavar avcısı.
+C elsa | Elsa Bloodstone | mcu | Canavar avcısı aile kızı.
+C simon | Simon Williams / Wonder Man | mcu | Gücünü saklayan oyuncu.
+C metzger | Bill Metzger | mcu | Hasar Kontrol'ün yöneticisi.
+C jean_mcu | Jean Grey | mcu | Hasar Kontrol'ün deney yaptığı telepat genç.
+C jocasta | Jocasta | mcu | Ultron'un bağlandığı yapay zekâ.
+C virgil | Virgil Horton | mcu | VisionQuest'in gizli Müşterisi.
+C edith | E.D.I.T.H. | mcu | Tony'nin Peter'a bıraktığı yapay zekâ.
+C mantis_ego | — | mcu | (yer tutucu)
+C ma_gnucci | Ma Gnucci | mcu | Punisher'ın başına ödül koyan mafya anası.
+C uatu | Uatu / Gözcü | whatif | Çok-evreni izleyen Gözcü.
+C infinity_ultron | Sonsuzluk Ultron'u | whatif | Taşları ele geçirip evrenleri yok eden Ultron.
+C strange_supreme | Strange Supreme | whatif | Christine'i kurtarmak için evrenini yok eden Strange.
+C captain_carter | Captain Carter | carter | Serumu alan Peggy Carter.
+C kahhori | Kahhori | whatif | Tesseract'la güç kazanan Mohawk kadın.
+C reed | Reed Richards | u828 | Earth-828'in dâhi lideri.
+C sue | Sue Storm | u828 | Görünmez Kadın.
+C johnny | Johnny Storm | u828 | İnsan Meşale.
+C ben | Ben Grimm | u828 | Şey.
+C franklin | Franklin Richards | u828 | Reed ve Sue'nun kozmik güçlü bebeği.
+C galactus | Galactus | u828 | Gezegen yiyen varlık.
+C shalla | Shalla-Bal / Gümüş Sörfçü | u828 | Galactus'un habercisi.
+C doom | Doctor Doom | mcu | Kökeni yeni çizgide açılacak tiran; Franklin'le görünür.
+C peter_raimi | Peter Parker (Raimi) | raimi | Tobey Maguire'ın Spider-Man'i.
+C peter_webb | Peter Parker (Webb) | webb | Andrew Garfield'ın Spider-Man'i.
+C goblin | Norman Osborn / Green Goblin | raimi | Raimi evreninin Goblin'i.
+C ock | Otto Octavius / Doc Ock | raimi | Raimi evreninin Doc Ock'ı.
+C sandman | Sandman | raimi | Kumdan adam.
+C lizard | Curt Connors / Lizard | webb | Kertenkele adam.
+C electro | Max Dillon / Electro | webb | Elektrik adam.
+C gwen | Gwen Stacy | webb | Peter'ın (Webb) kaybettiği sevgili.
+C eddie | Eddie Brock / Venom | ssu | Ortakyaşarın konağı gazeteci.
+C morbius | Michael Morbius | ssu | Vampirleşen doktor.
+C deadpool | Wade Wilson / Deadpool | fox | Ölmeyen paralı asker.
+C wolverine_fox | Logan / Wolverine (Fox) | fox | Logan'da ölen Wolverine.
+C wolverine_v | Logan (varyant) | fox | Deadpool'un bulduğu "en kötü" Wolverine.
+C xavier_fox | Charles Xavier (Fox) | fox | X-Men'in kurucusu.
+C magneto_fox | Magneto (Fox) | fox | Mutant üstünlüğü savunan Erik Lehnsherr.
+C jean_fox | Jean Grey (Fox) | fox | Phoenix gücünü taşıyan telepat.
+C cassandra | Cassandra Nova | fox | Xavier'ın Boşluk'taki ikizi.
+C paradox | Paradox | mcu | Evreni budamak isteyen TVA bürokratı.
+C x23 | Laura / X-23 | fox | Logan'ın klon kızı.
+C elektra | Elektra (Garner) | dd03 | Boşluk'a düşen Elektra.
+C johnny_05 | Johnny Storm (Evans) | ff05 | Boşluk'a düşen İnsan Meşale.
+C blade_snipes | Blade (Snipes) | blade98 | Boşluk'a düşen vampir avcısı.
+C gambit | Gambit | fox | Hiç çekilmemiş filmden Boşluk'a düşen Gambit.
+C morph | Morph | x97 | Şekil değiştiren X-Men üyesi.
+C magneto_97 | Magneto ('97) | x97 | Genosha sonrası mutantlara önderlik eden Magneto.
+C bastion | Bastion | x97 | Mutant karşıtı Sentinel mimarı.
+C apocalypse_97 | Apocalypse ('97) | x97 | Zamanın üç noktasında beliren kadim mutant.
+C cyclops_97 | Cyclops ('97) | x97 | X-Men'in saha lideri.
+C peter_yf | Peter Parker (YFNSM) | yfnsm | Norman Osborn'un stajyeri olan Peter.
+C norman_yf | Norman Osborn (YFNSM) | yfnsm | Peter'ın akıl hocası.
+C kamala_z | Kamala Khan (zombi evreni) | zombie | Zombi dünyasının son umudu.
+C wanda_z | Ölüler Kraliçesi | zombie | Zombileşmiş Wanda.
+C miles | Miles Morales | animverse | Brooklyn'li Spider-Man.
+C gwen_sv | Spider-Gwen | animverse | Earth-65'in Spider-Woman'ı.
+C miguel | Miguel O'Hara | animverse | Örümcek Topluluğu'nun lideri.
+C spot | Spot | animverse | Geçit açan kötü adam.
+C daisy | Daisy Johnson / Quake | aos | Inhuman S.H.I.E.L.D. ajanı.
+C jean_wm | — | mcu | (yer tutucu)

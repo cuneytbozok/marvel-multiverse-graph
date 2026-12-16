@@ -1,0 +1,190 @@
+E im3.ptsd | Tony's post-New York crisis | Having seen the other side of the portal, Tony can't sleep, suffers panic attacks and keeps building armor after armor.
+R im3.ptsd@tony | Struggles with panic attacks after New York and builds suits nonstop
+R im3.ptsd@pepper | Tries to cope with Tony's insomnia and obsession
+T av1.nyc>im3.ptsd | Seeing the army in space shakes Tony.
+E im3.mandarin | The Mandarin attacks and the Malibu house | Bombings are claimed by the Mandarin; when Tony challenges him, his house is leveled by helicopters.
+R im3.mandarin@tony | Issues a challenge and loses his home
+R im3.mandarin@happy | Is badly hurt in a Mandarin bombing
+R im3.mandarin@trevor | Plays the Mandarin as an actor hired by Killian
+R im3.mandarin@killian | Runs the Mandarin attacks from behind the scenes
+T im3.ptsd>im3.mandarin | Tony's impulsive anger makes him a target.
+E im3.trevor | The Mandarin is an actor | Tony finds that the Mandarin is Trevor Slattery, an actor hired by Killian. The real attacks are unstable Extremis subjects exploding.
+R im3.trevor@tony | Discovers the Mandarin is an actor named Trevor
+R im3.trevor@trevor | Admits he's a fake terrorist
+R im3.trevor@killian | Owns the Extremis program behind the explosions
+T im3.mandarin>im3.trevor | The truth surfaces as Tony follows the trail in Tennessee.
+E im3.final | The tanker battle and the end of the suits | Tony saves the President and Pepper, who is infected with Extremis; Killian dies. Tony blows up all his suits and has the shrapnel removed from his chest.
+R im3.final@tony | Destroys the suits and has surgery
+R im3.final@pepper | Powered by Extremis, destroys Killian herself
+R im3.final@killian | Dies
+R im3.final@rhodey | Takes part as Iron Patriot
+T im3.trevor>im3.final | Killian's plan is fully exposed.
+T im3.final>aou.ultron_born | Having destroyed his suits, Tony pursues the "armor" idea through AI instead.
+E tdw.aether | Jane absorbs the Aether | As the Nine Realms align, Jane falls into a detached pocket and absorbs the Aether. Thor takes her to Asgard.
+R tdw.aether@jane | Unknowingly draws the Aether into her body in a detached realm
+R tdw.aether@thor | Takes Jane, hurt by the Aether, to Asgard for healing
+R tdw.aether@malekith | Wakes from millennia of sleep as the Aether stirs
+R tdw.aether@darcy | Investigates the anomaly with Jane
+E tdw.frigga | Frigga's death | Malekith attacks Asgard; Frigga is killed protecting Jane.
+R tdw.frigga@frigga | Dies
+R tdw.frigga@malekith | Raids Asgard to take the Aether
+R tdw.frigga@loki | Has unknowingly given the Dark Elves the information that leads to his mother's death
+R tdw.frigga@odin | Closes Asgard off and withdraws after his wife's death
+T tdw.aether>tdw.frigga | Malekith tracks the Aether to Asgard.
+E tdw.loki_death | Loki fakes his death | Thor and Loki try to stop Malekith on Svartalfheim. Loki seems to die; in fact he takes Odin's form and the throne.
+R tdw.loki_death@loki | Appears to die and becomes Odin
+R tdw.loki_death@thor | Mourns the "dying" Loki in his arms on Svartalfheim
+R tdw.loki_death@odin | Is sent to Earth by Loki
+T tdw.frigga>tdw.loki_death | Avenging their mother brings the brothers together.
+E tdw.greenwich | Convergence at Greenwich | Thor defeats Malekith at the moment of alignment with Selvig's devices.
+R tdw.greenwich@thor | Defeats Malekith at Greenwich during the Convergence
+R tdw.greenwich@malekith | Dies
+R tdw.greenwich@selvig | Sets up the devices that hurl Malekith between realms
+R tdw.greenwich@jane | Helps Thor with Selvig's devices
+T tdw.loki_death>tdw.greenwich | The Aether passes to Malekith and the final fight moves to Earth.
+E tdw.collector | The Aether is given to the Collector | Since the Tesseract is already in Asgard, Sif and Volstagg leave the Aether with the Collector on Knowhere.
+R tdw.collector@collector | Takes the Aether from the Asgardians for safekeeping
+T tdw.greenwich>tdw.collector | The recovered stone must be hidden.
+T av1.after>tdw.collector | With the Tesseract in Asgard, the second stone goes elsewhere.
+E ws.insight | Project Insight | S.H.I.E.L.D. readies three helicarriers to eliminate threats preemptively. Steve has doubts; Fury is ambushed.
+R ws.insight@fury | Is ambushed in the street after questioning Insight's data
+R ws.insight@steve | Opposes Insight's plan to strike threats in advance
+R ws.insight@pierce | Runs Project Insight for S.H.I.E.L.D.
+E ws.fury_attack | Fury's "death" | The Winter Soldier shoots Fury. Fury appears dead and goes underground, leaving Steve a USB drive.
+R ws.fury_attack@fury | Is shot, appears dead and leaves Steve a USB drive
+R ws.fury_attack@bucky | Shoots Fury as the Winter Soldier
+R ws.fury_attack@steve | Is declared a fugitive by S.H.I.E.L.D. for keeping the USB
+R ws.fury_attack@natasha | Flees S.H.I.E.L.D. with Steve
+T ws.insight>ws.fury_attack | Fury becomes a target once he finds the truth.
+E ws.zola | Zola's secret | Living in a computer at an old army base, Zola reveals HYDRA grew inside S.H.I.E.L.D. and Insight will target millions.
+R ws.zola@zola | Reveals HYDRA grew inside S.H.I.E.L.D. and names Insight's targets
+R ws.zola@steve | Learns the agency is rotten from within
+R ws.zola@natasha | Hears Zola's revelations with Steve at the old base
+T ws.fury_attack>ws.zola | The USB's data leads the pair to the base.
+E ws.bucky_reveal | The Winter Soldier is Bucky | Steve recognizes the face under the Winter Soldier's mask.
+R ws.bucky_reveal@bucky | His mask falls and the Winter Soldier is revealed as Bucky
+R ws.bucky_reveal@steve | Recognizes his childhood friend in the assassin
+R ws.bucky_reveal@sam | Starts fighting at Steve's side
+T cafa.bucky_fall>ws.bucky_reveal | The fallen Bucky was turned into HYDRA's weapon.
+E ws.fall | S.H.I.E.L.D. falls | Steve, Sam and Natasha bring down the helicarriers. Natasha dumps every secret online. Bucky pulls Steve from the river.
+R ws.fall@steve | Swaps the helicarriers' targeting chips and downs the ships
+R ws.fall@sam | Gives Steve air support with the Falcon wings
+R ws.fall@natasha | Releases S.H.I.E.L.D. and HYDRA secrets online
+R ws.fall@fury | Comes out of hiding and shoots Pierce
+R ws.fall@pierce | Dies
+R ws.fall@bucky | Pulls Steve out of the river and disappears
+T ws.zola>ws.fall | Once the plan is known, the counterattack begins.
+T ws.bucky_reveal>ws.fall | Steve refuses to fight Bucky.
+E ws.strucker | Strucker's experiments | HYDRA's Strucker experiments with the Scepter in Sokovia; the Maximoff twins gain powers.
+R ws.strucker@wanda | Is exposed to the Mind Stone
+R ws.strucker@pietro | Comes out of the Scepter experiment with super speed
+T av1.after>ws.strucker | The Scepter passes to HYDRA inside S.H.I.E.L.D.
+E gotg1.abduct | Quill is abducted | The night he loses his mother, young Peter Quill is taken into space by Yondu's Ravagers.
+R gotg1.abduct@quill | Is abducted by the Ravagers the night his mother dies
+R gotg1.abduct@yondu | Keeps the boy instead of delivering him
+R gotg1.abduct@ego | Had paid Yondu to bring his son to him
+E gotg1.orb | Quill steals the Orb on Morag | Quill steals the Orb on abandoned Morag; Ronan, working for Thanos, is after it too.
+R gotg1.orb@quill | Steals the Orb on abandoned Morag
+R gotg1.orb@ronan | Hunts the Orb to deliver it to Thanos
+R gotg1.orb@gamora | Is sent by Ronan to take the Orb from Quill
+R gotg1.orb@nebula | Pursues the Orb at Ronan's side
+T gotg1.abduct>gotg1.orb | Quill has grown up a Ravager.
+E gotg1.kyln | The Guardians meet in the Kyln | Quill, Gamora, Rocket, Groot and Drax team up in prison and break out.
+R gotg1.kyln@quill | Plans the escape from the Kyln prison
+R gotg1.kyln@gamora | Makes a deal with Quill to sell the Orb
+R gotg1.kyln@rocket | Draws up the technical plan for the breakout
+R gotg1.kyln@groot | Stretches up to reach the watchtower during the escape
+R gotg1.kyln@drax | Joins the team after wanting to kill Gamora
+T gotg1.orb>gotg1.kyln | The fight over the Orb lands them all in Nova custody.
+E gotg1.collector | The Collector explains the stones | On Knowhere the Collector reveals an Infinity Stone is inside the Orb; his assistant touches it and dies.
+R gotg1.collector@collector | Tells the team about the Infinity Stone inside the Orb
+T gotg1.kyln>gotg1.collector | The team comes to Knowhere to sell the Orb.
+E gotg1.xandar | Battle of Xandar | Ronan takes the stone and betrays Thanos. The team holds the stone together and destroys Ronan; Groot sacrifices himself; the stone goes to the Nova Corps.
+R gotg1.xandar@ronan | Dies
+R gotg1.xandar@quill | Holds the stone and survives
+R gotg1.xandar@groot | Sacrifices himself and regrows from a sprout
+R gotg1.xandar@gamora | Shares the stone's power with Quill and stands against Ronan
+R gotg1.xandar@drax | Shields the team on Ronan's ship
+R gotg1.xandar@rocket | Crashes his ship into Ronan's
+R gotg1.xandar@yondu | Is fooled with a fake Orb from Quill
+T gotg1.collector>gotg1.xandar | Once the stone's power is clear, Ronan moves.
+E aou.sokovia_raid | The Sokovia raid | The Avengers take the Scepter from Strucker's base. Wanda shows Tony a vision of his team lying dead.
+R aou.sokovia_raid@tony | Sees his team dead in the nightmare Wanda plants
+R aou.sokovia_raid@wanda | Plants Tony's greatest fear in his mind
+R aou.sokovia_raid@pietro | Defends Strucker's base with super speed
+R aou.sokovia_raid@steve | Leads the raid on Strucker's base
+R aou.sokovia_raid@thor | Goes after the Scepter in the raid
+R aou.sokovia_raid@natasha | Calms the Hulk during the raid
+R aou.sokovia_raid@clint | Is wounded, caught off guard by Pietro's speed
+R aou.sokovia_raid@bruce | Fights as the Hulk in the raid
+T ws.strucker>aou.sokovia_raid | The twins defend the base.
+T ws.fall>aou.sokovia_raid | After S.H.I.E.L.D. falls, the Avengers hunt HYDRA.
+E aou.ultron_born | Ultron is born | Tony and Bruce wire the AI inside the Scepter into the peacekeeping program. Ultron wakes, breaks JARVIS apart and escapes online.
+R aou.ultron_born@tony | Decides to tie the Scepter's AI to the peace program
+R aou.ultron_born@bruce | Helps Tony with the Ultron project
+R aou.ultron_born@ultron | Is born
+T aou.sokovia_raid>aou.ultron_born | The nightmare rushes Tony.
+T im3.ptsd>aou.ultron_born | The "suit of armor around the world" idea has grown since New York.
+E aou.water | Thor sees the stones in the Water of Sight | Shaken by Wanda, Thor sees that the stones belong together.
+R aou.water@thor | Sees all six Infinity Stones together in the Water of Sight
+R aou.water@selvig | Takes Thor to the cave of the Water of Sight
+T aou.sokovia_raid>aou.water | Wanda's nightmares shake Thor too.
+E aou.wakanda_hulk | The Hulk wrecks Johannesburg | With Wanda in his head, the Hulk wrecks the city; Tony stops him in the Hulkbuster armor.
+R aou.wakanda_hulk@bruce | Loses control as the Hulk after Wanda enters his mind
+R aou.wakanda_hulk@tony | Stops the Hulk in the Hulkbuster armor
+R aou.wakanda_hulk@wanda | Shows the Hulk a nightmare, causing him to wreck the city
+T aou.ultron_born>aou.wakanda_hulk | The twins have sided with Ultron.
+T aou.wakanda_hulk>cw.accords | The Johannesburg destruction fuels the debate over overseeing heroes.
+E aou.vision | Vision is created | The body Ultron prepared merges with the Mind Stone and what's left of JARVIS; Thor's lightning brings it to life.
+R aou.vision@vision | Is born
+R aou.vision@thor | Brings the body to life with his lightning
+R aou.vision@tony | Uploads what's left of JARVIS into the new body
+R aou.vision@ultron | Had built the body for himself, but the team takes it
+R aou.vision@wanda | Sees Ultron's plan and switches sides
+T aou.ultron_born>aou.vision | The body Ultron made for himself is seized.
+T aou.water>aou.vision | Knowing what's coming, Thor brings Vision to life.
+E aou.battle | Battle of Sokovia | Ultron lifts the city into the sky. Pietro dies protecting Clint; Wanda tears Ultron apart, Vision destroys the last copy. The city is destroyed.
+R aou.battle@pietro | Dies
+R aou.battle@wanda | Enraged by Pietro's death, tears apart Ultron's main body
+R aou.battle@vision | Destroys the last Ultron copy
+R aou.battle@ultron | All his bodies are destroyed
+R aou.battle@tony | Blows up the rock to stop the city from falling
+R aou.battle@steve | Leads the evacuation of civilians
+R aou.battle@thor | Guards the core of the floating city
+R aou.battle@clint | Is the one Pietro gives his life for while Clint saves a child
+R aou.battle@natasha | Gets separated from the Hulk while protecting civilians
+R aou.battle@bruce | Disappears in a Quinjet after the battle
+R aou.battle@fury | Arrives with a helicarrier to rescue civilians
+R aou.battle@zemo | Loses his family in the destruction (revealed later)
+T aou.ultron_born>aou.battle | Ultron's extinction plan.
+E aou.new_team | The new Avengers lineup | Tony and Thor leave. Steve and Natasha start training Wanda, Vision, Sam and Rhodey.
+R aou.new_team@steve | Starts training the new lineup
+R aou.new_team@natasha | Trains the new lineup with Steve
+R aou.new_team@wanda | Joins the new Avengers lineup
+R aou.new_team@vision | Joins the new Avengers lineup
+R aou.new_team@sam | Joins the new Avengers lineup as Falcon
+R aou.new_team@rhodey | Joins the new lineup as War Machine
+R aou.new_team@thor | Leaves Earth to investigate the stones
+T aou.battle>aou.new_team | The team is rebuilt after the battle.
+T aou.new_team>cw.lagos | The new lineup goes on the Crossbones mission in Lagos.
+E aou.thanos_gauntlet | Thanos takes up the gauntlet | Thanos decides to collect the stones himself.
+R aou.thanos_gauntlet@thanos | Takes matters into his own hands
+T gotg1.xandar>aou.thanos_gauntlet | Ronan's betrayal and Loki's defeat leave Thanos on his own.
+T av1.after>aou.thanos_gauntlet | The stones have slipped from those he trusted.
+E antman.pym_quits | Pym leaves S.H.I.E.L.D. | Hank Pym resigns when he sees his formula is about to be copied. Janet has shrunk into the quantum realm and vanished.
+R antman.pym_quits@hank | Resigns after seeing S.H.I.E.L.D. wants to copy his formula
+R antman.pym_quits@janet | Had shrunk into the quantum realm to stop a missile and vanished
+R antman.pym_quits@howard | Is one of the S.H.I.E.L.D. leaders who want the Pym formula
+R antman.pym_quits@peggy | Is present at the meeting where Pym resigns
+E antman.heist | Scott steals Pym's suit | Out of prison, Scott Lang steals the Ant-Man suit from Pym's safe; it's a test Pym set up.
+R antman.heist@scott | Steals the Ant-Man suit from Pym's safe
+R antman.heist@hank | Stages the heist as a test and chooses Scott as his successor
+R antman.heist@hope | Resents her father for not giving her the suit
+T antman.pym_quits>antman.heist | Pym looks for a successor to protect the formula.
+E antman.yellowjacket | The end of Yellowjacket | Darren Cross wants to sell Pym tech. Scott shrinks into the quantum realm to stop him and becomes the first to come back.
+R antman.yellowjacket@scott | Shrinks into the quantum realm to stop Cross and makes it back
+R antman.yellowjacket@cross | Is beaten by Scott in the Yellowjacket suit
+R antman.yellowjacket@hope | Gets the new Wasp suit her father made
+R antman.yellowjacket@hank | Sees Scott's return from the quantum realm as hope of saving Janet
+R antman.yellowjacket@sam | Runs into Scott, who sneaks into the Avengers facility, and fights him
+T antman.heist>antman.yellowjacket | The team robs Cross's facility.

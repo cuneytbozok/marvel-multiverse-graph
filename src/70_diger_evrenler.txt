@@ -1,0 +1,147 @@
+# MARVEL TELEVISION (Netflix / ABC) ve STÜDYO DIŞI EVRENLER
+
+# --- Netflix Defenders (Born Again ile ana çizgiye bağlanır) ---
+P ddn | Daredevil (Netflix, 3 sezon) | dizi | 2015 | mcu | Netflix
+P jj | Jessica Jones | dizi | 2015 | mcu | Netflix
+P lc | Luke Cage | dizi | 2016 | mcu | Netflix
+P ifist | Iron Fist | dizi | 2017 | mcu | Netflix
+P def | The Defenders | dizi | 2017 | mcu | Netflix
+P pun | The Punisher (Netflix) | dizi | 2017 | mcu | Netflix
+P aos_p | Agents of S.H.I.E.L.D. | dizi | 2013 | aos | ABC
+P carter_p | Agent Carter | dizi | 2015 | mcu | ABC
+
+E ddn.s1 | 2015 | ddn | Hell's Kitchen'ın şeytanı | Kör avukat Matt Murdock geceleri maskeyle Fisk'in suç ağına savaş açar; Fisk hapse girer.
+@ matt=Maskeli kanunsuz olarak Fisk'in suç ağına savaş açar; kingpin=Matt'in topladığı kanıtlarla tutuklanır; karen=Fisk'in suçlarını ortaya çıkaran kanıtları bulur; foggy=Nelson & Murdock bürosunu Matt'le birlikte kurar
+& nyc
+?< av1.nyc = Hell's Kitchen, New York savaşından sonra yeniden inşa edilmektedir.
+E ddn.s3 | 2018 | ddn | Fisk'in dönüşü ve Bullseye'ın doğuşu | Fisk hapisten çıkıp FBI ajanı Dex'i kendi silahına dönüştürür; Matt, Fisk'i yeniden hapse yollar.
+@ kingpin=Hapisten çıkıp FBI ajanı Dex'i kendi silahına dönüştürür, sonra yeniden hapse girer; bullseye=Doğar; matt=Fisk'i yeniden hapse yollamak için Karen ve Foggy'yle birleşir; karen=Fisk'in hedefi olur, Matt'e yardım eder; foggy=Fisk'e karşı hukuki mücadeleyi yürütür
+< ddn.s1 = Fisk'in hapsi.
+E jj.kilgrave | 2015 | jj | Jessica ve Kilgrave | Dedektif Jessica Jones, zihin kontrolüyle hayatını mahveden Kilgrave'le yüzleşip onu öldürür.
+@ jessica=Zihnini kontrol eden Kilgrave'i öldürür; luke=Jessica'yla tanışıp ona yardım eder
+E lc.harlem | 2016 | lc | Harlem'in kahramanı | Luke Cage, Harlem'in suç patronlarına karşı mahallesini korur.
+@ luke=Kurşun geçirmez bedeniyle Harlem'i suç patronlarına karşı korur
+E ifist.danny | 2017 | ifist | Demir Yumruk döner | Ölü sanılan Danny Rand, K'un-Lun'dan Demir Yumruk olarak döner; El tarikatını keşfeder.
+@ danny=Ölü sanıldığı yıllardan sonra K'un-Lun'dan Demir Yumruk olarak döner
+& hand
+E def.midland | 2017 | def | Midland Circle | Dört kahraman El'e karşı birleşir; Matt, Elektra'yla çöken binanın altında kalır ve ölü sanılır.
+@ matt=Elektra'yla çöken binanın altında kalıp ölü sanılır; jessica=El'e karşı ekibe katılır; luke=El'e karşı ekibe katılır; danny=El'in hedefi olan Demir Yumruk olarak ekibe katılır; elektra=El'in diriltip silaha dönüştürdüğü suikastçıdır
+& hand
+< ddn.s1 = Matt'in El'le hesabı.
+< jj.kilgrave = Jessica ekibe katılır.
+< lc.harlem = Luke ekibe katılır.
+< ifist.danny = El'in planı.
+E pun.origin | 2017 | pun | Frank Castle'ın savaşı | Ailesinin katledilmesinin ardındaki askerî komployu ortaya çıkaran Frank, Punisher olarak intikam alır.
+@ punisher=Ailesini öldüren komployu çözüp intikam alır; karen=Frank'e gerçeği ortaya çıkarmakta yardım eder
+< ddn.s1 = Frank, Daredevil'in 2. sezonunda ortaya çıkar.
+> ddba1.muse = Netflix döneminin Frank Castle'ı Born Again'de yeniden ortaya çıkar.
+E aos.tahiti | 2013 | aos_p | Coulson'ın dirilişi | ABC dizisinde Coulson, gizli TAHITI programıyla diriltilir; dizi zamanla ana çizgiden ayrılır.
+@ coulson=TAHITI programıyla diriltilir; daisy=Coulson'ın ekibine katılır
+& shield
+~ aos
+< av1.coulson = New York'taki ölüm.
+E carter.ssr | 1946 | carter_p | Peggy'nin savaş sonrası | Peggy Carter SSR'de çalışırken Howard Stark'ın adını temizler; S.H.I.E.L.D.'in temelleri atılır.
+@ peggy=SSR'de Howard'ın adını temizlemek için gizlice çalışır; howard=Silahlarının çalınmasıyla suçlanıp Peggy'den yardım ister
+& shield
+< cafa.valkyrie = Steve'in kaybı.
+
+# --- Fox X-Men ---
+P xm00 | X-Men | film | 2000 | fox | Fox
+P xm03 | X2 | film | 2003 | fox | Fox
+P xm06 | X-Men: The Last Stand | film | 2006 | fox | Fox
+P xmo | X-Men Origins: Wolverine | film | 2009 | fox | Fox
+P xmfc | X-Men: First Class | film | 2011 | fox | Fox
+P twol | The Wolverine | film | 2013 | fox | Fox
+P dofp | X-Men: Days of Future Past | film | 2014 | fox | Fox
+P xma | X-Men: Apocalypse | film | 2016 | fox | Fox
+P dp1 | Deadpool | film | 2016 | fox | Fox
+P logan_f | Logan | film | 2017 | fox | Fox
+P dp2 | Deadpool 2 | film | 2018 | fox | Fox
+P xdp | Dark Phoenix | film | 2019 | fox | Fox
+P nm | The New Mutants | film | 2020 | fox | Fox
+
+E fox.school | 2000'ler | xm00, xm03, xm06 | Xavier'ın okulu ve Magneto | Xavier'ın X-Men'i ile Magneto'nun Kardeşliği arasında mutantların geleceği için mücadele; Jean Phoenix olarak döner.
+@ xavier_fox=X-Men'i mutantları korumak için yönetir; magneto_fox=Kardeşlik'le mutant üstünlüğü için savaşır; wolverine_fox=Geçmişini ararken X-Men'e katılır; jean_fox=Phoenix gücüyle döner
+& xmen
+E fox.firstclass | 1962 | xmfc | Charles ve Erik'in yolları ayrılır | Küba füze krizinde genç Charles ve Erik birlikte savaşır, sonra ayrılır.
+@ xavier_fox=Küba krizinde Erik'le birlikte savaşır, yaralanır; magneto_fox=Küba krizinden sonra Charles'tan ayrılır
+& xmen
+E fox.dofp | 1973/2023 | dofp | Geçmiş Günler Gelecek: zaman yeniden yazılır | Sentinel'lerin yok ettiği bir gelecekten Logan'ın bilinci 1973'e gönderilir; tarih değişir ve yeni bir zaman çizgisi doğar.
+@ wolverine_fox=Bilinci 1973'e gönderilip tarihi değiştirir; xavier_fox=Genç hâliyle Logan'a inanıp geleceği değiştirmeye yardım eder; magneto_fox=Genç hâliyle Sentinel programına karşı savaşır
+& xmen
+< fox.firstclass = Genç Charles ve Erik.
+< fox.school = Eski kadronun geleceği.
+E fox.dp1 | 2016 | dp1, dp2 | Wade Wilson, Deadpool olur | Kanser tedavisi vaadiyle Weapon X'e düşen Wade ölümsüzlük ve bozuk bir yüz kazanır; sonra Cable'ın zaman aletini kullanır.
+@ deadpool=Doğar
+?> dw.anchor = Zaman aletiyle yaptıkları Wade'i TVA'nın gözüne sokar.
+E fox.logan | 2029 | logan_f | Logan'ın ölümü | Yaşlanmış Logan, kızı Laura'yı korurken ölür; mezarına bir X konur.
+@ wolverine_fox=Ölür; x23=Logan'ın fedakârlığıyla kurtulur; xavier_fox=Ölür
+< fox.dofp = Yeni zaman çizgisinin geleceği.
+E fox.phoenix | 1992 | xdp | Dark Phoenix | Jean, uzayda kozmik bir gücü emer ve kontrolünü kaybeder.
+@ jean_fox=Uzayda kozmik gücü emip Phoenix'e dönüşür
+< fox.dofp = Yeni zaman çizgisi.
+
+# --- Fox Fantastic Four, Daredevil, Blade ---
+P ff05_p | Fantastic Four | film | 2005 | ff05 | Fox
+P ff07_p | Fantastic Four: Rise of the Silver Surfer | film | 2007 | ff05 | Fox
+P dd03_p | Daredevil | film | 2003 | dd03 | Fox
+P elektra_p | Elektra | film | 2005 | dd03 | Fox
+P blade_p | Blade üçlemesi | film | 1998 | blade98 | New Line
+E ff05.origin | 2005 | ff05_p, ff07_p | Fox'un Fantastic Four'u | Kozmik fırtına dört astronotu dönüştürür; ikinci filmde Gümüş Sörfçü ve Galactus gelir.
+@ johnny_05=Kozmik fırtınayla İnsan Meşale olur
+& fantastic4
+> dw.void = Fox'un Johnny Storm'u budanıp Boşluk'a düşmüştür.
+E dd03.elektra | 2003 | dd03_p, elektra_p | Elektra ölür ve döner | Bullseye'ın öldürdüğü Elektra, ikinci filmde diriltilmiş bir suikastçı olarak döner.
+@ elektra=Bullseye tarafından öldürülür, sonra diriltilmiş suikastçı olarak döner
+> dw.void = Garner'ın Elektra'sı Boşluk'ta yaşamaktadır.
+E blade98.hunter | 1998 | blade_p | Vampir avcısı Blade | Yarı insan yarı vampir Blade, vampir ırkına karşı savaşır.
+@ blade_snipes=Yarı vampir olarak vampir ırkına karşı savaşır
+
+> dw.void = Snipes'ın Blade'i Boşluk'ta yaşamaktadır.
+# --- Sony: Raimi, Webb, SSU ---
+P sm1 | Spider-Man | film | 2002 | raimi | Sony
+P sm2 | Spider-Man 2 | film | 2004 | raimi | Sony
+P sm3 | Spider-Man 3 | film | 2007 | raimi | Sony
+P asm1 | The Amazing Spider-Man | film | 2012 | webb | Sony
+P asm2 | The Amazing Spider-Man 2 | film | 2014 | webb | Sony
+P ven1 | Venom | film | 2018 | ssu | Sony
+P ven2 | Venom: Let There Be Carnage | film | 2021 | ssu | Sony
+P morb | Morbius | film | 2022 | ssu | Sony
+P mweb | Madame Web | film | 2024 | ssu | Sony
+P ven3 | Venom: The Last Dance | film | 2024 | ssu | Sony
+P kraven | Kraven the Hunter | film | 2024 | ssu | Sony
+P itsv | Spider-Man: Into the Spider-Verse | film | 2018 | animverse | Sony Animasyon
+P atsv | Spider-Man: Across the Spider-Verse | film | 2023 | animverse | Sony Animasyon
+
+E raimi.goblin | 2002 | sm1 | Norman Osborn, Goblin olur | Raimi evreninde Norman Osborn deneysel serumla Goblin olur; Peter'la savaşı onu kendi planörüyle öldürür.
+@ goblin=Ölür; peter_raimi=Örümcek ısırığıyla Spider-Man olur ve Goblin'le savaşır
+> nwh.villains = Goblin, ölümünden hemen önceki andan ana çizgiye çekilir.
+E raimi.ock | 2004 | sm2 | Doc Ock'ın sonu | Otto, füzyon reaktörünü nehre batırırken ölür. No Way Home, onu bu andan hemen önce çeker.
+@ ock=Ölür; peter_raimi=Doc Ock'ı reaktörü kapatması için ikna eder
+?> nwh.villains = Kötü adamlar ölümlerinden hemen önce çekilir.
+E raimi.sandman | 2007 | sm3 | Sandman ve siyah kostüm | Peter siyah ortakyaşar kostümle kararır; Sandman'le barışır.
+@ peter_raimi=Siyah ortakyaşar kostümle kararır, sonra ondan kurtulur; sandman=Peter'la savaşır, sonunda onunla barışır
+& symbiote
+?> nwh.villains = Sandman de Strange'in büyüsüyle ana çizgiye çekilir.
+E webb.gwen | 2014 | asm2 | Gwen Stacy'nin ölümü | Electro ve Goblin'le savaşta Peter, Gwen'i düşerken yakalayamaz.
+@ gwen=Ölür; peter_webb=Gwen'i düşerken yakalayamayıp onu kaybeder; electro=Ölür; lizard=Peter'ın ilk filmdeki düşmanı olarak geçmişte kalır
+?> nwh.three_peters = Yıllar sonra MJ'yi yakalaması bu yaraya cevaptır.
+> nwh.villains = Electro, Webb evrenindeki ölümünden hemen önce çekilir.
+E ven2.credit | 2021 | ven2 | Eddie başka bir evrene çekilir | Sahne sonunda Eddie ve Venom bir otel odasından Strange'in büyüsüyle başka bir evrene çekilir.
+@ eddie=Bir otel odasından Strange'in büyüsüyle başka bir evrene çekilir
+& symbiote
+?< nwh.spell = Strange'in bozulan büyüsü.
+> nwh.venom = Eddie ana çizgiye düşer.
+E morb.vulture | 2024 | morb | Vulture SSU'ya düşer | Strange'in büyüsü Adrian Toomes'u Sony'nin evrenine atar; Morbius'la tanışır.
+@ vulture=Strange'in büyüsüyle Sony'nin evrenine atılır; morbius=Yeni evrende Vulture'la tanışır
+< nwh.forget = Büyü Spider-Man'i bilenleri yerinden oynatır.
+E ven3.end | 2024 | ven3 | Venom'un sonu | Ana çizgiden kendi evrenine dönen Eddie, Knull'ün avcılarına karşı Venom'u kaybeder.
+@ eddie=Knull'ün avcılarına karşı Venom'u kaybeder
+& symbiote
+< nwh.venom = Eddie evrenine geri gönderilmiştir.
+E itsv.miles | 2018 | itsv | Miles Morales, Spider-Man olur | Kingpin'in çarpıştırıcısı evrenleri açınca Miles farklı Örümcek-İnsanlarla tanışır.
+@ miles=Örümcek ısırığıyla Spider-Man olur; gwen_sv=Başka bir evrenden gelip Miles'a yol gösterir
+E atsv.society | 2023 | atsv | Örümcek Topluluğu ve kanon olaylar | Miles, Miguel O'Hara'nın Örümcek Topluluğu'nun "kanon olaylar" kuralına karşı çıkar; Spot ve Earth-42 ile kapanır.
+@ miles=Örümcek Topluluğu'nun "kanon olay" kuralına karşı çıkar; miguel=Kanon olayları korumak için Miles'ı durdurmaya çalışır; gwen_sv=Miles'ı Örümcek Topluluğu'na götürür; spot=Evrenler arasında delik açarak güçlenir
+< itsv.miles = Miles'ın kökeni.
+?< nwh.spell = Topluluk, başka evrenlerdeki büyü kaynaklı kırılmalardan söz eder.

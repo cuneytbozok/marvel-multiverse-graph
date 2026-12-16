@@ -1,0 +1,292 @@
+# FAZ 3 (2016-2019)
+P cw | Captain America: Civil War | film | 2016 | mcu | Faz 3
+P ds | Doctor Strange | film | 2016 | mcu | Faz 3
+P gotg2 | Guardians of the Galaxy Vol. 2 | film | 2017 | mcu | Faz 3
+P homecoming | Spider-Man: Homecoming | film | 2017 | mcu | Faz 3
+P rag | Thor: Ragnarok | film | 2017 | mcu | Faz 3
+P bp | Black Panther | film | 2018 | mcu | Faz 3
+P iw | Avengers: Infinity War | film | 2018 | mcu | Faz 3
+P aw | Ant-Man and the Wasp | film | 2018 | mcu | Faz 3
+P cm | Captain Marvel | film | 2019 | mcu | Faz 3
+P eg | Avengers: Endgame | film | 2019 | mcu | Faz 3
+P ffh | Spider-Man: Far From Home | film | 2019 | mcu | Faz 3
+
+# --- Captain Marvel (1995) ---
+E cm.pegasus | 1989 | cm | PEGASUS motoru patlar | Mar-Vell, Tesseract'la ışık hızı motoru yapar. Kree saldırısında Carol motoru vurur ve enerjisini emer; Kree onu hafızasız alıp asker yapar.
+@ carol=Gücünü kazanır, hafızasını kaybeder; lawson=Öldürülür; yon_rogg=Patlamadan sonra hafızasız Carol'ı Hala'ya götürür
+& space, kree
+< cafa.valkyrie = Howard'ın bulduğu Tesseract PEGASUS projesine geçer.
+E cm.earth | 1995 | cm | Carol Dünya'ya düşer | Skrull'larla çatışan Vers, Dünya'ya düşer; genç Fury ile tanışır ve geçmişinin izini sürer.
+@ carol=Kree askeri Vers olarak Dünya'da geçmişinin izini sürer; fury=Genç bir S.H.I.E.L.D. ajanı olarak Carol'a eşlik eder; talos=Kree'den kaçan Skrull lider; maria_r=Carol'ı tanıyıp ona gerçek geçmişini anlatır; goose=Fury'nin edindiği kedi görünümlü Flerken olarak ekibe katılır
+& kree, skrull, shield
+< cm.pegasus = Kree'nin sakladığı geçmiş.
+E cm.truth | 1995 | cm | Kree yalanı çöker | Carol, Skrull'ların mülteci olduğunu ve Kree'nin onu kullandığını öğrenir; Yüce Zekâ'nın engelini kırar.
+@ carol=Yüce Zekâ'nın engelini kırıp tam gücüne ulaşır; yon_rogg=Carol'a yenilip Hala'ya geri gönderilir; talos=Lawson'ın gizli üssünde saklanan ailesine kavuşur
+& kree, skrull
+< cm.earth = Lawson'ın laboratuvarında gerçek ortaya çıkar.
+E cm.pager | 1995 | cm | Fury'nin çağrı cihazı ve Avengers adı | Carol Skrull'lara yurt bulmak için ayrılır; Fury'ye bir çağrı cihazı bırakır. Fury girişimini Carol'ın "Avenger" çağrı adıyla adlandırır; Goose, Tesseract'ı Fury'nin masasına öksürür.
+@ carol=Skrull'lara yurt bulmak için Dünya'dan ayrılır; fury=Gözünü Goose'a kaptırır, girişimi adlandırır; goose=Yuttuğu Tesseract'ı Fury'nin masasına öksürür
+& space, avengers
+< cm.truth = Savaşın ardından Carol uzaya gider.
+E cm.skrull_promise | 1995 | cm | Skrull'lara yurt sözü | Carol, Skrull'lara yeni bir yurt bulma sözü verir; söz yıllarca tutulamayacaktır.
+@ carol=Skrull'lara yeni bir yurt bulma sözü verir; talos=Carol'ın sözüne güvenip halkıyla yola çıkar
+& skrull
+< cm.truth = Skrull'ların mülteci oluşu.
+
+# --- Civil War ---
+E cw.lagos | 2016 | cw | Lagos olayı | Crossbones kendini patlatınca Wanda patlamayı yukarı saptırır; bir binaya çarpar, Wakandalı görevliler ölür.
+@ wanda=Crossbones'un patlamasını yukarı saptırır ama bir binaya çarptırır; steve=Lagos'taki Crossbones operasyonunu yönetir; natasha=Crossbones'un peşindeki ekipte yer alır; sam=Lagos operasyonunda havadan destek verir
+E cw.accords | 2016 | cw | Sokovia Anlaşmaları | 117 ülke Avengers'ı BM denetimine bağlar. Tony imzalar; Steve reddeder.
+@ tony=Sokovia'da oğlunu kaybeden bir annenin suçlamasıyla Anlaşmaları imzalar; steve=Kendi vicdanını bir komiteye bırakmamak için imzalamayı reddeder; ross=Avengers'a BM denetimini getiren Anlaşmaları sunar; natasha=Anlaşmaları imzalar ama iki taraf arasında kalır; vision=Anlaşmaları mantık gereği destekler; wanda=Lagos sonrası Avengers tesisinde fiilen kapatılır
+& avengers
+< cw.lagos = Lagos son damla olur.
+< aou.battle = Sokovia'daki sivil kayıplar gerekçe olur.
+E cw.vienna | 2016 | cw | Viyana saldırısı | BM toplantısında bomba patlar, T'Chaka ölür. Zemo saldırıyı Bucky'nin üstüne yıkar.
+@ zemo=Viyana'daki BM toplantısını bombalayıp suçu Bucky'ye yıkar; tchaka=Ölür; tchalla=Babasının katili sandığı Bucky'nin peşine düşer; bucky=Zemo'nun tuzağıyla Viyana saldırısının faili sanılır
+< cw.accords = İmza toplantısı hedef olur.
+< aou.battle = Ailesini Sokovia'da kaybeden Zemo intikam arar.
+E cw.leipzig | 2016 | cw | Leipzig havaalanı çatışması | İki taraf havaalanında savaşır. Tony'nin getirdiği Peter Parker ilk kez sahneye çıkar; Rhodey ağır yaralanır.
+@ tony=Anlaşmalardan yana olan ekibi Leipzig'de yönetir; steve=Bucky'yi Sibirya'ya götürmek için havaalanında karşı tarafı yönetir; peter=İlk büyük görevine çıkar; scott=Steve'in tarafında ilk kez dev boyuta büyür; rhodey=Vision'ın yanlış atışıyla düşüp felç olur; vision=Sam'i hedeflerken yanlışlıkla Rhodey'yi vurur; wanda=Steve'in tarafına geçip tesisten kaçar; clint=Emeklilikten dönüp Steve'in tarafında savaşır; sam=Steve'in tarafında savaşır; natasha=Steve'in kaçmasına izin verir; tchalla=Bucky'yi yakalamak için Tony'nin tarafında savaşır; bucky=Steve'le birlikte Quinjet'e ulaşıp Sibirya'ya kaçar
+& avengers
+< cw.vienna = Bucky'yi korumak Steve'i yasa dışına iter.
+E cw.siberia | 2016 | cw | Sibirya: Starkların ölümü ortaya çıkar | Zemo, Bucky'nin 1991'de Howard ve Maria Stark'ı öldürdüğü kaydı Tony'ye izletir. Tony, Steve ve Bucky'yle dövüşür; Steve kalkanı bırakır.
+@ tony=Anne babasının katilini öğrenir; steve=Tony'yle dövüştükten sonra kalkanını yerde bırakıp gider; bucky=Tony'yle dövüşte metal kolunu kaybeder; zemo=Planı tamamlanınca intihara kalkışır, T'Challa'ya yakalanır; tchalla=Gerçek katilin Zemo olduğunu anlayıp onu teslim eder
+& cap_shield
+< cw.leipzig = Steve ve Bucky Sibirya'ya ulaşır.
+E cw.split | 2016 | cw | Avengers dağılır | Steve, Raft'taki arkadaşlarını kurtarır; ekip ikiye bölünmüş, birbirine küsmüş hâlde kalır. Bucky Wakanda'ya sığınır.
+@ steve=Raft'taki arkadaşlarını kurtarıp kaçak olarak yaşamaya başlar; tony=Steve'in yolladığı özür mektubunu ve telefonu alır; bucky=Zihnindeki HYDRA kodu çözülene kadar Wakanda'da dondurulur; tchalla=Bucky'ye Wakanda'da sığınak verir
+& wakanda, avengers
+< cw.siberia = Kırılma kalıcı olur.
+
+# --- Doctor Strange ---
+E ds.accident | 2016 | ds | Strange'in kazası | Ünlü cerrah Stephen Strange ellerini bir trafik kazasında kaybeder; çare ararken Kamar-Taj'a ulaşır.
+@ strange=Bir trafik kazasında ellerinin sinirlerini kaybeder
+E ds.training | 2016 | ds | Kamar-Taj eğitimi | Ancient One, Strange'i eğitir; Strange, Agamotto'nun Gözü'nü kullanmayı öğrenir.
+@ strange=Ancient One'dan mistik sanatları ve Agamotto'nun Gözü'nü öğrenir; ancient_one=Strange'i öğrencisi olarak kabul edip eğitir; mordo=Strange'e ilk dersleri veren usta olur; wong=Kamar-Taj kütüphanesinin bekçisi olarak Strange'e kitapları verir
+& kamar_taj, time
+< ds.accident = Çaresizlik onu Kamar-Taj'a götürür.
+E ds.dormammu | 2016 | ds | Dormammu ile pazarlık | Kaecilius, Ancient One'ı öldürür. Strange, Zaman Taşı'yla Dormammu'yu sonsuz döngüye hapseder ve onu vazgeçirir. Mordo tarikatı terk eder.
+@ strange=Zaman Taşı'yla Dormammu'yu sonsuz bir zaman döngüsüne hapseder; ancient_one=Ölür; kaecilius=Dormammu tarafından Karanlık Boyut'a çekilir; dormammu=Döngüden kurtulmak için Dünya'dan vazgeçer; mordo=Kurallardan nefret edip ayrılır
+& time, dark_dimension, kamar_taj
+< ds.training = Strange taşı kullanmayı öğrenmiştir.
+E ds.guardian | 2016 | ds | Strange taşın koruyucusu olur | Strange, Sanctum'un koruyucusu ve Zaman Taşı'nın bekçisi olur; Thor'a Odin'i bulmada yardım eder.
+@ strange=New York Sanctum'unun ve Zaman Taşı'nın bekçisi olur; thor=Loki'yle birlikte Odin'i arar
+& time
+< ds.dormammu = Ancient One'ın ölümüyle sorumluluk ona geçer.
+
+# --- GotG Vol. 2 ---
+E gotg2.ego | 2014 | gotg2 | Quill babası Ego ile tanışır | Egemenlerden kaçan ekip, Quill'in babası Ego'yla tanışır. Ego, evrene kendi tohumlarını ekmek ister; Quill'in annesini öldürdüğü ortaya çıkar.
+@ quill=Babasının Celestial Ego olduğunu öğrenir; ego=Evreni kendi tohumlarıyla kaplama planını açıklar; mantis=Ego'nun karanlık niyetini ekibe sezdirir; gamora=Ego'nun gezegeninden kuşkulanıp mezarlığı bulur; nebula=Gamora'yla dövüşüp kardeşliklerini yeniden kurmaya başlar
+& ego_planet
+< gotg1.abduct = Ego, Quill'i yıllardır aramaktadır.
+E gotg2.yondu | 2014 | gotg2 | Yondu'nun ölümü | Quill, Ego'yu yok eder. Yondu, Quill'i kurtarırken ölür; Ravager'lar onu uğurlar.
+@ yondu=Ölür; quill=Babası Ego'yu Sonsuzluk Taşı'na benzer gücüyle yok eder; ego=Ölür; rocket=Ego'nun çekirdeğine bomba yerleştirir; groot=Bombayı Ego'nun çekirdeğine götürür
+& ravagers
+< gotg2.ego = Ego'nun planı açığa çıkınca savaş başlar.
+?> gotgxmas.kevin = Yondu'nun yokluğu Quill'in Noel hüznünün ve Kraglin'in anlattığı hikâyenin kaynağıdır.
+E gotg2.adam | 2014 | gotg2 | Adam Warlock'un doğuşu | Egemenler'in Ayesha'sı, Guardians'ı yok etmek için Adam'ı yaratır.
+@ adam_warlock=Egemenlerin kuluçka kozasında Guardians'ı yok etmek için doğar
+< gotg2.ego = Egemenlerin intikamı.
+
+# --- Homecoming ---
+E homecoming.vulture | 2012 | homecoming | Toomes hurdacılıktan silaha | New York temizliğinden atılan Adrian Toomes, uzaylı hurdasını çalarak silah üretmeye başlar.
+@ vulture=New York temizliğinden atılınca uzaylı hurdasından silah satmaya başlar
+& damage_control, nyc
+< av1.nyc = Savaş artıkları ve Hasar Kontrol'ün kuruluşu.
+E homecoming.ferry | 2016 | homecoming | Feribot olayı | Peter, Vulture'ın alışverişini durdurmaya çalışırken feribotu ikiye böler; Tony kıyafetini geri alır.
+@ peter=Vulture'ın alışverişini durdururken feribotu ikiye böler; tony=Feribot olayından sonra Peter'ın kıyafetini geri alır; vulture=Feribotta silah alışverişi yaparken Peter'a yakalanır
+< cw.leipzig = Leipzig'den dönen Peter kendini kanıtlamak ister.
+< homecoming.vulture = Vulture'ın silah ticareti.
+E homecoming.final | 2016 | homecoming | Peter, Vulture'ı durdurur | Peter eski kıyafetiyle Vulture'ın uçak soygununu durdurur, Toomes'un hayatını kurtarır ve Avengers'a katılma teklifini reddeder.
+@ peter=Eski kıyafetiyle Vulture'ın uçak soygununu tek başına durdurur; vulture=Tutuklanır ama Spider-Man'in kimliğini hapiste saklar; tony=Peter'a Avengers'a katılmayı ve yeni bir zırh teklif eder, Peter reddeder; may=Peter'ı kostümüyle görüp onun Spider-Man olduğunu öğrenir
+< homecoming.ferry = Kıyafeti alınan Peter kendi başına kahraman olmayı öğrenir.
+
+?> iw.sanctum = Kendini kanıtlayan Peter, Thanos saldırısında Tony'nin yanına koşar.
+# --- Thor: Ragnarok ---
+E rag.odin | 2017 | rag | Odin'in ölümü ve Hela | Loki'yi Asgard'da Odin kılığında yakalayan Thor, gerçek Odin'i Norveç'te bulur. Odin ölür ve hapsettiği Hela serbest kalır; Mjölnir'i parçalar.
+@ odin=Ölür; hela=Odin ölünce serbest kalıp Mjölnir'i parçalar; thor=Mjölnir'i Hela'ya kaybeder; loki=Thor'la birlikte babalarının ölümüne tanık olur; strange=Odin'in Norveç'te olduğunu kardeşlere gösterir
+& mjolnir, asgard
+< tdw.loki_death = Odin kılığındaki Loki gerçek Odin'i Dünya'ya bırakmıştır.
+< ds.guardian = Strange, Odin'in yerini bulur.
+E rag.sakaar | 2017 | rag | Sakaar'da gladyatör Thor | Thor Sakaar'a düşer; Grandmaster'ın arenasında yıllardır savaşan Hulk'la karşılaşır. Valkyrie, Hulk ve Loki ile kaçar.
+@ thor=Sakaar'da gladyatör olarak esir düşer; bruce=Yıllardır Hulk olarak kalmıştır; valkyrie=Thor'u Grandmaster'a satar, sonra ekibe katılır; grandmaster=Thor'u Hulk'la arenada dövüştürür; korg=Gladyatör hücresinde Thor'la dost olur; loki=Grandmaster'ın sarayına yerleşmiştir, sonunda kaçışa katılır
+& sakaar
+< rag.odin = Bifrost'taki çatışmada Thor uzaya savrulur.
+?< aou.battle = Sokovia'dan sonra Quinjet'le kaybolan Hulk Sakaar'a varmıştır.
+E rag.ragnarok | 2017 | rag | Ragnarok: Asgard yok olur | Thor, Hela'yı yenmek için Surtur'u uyandırır ve Asgard'ı yok ettirir. Loki kasadaki Tesseract'ı gizlice alır; halk Statesman'le Dünya'ya yola çıkar.
+@ thor=Asgard'ı feda eder, kral olur; hela=Surtur'la birlikte yok olur; surtur=Thor'un uyandırmasıyla Asgard'ı yakıp yok eder; loki=Surtur'u uyandırırken kasadaki Tesseract'ı gizlice alır; heimdall=Asgard halkını Hela'dan saklayıp gemiye taşır; valkyrie=Hela'nın ordusuna karşı Thor'un yanında savaşır; bruce=Hulk olarak Fenris kurdunu durdurur
+& asgard, space
+< rag.sakaar = Thor müttefikleriyle döner.
+< av1.after = Tesseract Odin'in kasasındadır.
+< aou.water = Thor taşları araştırmak için Dünya'dan ayrılmıştı.
+E rag.sanctuary | 2017 | rag | Sanctuary II belirir | Asgard gemisinin önüne Thanos'un dev gemisi çıkar.
+@ thor=Kral olarak halkını Dünya'ya götürürken Thanos'un gemisiyle karşılaşır; loki=Gemide gizlice Tesseract'ı taşımaktadır
+< rag.ragnarok = Gemide Tesseract vardır.
+
+# --- Black Panther ---
+E bp.njobu | 1992 | bp | N'Jobu'nun ölümü | Kral T'Chaka, vibranyum kaçıran kardeşi N'Jobu'yu Oakland'da öldürür ve küçük oğlunu geride bırakır.
+@ tchaka=Vibranyum kaçıran kardeşi N'Jobu'yu Oakland'da öldürür; killmonger=Babası öldürülür ve Amerika'da geride bırakılır
+& wakanda, vibranium
+E bp.coronation | 2016 | bp | T'Challa kral olur | Babasının ölümünden sonra T'Challa geleneksel düelloyu kazanıp tahta çıkar.
+@ tchalla=Geleneksel düelloyu kazanıp tahta çıkar; mbaku=Jabari adına tahta meydan okur, yenilir; ramonda=Oğlunun taç giyme törenine tanıklık eder; shuri=Kardeşinin taç giymesinde yanında durur; okoye=Dora Milaje'nin başında tahtın düzenini korur; nakia=T'Challa'nın çağrısıyla görevinden törene döner
+& wakanda
+< cw.vienna = T'Chaka'nın ölümü tahtı boşaltır.
+> bp.killmonger = Düelloyla taç giyme geleneği Killmonger'a tahta meydan okuma hakkı verir.
+E bp.killmonger | 2016 | bp | Killmonger tahtı alır | Killmonger, Klaue'nin cesediyle Wakanda'ya gelir, T'Challa'yı düelloda şelaleden atar ve kalp biçimli bitkileri yaktırır.
+@ killmonger=Düelloyu kazanıp Wakanda'nın tahtına geçer; tchalla=Killmonger'a yenilip şelaleden düşer, ölü sanılır; mbaku=Baygın T'Challa'yı karların arasında saklayıp hayata döndürür
+& wakanda
+< bp.njobu = Babasının intikamı ve dünyayı silahlandırma planı.
+E bp.open | 2016 | bp | Wakanda dünyaya açılır | T'Challa Killmonger'ı yener; Wakanda'nın sırrını BM'de açıklar ve Oakland'da merkez kurar.
+@ tchalla=Wakanda'nın sırrını BM'de açıklayıp ülkesini dünyaya açar; killmonger=Esir yaşamak yerine ölmeyi seçer; shuri=Oakland'daki ilk Wakanda merkezinin başına geçer; bucky=Shuri'nin tedavisiyle HYDRA kodundan kurtarılır
+& wakanda, vibranium
+< bp.killmonger = Killmonger'ın eleştirisi T'Challa'yı değiştirir.
+< cw.split = Bucky'ye Wakanda'da yer verilmiştir.
+
+# --- Infinity War ---
+E iw.xandar | 2018 | iw | Thanos Xandar'ı yok eder | Thanos Güç Taşı için Xandar'ı yerle bir eder. Olay ekranda gösterilmez, anlatılır.
+@ thanos=Xandar'ı yok edip Güç Taşı'nı Nova Kolordusu'ndan alır
+& power, xandar
+< gotg1.xandar = Taş Nova Kolordusu'ndadır.
+< aou.thanos_gauntlet = Thanos taşları toplamaya başlamıştır.
+E iw.statesman | 2018 | iw | Statesman katliamı | Thanos mülteci gemisini basar. Hulk yenilir; Heimdall, Banner'ı Bifrost'la Dünya'ya yollayıp ölür; Loki taşı verir, ardından öldürülür.
+@ thanos=Loki'nin teslim ettiği Uzay Taşı'nı alır; loki=Ölür; heimdall=Ölür; bruce=Heimdall'ın Bifrost'uyla Dünya'ya gönderilir; thor=Kardeşinin ölümünden sonra enkazda yalnız kalır
+& space
+< rag.sanctuary = Thanos'un gemisi Asgardlıları yakalar.
+< iw.xandar = Güç Taşı'yla donanmıştır.
+E iw.sanctum | 2018 | iw | New York'ta Zaman Taşı'na saldırı | Banner Sanctum'a düşüp uyarır. Ebony Maw, Strange'i kaçırır; Tony ve Peter gemiye sızar.
+@ bruce=Sanctum'a düşüp Strange'e Thanos'un geldiğini haber verir; strange=Ebony Maw tarafından kaçırılır ama taşı vermez; tony=Strange'i kurtarmak için Maw'ın gemisine sızar; peter=Maw'ın gemisine tutunup Tony'yle birlikte uzaya gider; wong=Saldırı sırasında Sanctum'u korumak için geride kalır
+& time, nyc
+< iw.statesman = Heimdall'ın gönderdiği Banner.
+< ds.guardian = Taş Strange'dedir.
+?< cw.split = Tony, Steve'e ulaşmakta tereddüt eder.
+E iw.thor_guardians | 2018 | iw | Thor, Guardians'a rastlar | Guardians enkazdan Thor'u kurtarır. Thor ve Rocket balta için Nidavellir'e gider; ötekiler Knowhere'e yönelir.
+@ thor=Thanos'u öldürecek bir silah için Nidavellir planını kurar; rocket=Thor'la birlikte Nidavellir'e gider; groot=Rocket'la birlikte Thor'a eşlik eder; quill=Ekibin geri kalanıyla Knowhere'e gider; gamora=Knowhere'e Thanos'u durdurmak için gider; drax=Knowhere'e Thanos'tan intikam almak için gider; mantis=Uzayda sürüklenen Thor'u uyandırır
+< iw.statesman = Thor uzayda sürüklenmektedir.
+E iw.knowhere | 2018 | iw | Knowhere: Gerçeklik Taşı ve Gamora | Thanos Gerçeklik Taşı'nı Koleksiyoncu'dan almıştır. Quill, Gamora'yı öldürme sözünü tutamaz; Thanos onu kaçırır.
+@ thanos=Taşı alır, Gamora'yı kaçırır; gamora=Vormir'in sırrını saklamaya çalışır; quill=Tetiği çeker ama taş mermileri baloncuğa çevirir
+& reality, knowhere
+< tdw.collector = Aether Koleksiyoncu'dadır.
+?< iw.statesman = Uzay Taşı Thanos'a anında yolculuk imkânı verir.
+< iw.thor_guardians = Guardians Knowhere'e gider.
+E iw.nebula | 2018 | iw | Gamora Vormir'i açıklar | Thanos'un gemisinde işkence gören Nebula'yı kurtarmak için Gamora, Ruh Taşı'nın Vormir'de olduğunu söyler. Nebula kaçıp Guardians'ı Titan'a yönlendirir.
+@ gamora=Kız kardeşini kurtarmak için Ruh Taşı'nın Vormir'de olduğunu söyler; nebula=İşkence gördüğü gemiden kaçıp Guardians'ı Titan'a çağırır; thanos=Nebula'ya işkence ederek Gamora'yı konuşturur
+< iw.knowhere = Gamora Thanos'un elindedir.
+E iw.vormir | 2018 | iw | Vormir: Gamora feda edilir | Bekçi Kızıl Kafatası bedeli anlatır; Thanos Gamora'yı uçurumdan atıp Ruh Taşı'nı alır.
+@ thanos=Ruh Taşı karşılığında Gamora'yı uçurumdan atar; gamora=Ölür; redskull=Ruh Taşı'nın sevilen bir can karşılığında alındığını açıklar
+& soul, vormir
+< iw.nebula = Vormir'in yeri öğrenilir.
+< cafa.valkyrie = Schmidt Vormir'in bekçisidir.
+E iw.stormbreaker | 2018 | iw | Stormbreaker dövülür | Thor, Nidavellir'de ölmüş bir yıldızın enerjisine kendini siper ederek baltayı dövdürür; Groot sapı verir.
+@ thor=Ölmüş yıldızın enerjisine siper olup Stormbreaker'ı dövdürür; rocket=Nidavellir'de Thor'a eşlik eder; groot=Kendi kolundan baltaya sap yapar
+& stormbreaker
+< iw.thor_guardians = Plan Nidavellir'e götürür.
+E iw.titan | 2018 | iw | Titan Muharebesi | Strange 14.000.605 geleceğe bakar, yalnızca birinde kazanıldığını görür. Quill, Gamora'nın ölümünü öğrenince planı bozar; Strange, Tony'nin canı için Zaman Taşı'nı verir.
+@ strange=Tek geleceği görür, taşı verir; tony=Thanos'la dövüşte ağır yaralanır, Strange sayesinde ölmez; quill=Gamora'nın öldüğünü öğrenince Thanos'a vurup planı bozar; nebula=Titan'da Thanos'un Gamora'yı Vormir'e götürdüğünü söyler; mantis=Thanos'un zihnini uyuşturup eldiveni çıkarmaya yardım eder; drax=Eldiveni çıkarmak için Thanos'un kolunu tutar; peter=Eldiveni çekip almaya en çok yaklaşan kişi olur; thanos=Strange'den Zaman Taşı'nı alır
+& time, titan
+< iw.sanctum = Maw'ın gemisi Tony ve Strange'i taşır.
+< iw.nebula = Nebula Guardians'ı Titan'a yollar.
+< iw.vormir = Gamora'nın ölümü Quill'in öfkesine dönüşür.
+E iw.wakanda | 2018 | iw | Wakanda Muharebesi ve Vision'ın ölümü | Wanda, Vision'ın taşını yok eder; Thanos Zaman Taşı'yla anı geri sarıp taşı söker. Thor göğsüne vurur, kafaya değil.
+@ wanda=Vision'ın isteğiyle Zihin Taşı'nı kendi eliyle yok eder; vision=Ölür; thanos=Zamanı geri sarıp Zihin Taşı'nı alır ve altı taşı tamamlar; thor=Stormbreaker'ı Thanos'un göğsüne saplar, kafasını hedeflemez; steve=Wakanda savunmasını yönetir, Thanos'u bir an durdurur; natasha=Steve'in ekibiyle Wakanda'yı savunur; sam=Havadan Wakanda savunmasına destek verir; bucky=Yeni koluyla Wakanda'da Thanos'un ordusuna karşı savaşır; tchalla=Wakanda ordusunu Thanos'a karşı savaşa sokar; okoye=Dora Milaje'yle sahada savaşır; shuri=Vision'ın alnındaki taşı güvenle çıkarmaya çalışır; bruce=Hulk dışarı çıkmayınca Hulkbuster zırhıyla savaşır; rhodey=War Machine olarak Wakanda'yı savunur
+& wakanda, mind
+< aou.vision = Zihin Taşı Vision'dadır.
+< iw.titan = Zaman Taşı Thanos'a geçmiştir.
+< iw.stormbreaker = Thor baltayla gelir.
+?< cw.split = Steve'in ekibi Wakanda'ya sığınır.
+E iw.snap | 2018 | iw | Şıklatma | Thanos parmağını şıklatır; evrendeki canlıların yarısı toza döner.
+@ thanos=Parmağını şıklatıp evrenin yarısını siler, ardından Bahçe'ye çekilir; bucky=Toza döner; tchalla=Toza döner; wanda=Toza döner; sam=Toza döner; strange=Toza döner; peter=Toza döner; quill=Toza döner; groot=Toza döner; drax=Titan'da toza döner; mantis=Titan'da toza döner; fury=Toza döner; hill=Toza döner
+& gauntlet
+< iw.wakanda = Altı taş tamam ve Thanos ayakta.
+E iw.pager | 2018 | iw | Fury'nin çağrısı | Fury, toza dönmeden önce 1995'teki çağrı cihazını çalıştırır.
+@ fury=Toza dönmeden önce Carol'ın bıraktığı çağrı cihazını çalıştırır; carol=Uzayda Fury'nin sinyalini alıp Dünya'ya yönelir
+< iw.snap = Yok oluş başlarken.
+< cm.pager = Cihaz 23 yıldır Fury'dedir.
+
+# --- Ant-Man and the Wasp ---
+E aw.janet | 2018 | aw | Janet kuantumdan kurtarılır | Ev hapsindeki Scott'ın rüyası ipucu olur; Hank ve Hope, Ghost'un engellerine rağmen Janet'i Kuantum Alemi'nden geri getirir.
+@ janet=30 yıl sonra döner; hank=Karısı Janet'i 30 yıl sonra Kuantum Alemi'nden çıkarır; hope=Annesini kuantumdan kurtarmak için babasıyla çalışır; scott=Ev hapsinde bağlantı kurar; ghost=Hastalığını iyileştirmek için Janet'in kuantum enerjisini ister
+& quantum, pym
+< antman.yellowjacket = Scott'ın kuantumdan dönüşü bir yol olduğunu gösterir.
+< cw.leipzig = Scott, Leipzig yüzünden ev hapsindedir.
+E aw.trapped | 2018 | aw | Scott kuantumda mahsur kalır | Scott kuantumdayken Hank, Janet ve Hope toza döner; Scott içeride kalır.
+@ scott=Kuantumdayken dışarıdaki herkes kaybolunca içeride mahsur kalır; hank=Scott'ı kuantumdan çekecekken toza döner; janet=Scott'ı kuantumdan çekecekken toza döner; hope=Scott'ı kuantumdan çekecekken toza döner
+& quantum
+< iw.snap = Onu geri çekecek herkes kaybolur.
+< aw.janet = Kuantum tüneli kurulmuştur.
+
+# --- Endgame ---
+E eg.rescue | 2018 | eg | Carol, Tony ve Nebula'yı kurtarır | Benatar'da uzayda sürüklenen Tony ve Nebula'yı Carol Dünya'ya getirir.
+@ carol=Uzayda sürüklenen Benatar'ı bulup Tony ve Nebula'yı Dünya'ya getirir; tony=Oksijeni tükenmek üzereyken Carol tarafından kurtarılır; nebula=Tony'yle birlikte Benatar'da uzayda sürüklenirken kurtarılır
+< iw.pager = Çağrıya gelen Carol.
+< iw.titan = Tony ve Nebula Titan'da kalmıştır.
+E eg.garden | 2018 | eg | Bahçe: Thanos öldürülür | Avengers Thanos'u bulur; taşları kullanarak taşları yok ettiğini söyler. Thor bu kez kafaya vurur.
+@ thanos=Öldürülür; thor=Bu kez Thanos'un kafasını keser; carol=Thanos'un Bahçe'sine yapılan baskına katılır; nebula=Thanos'un Bahçe'deki yerini ekibe gösterir; steve=Bahçe baskınını yönetir; natasha=Bahçe baskınına katılır; rhodey=Bahçe baskınına katılır; bruce=Bahçe baskınında Thanos'un kolunu sabitler; rocket=Bahçe baskınına katılır
+& gauntlet
+< eg.rescue = Ekip toplanır.
+< iw.snap = Thanos işini bitirip çekilmiştir.
+E eg.five_years | 2018-2023 | eg | Beş yıllık yas | Thor Yeni Asgard'da kendini kaybeder, Clint Ronin olur, Natasha ekibi ayakta tutar, Tony Morgan'la yeni bir hayat kurar.
+@ thor=Yeni Asgard'da yasa ve içkiye gömülür; clint=Ailesini kaybettikten sonra Ronin olarak suçluları öldürür; natasha=Avengers merkezinde kalan kahramanları koordine eder; tony=Pepper'la evlenip kızı Morgan'ı büyütür; pepper=Tony'yle evlenip kızları Morgan'ı büyütür; bruce=Hulk ile Banner'ı tek bedende birleştirir
+& new_asgard
+< eg.garden = Geri dönüş umudu kalmamıştır.
+E eg.scott_back | 2023 | eg | Scott geri döner | Bir fare kuantum tünelini tetikler; Scott beş yıl sonra çıkar, onun için beş saat geçmiştir.
+@ scott=Beş yıl sonra kuantumdan çıkar, onun için beş saat geçmiştir; steve=Scott'ın zaman yolculuğu fikrine ilk inanan olur; natasha=Scott'ı Avengers merkezinde karşılar
+& quantum
+< aw.trapped = Mahsur kalan Scott.
+E eg.time_travel | 2023 | eg | Tony zaman yolculuğunu çözer | Tony hesabı çözer; ekip Zaman Soygunu'na hazırlanır.
+@ tony=Möbius şeridi hesabıyla güvenli zaman yolculuğunu çözer; bruce=Önceki başarısız zaman yolculuğu denemesini yürütür; scott=Zaman yolculuğu denemelerinde denek olur; rocket=Zaman makinesinin kurulmasına yardım eder
+< eg.scott_back = Kuantum zaman farkı fikri doğurur.
+E eg.heist | 2023 | eg | Zaman Soygunu | Ekipler 2012 New York, 2013 Asgard ve 2014 Morag/Vormir'e gider; Tony ve Steve 1970'e de uğrar.
+@ tony=2012 New York'ta Tesseract'ı almaya çalışır, sonra 1970'e gider; steve=2012'de Asa'yı alır, sonra Tony'yle 1970'e gider; bruce=Ancient One'dan Zaman Taşı'nı alır; thor=2013 Asgard'da annesi Frigga'yla son kez konuşur; rocket=2013 Asgard'da Aether'i Jane'in bedeninden çeker; natasha=2014 Vormir'e Ruh Taşı için gider; clint=2014 Vormir'e Ruh Taşı için gider; nebula=2014 Morag'a Güç Taşı için gider; rhodey=2014 Morag'da Güç Taşı'nı alır; scott=2012 New York'ta Tesseract operasyonuna katılır; ancient_one=2012'de Bruce'a Zaman Taşı'nı geri getirme sözüyle verir
+& space, mind, reality, power, time, soul, quantum
+< eg.time_travel = Yöntem hazırdır.
+< eg.garden = Taşlar şimdide yoktur.
+E eg.loki_escape | 2012 | eg | 2012 Loki Tesseract'la kaçar | Soygundaki karmaşada Tesseract yere düşer; tutuklu Loki onu kapıp kaybolur. Bu, TVA'nın yakalayacağı bir dal yaratır.
+@ loki_2012=Yere düşen Tesseract'ı kapıp ışınlanarak kaçar; tony=2012 Hulk'un çarpmasıyla Tesseract'ın çantası elinden düşer
+& space, nexus
+< eg.heist = 2012 operasyonundaki aksilik.
+E eg.natasha | 2023 | eg | Natasha'nın fedakârlığı | Vormir'de Clint ve Natasha birbirini kurtarmak için yarışır; Natasha kendini bırakır.
+@ natasha=Ölür; clint=Natasha'nın fedakârlığıyla Ruh Taşı'nı alır; redskull=Bedelin sevilen bir can olduğunu yeniden anlatır
+& soul, vormir
+< eg.heist = Ruh Taşı için Vormir'e gidilir.
+E eg.nebula_leak | 2014 | eg | Nebula'nın anıları sızar | 2023 Nebula'sının belleği 2014'teki hâline bağlanır; 2014 Thanos'u planı görür ve 2014 Nebula'yı geleceğe yollar.
+@ nebula=Siborg belleği 2014'teki eski hâliyle bağlantı kurar; thanos=2014 hâli geleceği öğrenir; gamora_2014=Nebula'nın gördüğü gelecekten sonra ona inanmaya başlar
+< eg.heist = 2014 Morag operasyonu.
+E eg.blip | 2023 | eg | Hulk şıklatır, Blip geri alınır | Banner yeni eldivenle kaybolanları geri getirir; kolu yanar. 2014 Nebula'sı Thanos'un gemisini geçirir.
+@ bruce=Yeni eldivenle şıklatıp kaybolanları geri getirir, kolu yanar; clint=Telefonu çalınca ailesinin geri döndüğünü anlar
+& gauntlet
+< eg.natasha = Ruh Taşı alınmıştır.
+< eg.heist = Altı taş toplanmıştır.
+E eg.battle | 2023 | eg | Dünya Muharebesi | 2014 Thanos'u tesisi bombalar. Steve Mjölnir'i kaldırır, geri dönen kahramanlar portallardan gelir; Strange, Tony'ye tek parmağını gösterir.
+@ thanos=2014 hâliyle Avengers tesisini bombalar; steve=Mjölnir'i kaldırıp Thanos'la tek başına dövüşür; strange=Tony'ye tek parmağını göstererek kazanılan geleceğin bu olduğunu işaret eder; carol=Thanos'un gemisini tek başına parçalar; wanda=Vision'ın intikamı için Thanos'u neredeyse yenecek kadar zorlar; tchalla=Wakanda ordusuyla portaldan gelir; peter=Eldiveni Thanos'tan kaçırmaya çalışır; thor=Mjölnir ve Stormbreaker'la Thanos'a karşı savaşır; sam=Portallardan gelen kahramanlara "solunda" diye seslenir; bucky=Wakanda ordusuyla savaşa döner; valkyrie=Asgard ordusuyla savaşa katılır; okoye=Wakanda ordusuyla savaşa katılır; gamora_2014=Thanos'a karşı Nebula'nın tarafını seçer; wong=Kamar-Taj büyücüleriyle portalları açar; pepper=Rescue zırhıyla Tony'nin yanında savaşır
+& mjolnir, gauntlet
+< eg.nebula_leak = 2014 Thanos'u geleceği bilir.
+< eg.blip = Geri dönenler savaşa katılır.
+E eg.tony_snap | 2023 | eg | Tony'nin şıklatması | Taşları kendi zırhına çeken Tony şıklatır; Thanos ve ordusu toza döner. Tony ölür.
+@ tony=Ölür; thanos=Toza döner; pepper=Ölmek üzere olan Tony'nin yanında durur; peter=Tony'nin yanına koşup ona veda eder
+< eg.battle = Tek kazanılan geleceğin anı.
+< iw.titan = Strange'in gördüğü gelecek budur.
+E eg.steve_return | 2023 | eg | Steve taşları iade eder | Steve taşları zamanlarına bırakır, geçmişte kalır ve yaşlanmış olarak döner; kalkanı Sam'e verir.
+@ steve=Taşları zamanlarına bırakıp Peggy'yle geçmişte yaşamayı seçer; sam=Yaşlı Steve'den kalkanı alır; bucky=Steve'in geçmişte kalacağını bilerek onunla vedalaşır; peggy=Steve'le birlikte bir hayat kurar
+& cap_shield
+< eg.tony_snap = Taşlar zaman çizgilerine dönmelidir.
+E eg.thor_leaves | 2023 | eg | Thor tahtı bırakır | Thor, Yeni Asgard'ı Valkyrie'ye bırakır ve Guardians ile yola çıkar.
+@ thor=Yeni Asgard'ın tahtını bırakıp Guardians ile uzaya gider; valkyrie=Thor'un yerine Yeni Asgard'ın kralı olur; quill=Thor'u Guardians'ın gemisine kabul eder
+& new_asgard
+< eg.battle = Savaştan sonra Thor yeni bir yol seçer.
+
+> lat.jane = Guardians'la gezerken aldığı imdat çağrısı Thor'u Yeni Asgard'a ve Jane'e götürür.
+# --- Far From Home ---
+E ffh.edith | 2024 | ffh | Peter E.D.I.T.H.'i Beck'e verir | Tony'nin yasını tutan Peter, Avrupa gezisinde Fury'nin yanında beliren Quentin Beck'e güvenip E.D.I.T.H.'i ona verir.
+@ peter=Tony'nin bıraktığı E.D.I.T.H.'i Beck'e devreder; mysterio=Kahraman rolü oynayıp Peter'dan E.D.I.T.H.'i alır; edith=Tony'nin Peter'a bıraktığı yapay zekâ, Beck'in eline geçer; fury=Gerçekte uzaydadır, Peter'ı yönlendiren Fury bir Skrull'dur; talos=Fury kılığında Peter'ı Beck'le tanıştırır; happy=Peter'ı Avrupa'da Beck'e karşı destekler
+< eg.tony_snap = Tony'nin ölümü Peter'ı boşlukta bırakır.
+E ffh.london | 2024 | ffh | Londra yanılsaması | Beck'in yanılsamaları ve dronları Londra'yı tehdit eder; Peter "örümcek hissiyle" yanılsamayı aşar ve Beck'i yener.
+@ peter=Örümcek hissiyle yanılsamaları aşıp Beck'i yener; mysterio=Ölür; mj=Peter'ın Spider-Man olduğunu bildiğini söyler; happy=Londra'da Peter'a yeni kıyafet yapabileceği bir jet getirir
+& nyc
+< ffh.edith = E.D.I.T.H. Beck'in elindedir.
+E ffh.reveal | 2024 | ffh | Kimlik ifşası | Beck'in kurgulanmış kaydıyla J. Jonah Jameson, Spider-Man'in Peter Parker olduğunu ve Beck'i öldürdüğünü yayınlar.
+@ jjj=Beck'in kurgulanmış kaydını yayınlayıp Peter'ın kimliğini ifşa eder; mysterio=Ölümünden sonra iftira atar; peter=Kimliği dünyaya açıklanır ve Beck'in katili sanılır
+< ffh.london = Beck'in yedek planı.
+E ffh.skrull_ship | 2024 | ffh | Fury'nin Skrull gemisi | Gerçek Fury uzaydaki bir Skrull gemisinde tatildedir; Talos ve Soren onun yerini tutmuştur.
+@ fury=Skrull'larla birlikte uzaydaki bir gemide bulunur; talos=Fury'nin Dünya'daki yerini tutmuştur
+& skrull, sword
+< cm.skrull_promise = Fury Skrull'larla çalışmaktadır.

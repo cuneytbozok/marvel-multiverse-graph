@@ -1,0 +1,144 @@
+# FAZ 6 (2025-2026) ve yaklaşan yapımlar
+P ffs | The Fantastic Four: First Steps | film | 2025 | u828 | Faz 6
+P eow | Eyes of Wakanda | dizi | 2025 | mcu | Faz 6
+P mz | Marvel Zombies | dizi | 2025 | zombie | Faz 6
+P wm | Wonder Man | dizi | 2026 | mcu | Faz 6
+P ddba2 | Daredevil: Born Again (2. sezon) | dizi | 2026 | mcu | Faz 6
+P olk | The Punisher: One Last Kill | özel | 2026 | mcu | Faz 6
+P x97s2 | X-Men '97 (2. sezon) | dizi | 2026 | x97 | Animasyon
+P bnd | Spider-Man: Brand New Day | film | 2026 | mcu | Faz 6
+P vq | VisionQuest | dizi | 2026 | mcu | Faz 6
+P doomsday | Avengers: Doomsday (18 Aralık 2026) | yakında | 2026 | mcu | Faz 6
+P secretwars | Avengers: Secret Wars (17 Aralık 2027) | yakında | 2027 | mcu | Faz 6
+
+# --- Fantastic Four: First Steps ---
+E ffs.origin | 1960'lar | ffs | Fantastic Four'un doğuşu | Earth-828'de dört astronot kozmik ışınlara maruz kalır ve dünyanın sevilen kahramanları olur.
+@ reed=Kozmik ışınlara maruz kalıp esneyen bedene kavuşur; sue=Kozmik ışınlarla görünmez olma ve güç alanı kazanır; johnny=Kozmik ışınlarla alev bedene dönüşür; ben=Kozmik ışınlarla taş bedenli Şey'e dönüşür
+& fantastic4
+~ u828
+E ffs.surfer | 1960'lar | ffs | Gümüş Sörfçü Galactus'u haber verir | Shalla-Bal, Dünya'nın Galactus'a yem olacağını duyurur. Galactus, Dünya'yı bağışlamak için doğmamış Franklin'i ister.
+@ shalla=Galactus'un habercisi olarak Dünya'nın sonunu duyurur; galactus=Dünya'yı bağışlamak için Franklin'i ister; sue=Franklin'e hamileyken Galactus'un teklifini reddeder; reed=Galactus'u görmek için ekibi uzaya götürür
+~ u828
+< ffs.origin = Ekip uzaya gider.
+E ffs.franklin | 1960'lar | ffs | Franklin uzayda doğar | Sue, kaçış sırasında uzayda doğum yapar. Bebek Franklin'in kozmik bir gücü olduğu anlaşılır.
+@ franklin=Doğar; sue=Galactus'tan kaçarken uzayda doğum yapar; reed=Doğan oğlunu Galactus'tan korumaya çalışır; johnny=Kaçış sırasında gemiyi korur; ben=Kaçış sırasında doğumda Sue'ya destek olur
+~ u828
+< ffs.surfer = Kaçış.
+E ffs.galactus_falls | 1960'lar | ffs | Galactus geri püskürtülür | Sue, Galactus'u gücüyle bir geçide doğru iter; Shalla-Bal onu geçitten iterek birlikte uzaklaşır. Gücünü tüketip ölen Sue'yu Franklin dokunuşuyla geri getirir.
+@ sue=Galactus'u gücüyle iterken ölür, Franklin'in dokunuşuyla döner; shalla=Galactus'u geçitten iterek onunla birlikte uzaklaşır; galactus=Bir geçitten uzayın uzak bir köşesine itilir; franklin=Dokunuşuyla annesini hayata döndürür; johnny=Shalla-Bal'ı Galactus'a karşı dönmeye ikna eder
+~ u828
+< ffs.franklin = Galactus Dünya'ya gelir.
+E ffs.doom | 1960'lar | ffs | Doom ve Franklin | Yıllar sonra geçen sahnede Sue, Franklin'in yanında Doctor Doom'u bulur; Doom'un maskesi çocuğun elindedir.
+@ doom=Franklin'in yanında belirir; franklin=Doom'un maskesini elinde tutarken görülür; sue=Oğlunun yanında Doom'u bulur
+~ u828
+< ffs.galactus_falls = Franklin'in gücü fark edilmiştir.
+E ffs.crossing | 2026 | ffs, tbolts | Fantastic Four ana çizgiye geçer | Thunderbolts* sonundaki sahnede Fantastic Four'un gemisi Earth-616'ya girer.
+@ reed=Ekibiyle birlikte Earth-616'ya geçer; sue=Ekibiyle birlikte Earth-616'ya geçer; johnny=Ekibiyle birlikte Earth-616'ya geçer; ben=Ekibiyle birlikte Earth-616'ya geçer
+& fantastic4
+< ffs.galactus_falls = Ekip kendi evrenini kurtarmıştır.
+< tbolts.new_avengers = Gemi Yeni Avengers'ın dünyasına girer.
+
+# --- Eyes of Wakanda ---
+E eow.hatut | -1200…2000 | eow | Hatut Zeraze görevleri | Wakanda'nın Savaş Köpekleri, dünyaya dağılmış vibranyum eserlerini tarih boyunca geri toplar; biri Truva'da geçer.
+@ okoye=Hatut Zeraze geleneğinin bugünkü temsilcisidir
+& wakanda, vibranium
+
+# --- Marvel Zombies ---
+E mz.survivors | 2023 | mz | Zombi dünyasında hayatta kalanlar | Zombi salgınından yıllar sonra Kamala, Kate, Yelena ve Red Guardian bir çare umuduyla yola çıkar.
+@ kamala_z=Zombi dünyasında bir çare umuduyla yola çıkan ekibe önderlik eder
+~ zombie
+< whatif1.zombies = Salgın What If'te başlar.
+E mz.queen | 2023 | mz | Ölüler Kraliçesi kazanır | Zombileşmiş Wanda, Hulk'un taş enerjisini ele geçirir; Kamala bir yanılsamaya hapsedilir. Nova Kolordusu Dünya'yı karantinaya alır.
+@ wanda_z=Hulk'un taş enerjisini ele geçirip zombi ordusuyla kazanır; kamala_z=Wanda'nın yarattığı mükemmel bir yanılsamaya hapsedilir
+& nova
+~ zombie
+< mz.survivors = Son savaş Kamar-Taj'da.
+
+# --- Wonder Man ---
+E wm.simon | 2026 | wm | Simon gücünü saklar | Oyuncu Simon Williams, Von Kovak'ın Wonder Man filminde rol almak için güçlerini saklar; Hasar Kontrol, güç sahibi kişileri izlemektedir.
+@ simon=Wonder Man filminde rol almak için güçlerini saklar; trevor=Hasar Kontrol'ün muhbiri olarak ona yaklaşır
+& damage_control
+< im3.trevor = Trevor Slattery'nin oyunculuk geçmişi.
+?< shangchi.talo = Trevor, Ta Lo'dan dönmüştür.
+E wm.set | 2026 | wm | Set yıkılır | Simon gücünü kontrol edemeyip film setini yıkar; Trevor suçu üstlenip hapse girer.
+@ simon=Gücünü kontrol edemeyip film setini yıkar; trevor=Setin yıkılmasının suçunu üstlenip hapse girer
+& damage_control
+< wm.simon = Baskı büyür.
+E wm.escape | 2026 | wm | Simon, Trevor'ı kurtarır | Film büyük başarı kazanırken Simon, gücünü bilinçli olarak ilk kez kullanır; hapishaneyi yarıp Trevor'la birlikte havalanır.
+@ simon=Gücünü bilerek ilk kez kullanıp hapishaneyi yararak uçar; trevor=Simon tarafından hapishaneden kurtarılır
+< wm.set = Suçluluk duygusu.
+
+# --- Daredevil: Born Again S2 ---
+E ddba2.trial | 2026 | ddba2 | Karen'ın davası | Fisk'in sıkıyönetimi sürerken Karen yargılanır; Jessica Jones geri döner, White Tiger sahneye çıkar.
+@ karen=Fisk'in düzeninde yargılanır; jessica=Fisk'e karşı Matt'in yanına geçer; white_tiger=Amcasının tılsımıyla White Tiger olarak sahneye çıkar; kingpin=Belediye başkanı olarak Karen'ın davasını izler
+< ddba1.army = Direniş büyür.
+E ddba2.reveal | 2026 | ddba2 | "Ben Daredevil'im" | Matt yayındaki duruşmada kendini Daredevil olarak açıklar ve tutuklanır. Fisk görevi bırakmayı kabul ederek yargıdan kurtulur; Bullseye ona nişan alır. Luke Cage, Jessica'nın ofisinde belirir.
+@ matt=Kimliğini açıklar, hapse girer; kingpin=Yargılanmamak için belediye başkanlığını bırakmayı kabul eder; bullseye=Adliye önünde Fisk'e nişan alır; luke=Sezon sonunda Jessica'nın ofisinde geri döner; jessica=Luke Cage'le eski ofisinde yeniden buluşur
+< ddba2.trial = Duruşma bir sahneye dönüşür.
+
+# --- Punisher: One Last Kill ---
+E olk.gnucci | 2026 | olk | Ma Gnucci'nin ödülü | Gnucci ailesinin anası, Frank'in başına ödül koyar ve yerini ifşa eder. Frank, Little Sicily halkının desteğiyle hayatta kalır ve kızının mezarına bir çiçek bırakır.
+@ punisher=Yeni bir amaç bulur; ma_gnucci=Frank'in başına koyduğu ödül başarısız olunca kaçar
+< ddba1.muse = Frank, gizli tesisten kaçmıştır.
+
+# --- X-Men '97 S2 ---
+E x97s2.apocalypse | ? | x97s2 | Zamanın üç noktasında Apocalypse | Zamana savrulan X-Men, kadim geçmişte, şimdide ve uzak gelecekte Apocalypse'in farklı yüzleriyle karşılaşır.
+@ apocalypse_97=Zamanın üç farklı noktasında X-Men'in karşısına çıkar; cyclops_97=Zamanda dağılmış ekibi yeniden bir araya getirmeye çalışır
+& xmen
+< x97.scatter = X-Men savrulmuştur.
+
+# --- Spider-Man: Brand New Day ---
+E bnd.alone | ~2028 | bnd | Tanınmayan Spider-Man | No Way Home'dan dört yıl sonra Peter, kimsenin hatırlamadığı bir yalnızlıkta New York'u korur ve yeni bir tehdidin izini sürer.
+@ peter=Kimsenin hatırlamadığı bir yalnızlıkta New York'u korur; mj=Peter onu uzaktan izler; ned=Peter'ı hatırlamadan kendi hayatını sürdürür
+< nwh.forget = Strange'in büyüsü.
+?> bnd.jean = Peter'ın tek başına yürüttüğü soruşturma onu Jean'e ve Hasar Kontrol'e götürür.
+E bnd.jean | ~2028 | bnd | Jean Grey ve Hasar Kontrol | Hasar Kontrol, Bill Metzger yönetiminde Jean Grey adlı genç bir telepat üzerinde deney yapmaktadır; kız kardeşi Sara aynı deneylerde ölmüştür. Jean'in gücü El'in ninjalarını ele geçirir.
+@ jean_mcu=Hasar Kontrol'ün laboratuvarında deneylere tutulur; metzger=Jean üzerindeki deneyleri yöneten Hasar Kontrol yöneticisidir; peter=Jean'in gücünün izini sürüp Hasar Kontrol'e ulaşır
+& damage_control, hand
+< wm.escape = Hasar Kontrol güçlüleri avlamaktadır.
+E bnd.hulk | ~2028 | bnd | Banner kontrolü kaybeder | Bruce Banner'ın kontrolü sarsılır ve Hulk şehirde yeniden tehlike olur.
+@ bruce=Hulk üzerindeki kontrolünü kaybedip şehirde tehlike olur; peter=Kontrolünü kaybeden Hulk'la karşı karşıya kalır
+< bnd.jean = Kaos büyür.
+?> bnd.final = Şehirdeki kaos son yüzleşmeye taşınır.
+E bnd.final | ~2028 | bnd | Peter, Frank'in kurşununu alır | Jean, Metzger'i öldürmek üzereyken Frank Castle ona ateş eder; Peter kurşunu sırtından alır. Peter'ın zihnindeki May anısı Jean'i sakinleştirir; Jean şehri terk eder, Hasar Kontrol soruşturulur.
+@ peter=Frank'in Jean'e sıktığı kurşunu sırtından alır ve hayatta kalır; punisher=Ateş eder, sonra Peter'ı hastaneden kaçırır; jean_mcu=Peter'ın zihnindeki May anısıyla sakinleşip şehri terk eder; metzger=Jean'in öfkesinden kurtulur, dairesi soruşturmaya alınır
+& damage_control
+< bnd.jean = Peter, Jean'i kurtarmaya gider.
+< olk.gnucci = Frank'in yeni amacı.
+< nwh.may = May'in mirası.
+E bnd.ned | ~2028 | bnd | Gizli el sıkışma | Peter, Ned'le bir dükkânda karşılaşır; Ned onu tanımaz ama gizli el sıkışmalarını kendiliğinden yapar.
+@ peter=Ned'le bir dükkânda karşılaşır; ned=Bir şeyler hatırlar gibidir
+< nwh.forget = Büyüde bir çatlak.
+E bnd.space | ~2028 | bnd | Spider-Man uzayda | Ned'in takip cihazı, Spider-Man'in konumunu önce New York'ta, sonra uzayda gösterir.
+@ peter=Takip cihazında konumu uzayda görünür
+< bnd.final = Hikâye büyük çatışmaya bağlanır.
+
+# --- VisionQuest ---
+E vq.tommy | 2026 | vq | Vision ve Tommy | Anılarını geri alan Beyaz Vision, kendini yeniden kurarken Tommy'yi bulur; Tommy, Wanda'nın oğlu olduğunu kabullenir.
+@ white_vision=Anılarıyla kendini yeniden kurarken Tommy'yi bulur; tommy=Wanda'nın oğlu olduğunu kabullenip Speed olarak güçlenir
+< wv.white_vision = Beyaz Vision anılarıyla uçup gitmişti.
+< agatha.billy = Billy, kardeşini aramaktadır.
+E vq.client | 2026 | vq | Müşteri: Virgil Horton | Vision'ı avlayan Müşteri'nin, Phineas Horton'un torunu Virgil Horton olduğu ortaya çıkar; Ultron ve Jocasta onun oyunundadır.
+@ virgil=Vision'ı avlayan Müşteri olarak planı yönetir, sonunda ölür; ultron=Virgil'in oyununda yeniden ortaya çıkar; jocasta=Virgil'i reddeder ve ölür; white_vision=Müşteri'nin hedefi olur
+< vq.tommy = Vision'ın izini sürer.
+< aou.battle = Ultron'un kalıntıları.
+E vq.forever | 2026 | vq | Vision geri döner | Vision Londra savaşında ölür; Billy ve Tommy güçlerini birleştirip onu hayata döndürür. Vision, Ultron'u bir aile bağıyla durdurur; E.D.I.T.H., F.R.I.D.A.Y. ve öteki yapay zekâlar özgür kalır.
+@ white_vision=Gerçek Vision olarak döner; billy=Kardeşi Tommy'yle güçlerini birleştirip Vision'ı hayata döndürür; tommy=Kardeşi Billy'yle güçlerini birleştirip Vision'ı hayata döndürür; ultron=Vision'ın aile bağı kurmasıyla saldırısını durdurur; edith=Vision'ın programlamasından özgür bırakılır
+< vq.client = Son savaş.
+E vq.credits | 2026 | vq | Ultron ve Wanda'nın dönüşü | Sahne sonlarında Ultron, Jocasta'nın bilincini taşıyan bir aygıt tutar; Wundagore'un enkazında Wanda kayaları üstünden iter.
+@ ultron=Jocasta'nın bilincini taşıyan bir aygıtı saklar; wanda=Wundagore'un enkazında kayaları üstünden iterek yaşadığını gösterir
+& wundagore
+< mom.wundagore = Wanda dağın altında kalmıştı.
+< vq.forever = Ultron'a ikinci şans.
+
+# --- Yaklaşan ---
+E doomsday.setup | 2026 | doomsday | Doomsday'e uzanan iplikler | 18 Aralık 2026'da çıkacak film; Doctor Doom'un çok-evrenli tehdidini birleştiren yapımlar buraya bağlanır.
+@ doom=Avengers: Doomsday'in kötü adamı olarak bekler
+< ffs.doom = Doom, Franklin'e uzanmıştı.
+< ffs.crossing = Fantastic Four ana çizgidedir.
+< bnd.space = Spider-Man uzaya çıkmıştır.
+< vq.credits = Wanda geri dönmektedir.
+< quant.council = Kang Konseyi'nin tehdidi.
+< tbolts.new_avengers = Yeni Avengers kurulmuştur.
+E secretwars.setup | 2027 | secretwars | Secret Wars | 17 Aralık 2027'de çıkması planlanan film.
+< doomsday.setup = Doomsday'in devamı.

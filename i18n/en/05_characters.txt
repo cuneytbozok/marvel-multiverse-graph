@@ -1,0 +1,227 @@
+C tony | Tony Stark / Iron Man | Engineer who goes from arms dealer to hero.
+C steve | Steve Rogers / Captain America | World War II super soldier.
+C thor | Thor | Asgard's god of thunder, later its king.
+C bruce | Bruce Banner / Hulk | Scientist who turns into the Hulk after gamma exposure.
+C natasha | Natasha Romanoff / Black Widow | Spy who escaped the Red Room.
+C clint | Clint Barton / Hawkeye | Archer agent, later Ronin.
+C loki | Loki | God of mischief; Thor's adopted brother.
+C loki_2012 | Loki (2012 variant) | Loki who escapes with the Tesseract, lands in the TVA and later guards the End of Time.
+C sylvie | Sylvie | Female Loki variant who fled the TVA as a child.
+C thanos | Thanos | Titan set on wiping out half the universe.
+C wanda | Wanda Maximoff / Scarlet Witch | Sokovian who carries chaos magic.
+C pietro | Pietro Maximoff / Quicksilver | Wanda's twin brother.
+C vision | Vision | Synthetic being born of the Mind Stone.
+C white_vision | White Vision | Vision's body rebuilt by S.W.O.R.D.
+C ultron | Ultron | AI created by Tony and Bruce.
+C strange | Stephen Strange / Doctor Strange | Surgeon turned Sorcerer Supreme candidate.
+C wong | Wong | Kamar-Taj's librarian, later Sorcerer Supreme.
+C ancient_one | Ancient One | Kamar-Taj's centuries-old Sorcerer Supreme.
+C mordo | Karl Mordo | Strange's companion, later his opponent.
+C kaecilius | Kaecilius | Former student serving Dormammu.
+C dormammu | Dormammu | Ruler of the Dark Dimension.
+C clea | Clea | Sorceress from the Dark Dimension.
+C gamora | Gamora | Thanos's adopted daughter.
+C gamora_2014 | Gamora (2014 variant) | Gamora who comes to the future in Endgame and stays.
+C nebula | Nebula | Thanos's cyborg adopted daughter.
+C quill | Peter Quill / Star-Lord | Earth-born Ravager.
+C drax | Drax | Warrior seeking revenge for his family.
+C rocket | Rocket | The High Evolutionary's test subject, a genius.
+C groot | Groot | Talking tree; dies and regrows from a sprout.
+C mantis | Mantis | Ego's empath daughter.
+C yondu | Yondu | Ravager captain who raised Quill.
+C ego | Ego | Quill's Celestial father.
+C high_evo | High Evolutionary | Mad geneticist chasing a perfect society.
+C adam_warlock | Adam Warlock | Golden being created by the Sovereign.
+C ronan | Ronan | Fanatical Kree accuser.
+C collector | The Collector | Collector living on Knowhere.
+C grandmaster | Grandmaster | Ruler of Sakaar.
+C redskull | Red Skull | HYDRA leader Johann Schmidt, later Vormir's Stonekeeper.
+C zola | Arnim Zola | HYDRA scientist whose mind lives in a computer.
+C pierce | Alexander Pierce | HYDRA leader hidden inside S.H.I.E.L.D.
+C bucky | Bucky Barnes / Winter Soldier | Steve's friend; HYDRA's assassin, later a congressman.
+C sam | Sam Wilson / Falcon, Captain America | Pilot who inherits Steve's shield.
+C peggy | Peggy Carter | Co-founder of S.H.I.E.L.D., Steve's love.
+C erskine | Abraham Erskine | Inventor of the Super Soldier Serum.
+C howard | Howard Stark | Tony's father, inventor.
+C fury | Nick Fury | Director of S.H.I.E.L.D.
+C coulson | Phil Coulson | S.H.I.E.L.D. agent.
+C hill | Maria Hill | Fury's second-in-command.
+C rhodey | James Rhodes / War Machine | Tony's best friend, a colonel.
+C pepper | Pepper Potts / Rescue | Stark Industries CEO, Tony's wife.
+C happy | Happy Hogan | Tony's head of security.
+C obadiah | Obadiah Stane | Stark Industries' traitorous partner.
+C yinsen | Ho Yinsen | Doctor who builds the armor with Tony in the cave.
+C vanko | Ivan Vanko / Whiplash | Physicist seeking revenge on the Starks for his father.
+C hammer | Justin Hammer | Rival arms manufacturer.
+C killian | Aldrich Killian | A.I.M. founder who created Extremis.
+C trevor | Trevor Slattery | Actor who played the fake Mandarin.
+C ross | Thaddeus Ross | General, later US President and Red Hulk.
+C blonsky | Emil Blonsky / Abomination | Soldier who takes the serum to fight the Hulk.
+C sterns | Samuel Sterns / Leader | Scientist transformed by Banner's blood.
+C betty | Betty Ross | Bruce's partner, Ross's daughter.
+C odin | Odin | Asgard's Allfather.
+C frigga | Frigga | Queen of Asgard.
+C hela | Hela | Odin's firstborn, goddess of death.
+C heimdall | Heimdall | Guardian of the Bifrost.
+C jane | Jane Foster / Mighty Thor | Astrophysicist, later wielder of Mjölnir.
+C valkyrie | Valkyrie | King of New Asgard.
+C malekith | Malekith | Leader of the Dark Elves.
+C surtur | Surtur | Fire giant who brings Ragnarok.
+C gorr | Gorr | The God Butcher.
+C korg | Korg | Kronan gladiator.
+C selvig | Erik Selvig | Astrophysicist.
+C darcy | Darcy Lewis | Jane's assistant, later a scientist.
+C carol | Carol Danvers / Captain Marvel | Pilot empowered by Tesseract energy.
+C lawson | Mar-Vell / Wendy Lawson | Kree scientist working on Earth.
+C yon_rogg | Yon-Rogg | Kree commander who deceived Carol.
+C talos | Talos | Skrull general.
+C goose | Goose | Flerken that looks like a cat.
+C monica | Monica Rambeau / Photon | S.W.O.R.D. agent who gains light-energy powers.
+C maria_r | Maria Rambeau | Carol's best friend, a pilot.
+C kamala | Kamala Khan / Ms. Marvel | Jersey teen empowered by her bangle.
+C dar_benn | Dar-Benn | Kree leader trying to save Hala.
+C gravik | Gravik | Skrull who wants to take over Earth.
+C peter | Peter Parker / Spider-Man | Spider-kid from Queens.
+C may | May Parker | Peter's aunt.
+C ned | Ned Leeds | Peter's best friend.
+C mj | MJ (Michelle Jones-Watson) | Peter's girlfriend.
+C vulture | Adrian Toomes / Vulture | Businessman who builds weapons from alien scrap.
+C mysterio | Quentin Beck / Mysterio | Illusion master and former Stark employee.
+C jjj | J. Jonah Jameson | Broadcaster who exposes Peter's identity.
+C scott | Scott Lang / Ant-Man | Ex-thief and Hank Pym's successor.
+C hank | Hank Pym | Inventor of Pym Particles.
+C hope | Hope van Dyne / Wasp | Hank's daughter.
+C janet | Janet van Dyne | The original Wasp, 30 years in the Quantum Realm.
+C cassie | Cassie Lang | Scott's daughter.
+C cross | Darren Cross / Yellowjacket, MODOK | Pym's former protégé.
+C ghost | Ava Starr / Ghost | Woman phased apart by a quantum accident.
+C tchalla | T'Challa / Black Panther | King of Wakanda.
+C tchaka | T'Chaka | T'Challa's father.
+C shuri | Shuri | Wakanda's genius princess, later Black Panther.
+C okoye | Okoye | General of the Dora Milaje.
+C nakia | Nakia | Wakandan spy, Toussaint's mother.
+C ramonda | Ramonda | Queen of Wakanda.
+C killmonger | Erik Killmonger | N'Jobu's son, a soldier who claims the throne.
+C mbaku | M'Baku | Leader of the Jabari tribe.
+C namor | Namor | King of Talokan.
+C riri | Riri Williams / Ironheart | MIT student who builds armor.
+C hood | Parker Robbins / The Hood | Crime boss with an enchanted cloak.
+C mephisto | Mephisto | Demon who deals in souls.
+C zemo | Helmut Zemo | Baron who lost his family in Sokovia.
+C sharon | Sharon Carter | Agent, later Madripoor's Power Broker.
+C walker | John Walker / US Agent | The government's pick for the new Captain America.
+C karli | Karli Morgenthau | Leader of the Flag Smashers.
+C isaiah | Isaiah Bradley | Forgotten Black super soldier.
+C valentina | Valentina Allegra de Fontaine | CIA director and shadow player.
+C yelena | Yelena Belova | Natasha's sister, a Black Widow.
+C red_guardian | Alexei / Red Guardian | Soviet super soldier and family father.
+C dreykov | Dreykov | Founder of the Red Room.
+C taskmaster | Antonia / Taskmaster | Dreykov's daughter, a copycat fighter.
+C bob | Bob / Sentry / Void | Super-powered man struggling with his own darkness.
+C mobius | Mobius | TVA analyst.
+C ravonna | Ravonna Renslayer | TVA judge.
+C hwr | He Who Remains | Kang variant at the End of Time; the TVA's founder.
+C kang | Kang the Conqueror | Kang exiled to the Quantum Realm.
+C timely | Victor Timely | Kang variant inventor living in the 1800s.
+C ouroboros | Ouroboros (O.B.) | TVA technician.
+C miss_minutes | Miss Minutes | The TVA's AI mascot.
+C agatha | Agatha Harkness | Witch hiding in Westview.
+C billy | Billy Kaplan / Wiccan | Teen carrying the soul of Wanda's son Billy.
+C tommy | Tommy Shepherd / Speed | Teen carrying the soul of Wanda's other son.
+C rio | Rio Vidal / Death | Death itself.
+C america | America Chavez | Teen who can open doorways between universes.
+C strange_838 | Doctor Strange (838) | Strange variant who endangered his own universe.
+C xavier_838 | Charles Xavier (838) | Illuminati member.
+C reed_838 | Reed Richards (838) | Illuminati member.
+C carter_838 | Captain Carter (838) | Illuminati member.
+C blackbolt | Black Bolt (838) | Inhuman king, Illuminati member.
+C wenwu | Wenwu | Thousand-year-old master of the Ten Rings.
+C shangchi | Shang-Chi | Wenwu's son.
+C xialing | Xialing | Shang-Chi's sister, the Ten Rings' new leader.
+C katy | Katy | Shang-Chi's friend.
+C sersi | Sersi | Eternal who transmutes matter.
+C ikaris | Ikaris | Eternal loyal to the Celestial.
+C ajak | Ajak | Leader of the Eternals.
+C thena | Thena | Warrior Eternal.
+C kingo | Kingo | Eternal and Bollywood star.
+C druig | Druig | Mind-controlling Eternal.
+C eros | Eros / Starfox | Thanos's brother.
+C arishem | Arishem | The Prime Celestial.
+C kate | Kate Bishop / Hawkeye | Archer, Clint's protégé.
+C maya | Maya Lopez / Echo | Kingpin's adopted niece, later Echo.
+C kingpin | Wilson Fisk / Kingpin | Crime boss, later Mayor of New York.
+C matt | Matt Murdock / Daredevil | Blind lawyer, the devil of Hell's Kitchen.
+C karen | Karen Page | Matt's friend, a journalist.
+C foggy | Foggy Nelson | Matt's law partner.
+C bullseye | Benjamin Poindexter / Bullseye | Killer who never misses.
+C punisher | Frank Castle / Punisher | Vigilante avenging his family.
+C jessica | Jessica Jones | Super-strong detective.
+C luke | Luke Cage | Bulletproof hero of Harlem.
+C danny | Danny Rand / Iron Fist | The Iron Fist of K'un-Lun.
+C muse | Muse | Serial killer who paints murals with blood.
+C white_tiger | Angela del Toro / White Tiger | Hero carrying her uncle's amulet.
+C marc | Marc Spector / Moon Knight | Avatar of Khonshu.
+C steven | Steven Grant | Marc's other identity.
+C layla | Layla El-Faouly / Scarlet Scarab | Marc's wife.
+C harrow | Arthur Harrow | Avatar of Ammit.
+C khonshu | Khonshu | Egyptian god of the moon.
+C jennifer | Jennifer Walters / She-Hulk | Lawyer, Bruce's cousin.
+C jack_russell | Jack Russell / Werewolf by Night | Werewolf monster hunter.
+C elsa | Elsa Bloodstone | Daughter of a monster-hunting family.
+C simon | Simon Williams / Wonder Man | Actor hiding his powers.
+C metzger | Bill Metzger | Head of Damage Control.
+C jean_mcu | Jean Grey | Young telepath experimented on by Damage Control.
+C jocasta | Jocasta | AI bound to Ultron.
+C virgil | Virgil Horton | VisionQuest's hidden Client.
+C edith | E.D.I.T.H. | AI Tony left to Peter.
+C ma_gnucci | Ma Gnucci | Mob matriarch who puts a bounty on the Punisher.
+C uatu | Uatu / The Watcher | Watcher of the multiverse.
+C infinity_ultron | Infinity Ultron | Ultron who takes the stones and destroys universes.
+C strange_supreme | Strange Supreme | Strange who destroyed his universe to save Christine.
+C captain_carter | Captain Carter | Peggy Carter who took the serum.
+C kahhori | Kahhori | Mohawk woman empowered by the Tesseract.
+C reed | Reed Richards | Earth-828's genius leader.
+C sue | Sue Storm | The Invisible Woman.
+C johnny | Johnny Storm | The Human Torch.
+C ben | Ben Grimm | The Thing.
+C franklin | Franklin Richards | Reed and Sue's cosmically powered baby.
+C galactus | Galactus | Planet-devouring being.
+C shalla | Shalla-Bal / Silver Surfer | Herald of Galactus.
+C doom | Doctor Doom | Tyrant whose origin the new line will reveal; seen with Franklin.
+C peter_raimi | Peter Parker (Raimi) | Tobey Maguire's Spider-Man.
+C peter_webb | Peter Parker (Webb) | Andrew Garfield's Spider-Man.
+C goblin | Norman Osborn / Green Goblin | The Raimi universe's Goblin.
+C ock | Otto Octavius / Doc Ock | The Raimi universe's Doc Ock.
+C sandman | Sandman | Man made of sand.
+C lizard | Curt Connors / Lizard | Lizard man.
+C electro | Max Dillon / Electro | Electric man.
+C gwen | Gwen Stacy | The love Peter (Webb) lost.
+C eddie | Eddie Brock / Venom | Journalist hosting the symbiote.
+C morbius | Michael Morbius | Doctor turned vampire.
+C deadpool | Wade Wilson / Deadpool | Mercenary who can't die.
+C wolverine_fox | Logan / Wolverine (Fox) | The Wolverine who dies in Logan.
+C wolverine_v | Logan (variant) | The "worst" Wolverine Deadpool finds.
+C xavier_fox | Charles Xavier (Fox) | Founder of the X-Men.
+C magneto_fox | Magneto (Fox) | Erik Lehnsherr, champion of mutant supremacy.
+C jean_fox | Jean Grey (Fox) | Telepath carrying the Phoenix Force.
+C cassandra | Cassandra Nova | Xavier's twin in the Void.
+C paradox | Paradox | TVA bureaucrat who wants to prune a universe.
+C x23 | Laura / X-23 | Logan's clone daughter.
+C elektra | Elektra (Garner) | Elektra who fell into the Void.
+C johnny_05 | Johnny Storm (Evans) | Human Torch who fell into the Void.
+C blade_snipes | Blade (Snipes) | Vampire hunter who fell into the Void.
+C gambit | Gambit | Gambit from a never-made film, fallen into the Void.
+C morph | Morph | Shape-shifting X-Men member.
+C magneto_97 | Magneto ('97) | Magneto leading mutants after Genosha.
+C bastion | Bastion | Anti-mutant architect of the Sentinels.
+C apocalypse_97 | Apocalypse ('97) | Ancient mutant appearing at three points in time.
+C cyclops_97 | Cyclops ('97) | The X-Men's field leader.
+C peter_yf | Peter Parker (YFNSM) | Peter who interns for Norman Osborn.
+C norman_yf | Norman Osborn (YFNSM) | Peter's mentor.
+C kamala_z | Kamala Khan (zombie universe) | Last hope of the zombie world.
+C wanda_z | Queen of the Dead | Zombified Wanda.
+C miles | Miles Morales | Brooklyn's Spider-Man.
+C gwen_sv | Spider-Gwen | Spider-Woman of Earth-65.
+C miguel | Miguel O'Hara | Leader of the Spider-Society.
+C spot | Spot | Villain who opens portals.
+C daisy | Daisy Johnson / Quake | Inhuman S.H.I.E.L.D. agent.

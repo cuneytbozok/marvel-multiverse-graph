@@ -1,0 +1,243 @@
+# FAZ 5 (2023-2025)
+P quant | Ant-Man and the Wasp: Quantumania | film | 2023 | mcu | Faz 5
+P gotg3 | Guardians of the Galaxy Vol. 3 | film | 2023 | mcu | Faz 5
+P si | Secret Invasion | dizi | 2023 | mcu | Faz 5
+P loki2 | Loki (2. sezon) | dizi | 2023 | mcu | Faz 5
+P marvels | The Marvels | film | 2023 | mcu | Faz 5
+P whatif2 | What If…? (2. sezon) | dizi | 2023 | whatif | Faz 5
+P echo | Echo | dizi | 2024 | mcu | Faz 5
+P dw | Deadpool & Wolverine | film | 2024 | fox | Faz 5
+P aaa | Agatha All Along | dizi | 2024 | mcu | Faz 5
+P whatif3 | What If…? (3. sezon) | dizi | 2024 | whatif | Faz 5
+P ddba1 | Daredevil: Born Again (1. sezon) | dizi | 2025 | mcu | Faz 5
+P bnw | Captain America: Brave New World | film | 2025 | mcu | Faz 5
+P tbolts | Thunderbolts* | film | 2025 | mcu | Faz 5
+P ironheart | Ironheart | dizi | 2025 | mcu | Faz 5
+P x97s1 | X-Men '97 (1. sezon) | dizi | 2024 | x97 | Animasyon
+P yfnsm1 | Your Friendly Neighborhood Spider-Man | dizi | 2025 | yfnsm | Animasyon
+
+# --- Quantumania ---
+E quant.janet_secret | 1960-1990 | quant | Janet ve sürgündeki Kang | Kuantum Alemi'nde mahsur kalan Janet, gemisi bozulmuş bir zaman yolcusuyla dost olur; onun Kang olduğunu anlayınca gemisinin çekirdeğini küçültüp onu sürgünde bırakır.
+@ janet=Kang'ın gemisinin çekirdeğini küçültüp onu Kuantum Alemi'nde sürgünde bırakır; kang=Gemisi olmadan Kuantum Alemi'nde mahsur kalır
+& quantum, kang_council
+< antman.pym_quits = Janet'in kuantumda kaybolması.
+E quant.signal | 2025 | quant | Cassie'nin sinyali | Cassie'nin kuantuma sinyal gönderen cihazı aileyi içeri çeker.
+@ cassie=Kuantum Alemi'ne sinyal yollayan cihazını çalıştırır; scott=Cassie'nin cihazı yüzünden Kuantum Alemi'ne çekilir; hope=Ailesiyle birlikte Kuantum Alemi'ne çekilir; hank=Ailesiyle birlikte Kuantum Alemi'ne çekilir; janet=Kuantuma geri çekilince sakladığı Kang gerçeğini anlatmak zorunda kalır
+& quantum
+< aw.janet = Ailede kuantum araştırması sürmektedir.
+E quant.modok | 2025 | quant | Darren Cross, MODOK olarak döner | Kuantumda küçülürken bozulan Cross, Kang'ın hizmetinde MODOK'a dönüşmüştür.
+@ cross=MODOK olur, sonunda Scott'ın yanına geçip ölür
+< antman.yellowjacket = Cross kuantuma düşmüştü.
+< quant.signal = Aile Kang'ın alanına düşer.
+E quant.kang_falls | 2025 | quant | Kang'ın yenilgisi | Scott ve Hope, Kang'ı gemisinin çekirdeğine iter; Kang yok olmuş görünür. Aile Dünya'ya döner.
+@ kang=Kendi gemisinin çekirdeğine düşüp yok olmuş görünür; scott=Kang'la yumruk yumruğa dövüşür; hope=Kang'ı çekirdeğe iterken Scott'ın yanında savaşır; janet=Kang'ın gemisinin çekirdeğini ona karşı kullanır; cassie=Kang'ın tutsaklarını kuantum isyanına kaldırır
+& quantum, pym
+< quant.janet_secret = Kang Pym parçacıklarıyla kaçmak ister.
+< quant.modok = MODOK'un dönüşü dengeyi bozar.
+E quant.council | ? | quant | Kang Konseyi toplanır | Sayısız Kang varyantı, sürgündeki kardeşlerinin düştüğünü ve çoklu evreni yönetecek zamanın geldiğini konuşur.
+@ kang=Sayısız varyantı sürgündeki kardeşlerinin düşüşünü konuşmak için toplanır
+& kang_council
+< quant.kang_falls = Sürgünün yenilgisi.
+< loki1.hwr = He Who Remains'in uyardığı "öteki Kang'lar".
+
+# --- GotG Vol. 3 ---
+E gotg3.rocket | 2026 | gotg3 | Rocket yaralanır | Adam Warlock Knowhere'e saldırır; yaralanan Rocket'ın bedenindeki ölüm şalteri onu kurtarmayı imkânsız kılar.
+@ rocket=Ölüm şalteri yüzünden ölmek üzeredir; adam_warlock=Knowhere'e saldırıp Rocket'ı ağır yaralar; quill=Kodu bulmaya yemin eder; nebula=Rocket'ın ölüm şalterini aşmanın yolunu arar; drax=Knowhere'de Adam'a karşı Rocket'ı korur; mantis=Rocket'ı uyutup ölümünü geciktirmeye çalışır; groot=Knowhere'de Adam'a karşı savaşır
+& knowhere
+< gotg2.adam = Egemenlerin yarattığı Adam.
+E gotg3.past | 2026 | gotg3 | Rocket'ın geçmişi | Rocket, Yüksek Evrimci'nin "mükemmel toplum" deneylerinde Lylla ve arkadaşlarıyla yetişen bir yavru rakundur.
+@ rocket=Ölümün eşiğindeyken Yüksek Evrimci'nin laboratuvarındaki geçmişini hatırlar; high_evo=Rocket'ı ve arkadaşlarını deneylerinde kullanan bilim insanıdır
+< gotg3.rocket = Ölüm eşiğinde anıları canlanır.
+?> gotg3.end = Geçmişini kabullenen Rocket yeni ekibin lideri olur.
+E gotg3.counter_earth | 2026 | gotg3 | Karşı-Dünya ve Gamora | Ekip, Ravager Gamora'yla birlikte Yüksek Evrimci'nin üssüne sızar; Karşı-Dünya'nın yok edilmesine tanık olur.
+@ gamora_2014=Ravager olarak yardım eder; quill=Rocket'ın kodunu bulmak için Orgocorp'a sızar; high_evo=Kendi dünyasını yok eder
+& ravagers
+< gotg3.rocket = Kod Orgocorp'tadır.
+< eg.battle = 2014 Gamora geleceğe gelmiş ve Ravager'lara katılmıştır.
+E gotg3.end | 2026 | gotg3 | Guardians dağılır | Rocket kurtarılır, çocuklar ve hayvanlar kurtulur. Quill Dünya'ya dedesine döner; Rocket yeni Guardians'ın lideri olur.
+@ rocket=Yeni Guardians ekibinin lideri olur; quill=Dünya'ya dönüp dedesinin yanına gider; adam_warlock=Rocket'ın yeni Guardians ekibine katılır; mantis=Kendi yolunu bulmak için ekipten ayrılır; nebula=Knowhere'i yeniden kurmak için orada kalır; drax=Kurtarılan çocuklara babalık etmek için Knowhere'de kalır; groot=Rocket'ın yeni ekibinde kalır; high_evo=Ekip tarafından yenilip gemisinde bırakılır
+& guardians
+< gotg3.counter_earth = Son savaş.
+
+# --- Secret Invasion ---
+E si.gravik | 2025 | si | Gravik'in isyanı | Yurt sözü tutulmayan Skrull'lar arasında Gravik, Dünya'yı ele geçirmek için kahramanların DNA'sından "Hasat" yapar.
+@ gravik=Yurt sözü tutulmayan Skrull'ların isyanına önderlik eder; talos=Gravik'in isyanını durdurmak için Fury'yi geri çağırır; fury=Skrull isyanını durdurmak için uzaydan Dünya'ya döner
+& skrull
+< cm.skrull_promise = Söz yıllarca tutulmamıştır.
+< ffh.skrull_ship = Fury Skrull'larla çalışmaktadır.
+E si.hill | 2025 | si | Maria Hill'in ölümü | Gravik, Fury kılığında Maria Hill'i öldürür.
+@ hill=Ölür; gravik=Fury kılığına girip Maria Hill'i öldürür; fury=En eski yardımcısı Maria Hill'i kaybeder
+< si.gravik = Gravik Fury'yi zayıflatmak ister.
+E si.talos | 2025 | si | Talos'un ölümü | Talos, Gravik tarafından öldürülür.
+@ talos=Ölür; gravik=Talos'u öldürür
+< si.gravik = Skrull iç savaşı.
+E si.rhodey | 2025 | si | Rhodey'nin bir Skrull olduğu ortaya çıkar | Başkanın yanındaki Rhodey'nin uzun zamandır Raava adlı bir Skrull olduğu anlaşılır; gerçek Rhodey esir tutulmaktadır.
+@ rhodey=Uzun süredir esir tutulmaktadır, yerinde Raava adlı bir Skrull vardır
+& skrull
+< si.gravik = Skrull'lar hükümete sızmıştır.
+E si.giah | 2025 | si | G'iah Hasat'la güç kazanır | G'iah, Hasat'ı kendi üzerinde kullanıp Gravik'i öldürür. ABD Başkanı uzaylılara savaş ilan eder.
+@ gravik=Ölür; fury=Varra ile uzaya gider
+& skrull
+< si.talos = Babasının ölümü.
+
+# --- Loki S2 ---
+E loki2.slipping | 2023 | loki2 | Loki zamanda kayar | Loki geçmiş ile gelecek arasında kontrolsüzce kayar; O.B. ile Zaman Dokuma Tezgâhı'nın taşmak üzere olduğu anlaşılır.
+@ loki_2012=Geçmiş ile gelecek arasında kontrolsüzce kaymaya başlar; mobius=Loki'nin kaymasını durdurmak için O.B.'ye başvurur; ouroboros=Zaman Dokuma Tezgâhı'nın teknisyeni olarak sorunu açıklar
+& tva, loom
+< loki1.branches = Dallanan çizgiler Tezgâh'ı zorlar.
+E loki2.timely | 1893 | loki2 | Victor Timely | Miss Minutes'ın yıllar önce He Who Remains'in planlarını verdiği Victor Timely bulunur ve TVA'ya getirilir.
+@ timely=Tezgâhı onarmak için 1890'lardan TVA'ya getirilir; miss_minutes=Timely'ye çocukken He Who Remains'in planlarını vermiştir; ravonna=Miss Minutes'la birlikte Timely'yi kendi amacına kullanmak ister
+& tva, kang_council
+< quant.council = Post-credit: Loki ve Mobius 1901'de Timely'yi izler.
+< loki2.slipping = Tezgâhı onaracak kişi He Who Remains'in bir varyantıdır.
+E loki2.loom_fails | 2023 | loki2 | Tezgâh patlar | Timely tezgâha girdiğinde yok olur ve tezgâh dalları yok eder.
+@ timely=Ölür; loki_2012=Zamanı geri sarmayı öğrenir
+& loom
+< loki2.timely = Plan başarısız olur.
+E loki2.god | ∞ | loki2 | Loki Hikâyelerin Tanrısı olur | Defalarca zamanı geri saran Loki, tezgâhı yok edip dalları kendi elleriyle tutar; Zamanın Sonu'nda çoklu evrenin ağacı Yggdrasil olur.
+@ loki_2012=Zamanın Sonu'nda tahta oturur; sylvie=Zamanın Sonu'nda Loki'nin seçimine tanık olur; mobius=TVA'da Loki'nin tuttuğu dalları korumaya devam eder
+& end_of_time, loom
+< loki2.loom_fails = Tezgâhsız dalları tutmanın tek yolu.
+
+# --- The Marvels ---
+E marvels.entangle | 2025 | marvels | Güçler dolanıklaşır | Dar-Benn'in kuantum bileziği bir atlama noktasını yırtınca Carol, Monica ve Kamala her güç kullandıklarında yer değiştirmeye başlar.
+@ carol=Güç kullandığında Monica ve Kamala'yla yer değiştirmeye başlar; monica=Güç kullandığında Carol ve Kamala'yla yer değiştirmeye başlar; kamala=Güç kullandığında Carol ve Monica'yla yer değiştirmeye başlar; dar_benn=Kuantum bileziğin eşini bulup atlama noktasını yırtar
+& bangle, kree
+< msmarvel.mutant = Kamala ile Carol'ın yer değiştirmesi.
+< wv.monica = Monica'nın ışık gücü.
+E marvels.hala | 2025 | marvels | Hala'nın güneşi | Carol'ın yıllar önce Yüce Zekâ'yı yok etmesi Hala'yı iç savaşa ve güneşini söndürmeye sürüklemiştir; Dar-Benn başka gezegenlerin kaynaklarını çalar.
+@ carol=Kree halkının gözünde "Yok Edici"dir; dar_benn=Ölür
+& hala, kree
+< cm.truth = Carol'ın Yüce Zekâ'ya saldırısı.
+< marvels.entangle = Üçlü birlikte Dar-Benn'i durdurur.
+E marvels.monica_838 | ? | marvels | Monica başka bir evrende | Yırtığı kapatırken Monica, başka bir evrende annesinin süper kahraman Binary olduğu ve Beast'in bulunduğu bir dünyaya düşer.
+@ monica=Başka bir evrende annesinin süper kahraman Binary olduğu bir dünyada mahsur kalır
+& xmen
+< marvels.hala = Atlama noktası kapanırken.
+E marvels.young | 2025 | marvels | Kamala, Kate Bishop'u arar | Kamala bir ekip kurmak için Kate Bishop'un kapısını çalar.
+@ kamala=Kendi ekibini kurmak için Kate Bishop'un kapısını çalar; kate=Kamala'nın ekip teklifini dinler
+< hawkeye.ronin = Kate'in Hawkeye oluşu.
+
+# --- What If S2/S3 ---
+E whatif2.kahhori | 1600 | whatif2 | Kahhori | Tesseract'ın sömürgecilerden önce bir Mohawk topluluğuna düştüğü dünyada Kahhori güç kazanır.
+@ kahhori=Tesseract'ın enerjisine maruz kalıp güç kazanır; uatu=Kahhori'nin dünyasını Gözcü olarak izler
+& space
+> whatif2.strange = Kahhori, Strange Supreme'in hapishanesine düşenlerden biridir.
+E whatif2.strange | ? | whatif2 | Strange Supreme'in hapishanesi | Strange Supreme'in evrenleri koruma bahanesiyle kurduğu hapishaneden Captain Carter ve Kahhori kaçar.
+@ strange_supreme=Evrenleri koruma bahanesiyle kurduğu hapishaneyle yenilir; captain_carter=Strange Supreme'in hapishanesinden kaçışa öncülük eder; kahhori=Captain Carter'la birlikte hapishaneden kaçar
+< whatif1.guardians = Strange Supreme Muhafızlar'dandır.
+E whatif3.finale | ? | whatif3 | Gözcüler'in yargısı | Uatu'nun sürekli müdahaleleri Gözcüler arasında hesaplaşmaya dönüşür.
+@ uatu=Müdahaleleri yüzünden öbür Gözcülerle yüzleşir; strange_supreme=Gözcüler'le hesaplaşmada Uatu'nun yanında yer alır
+& watchers
+< whatif2.strange = Müdahaleler birikir.
+
+# --- Echo ---
+E echo.tamaha | 2025 | echo | Maya Tamaha'ya döner | Fisk'i vurduktan sonra Maya, Oklahoma'daki Choctaw ailesine sığınır; atalarının gücünü keşfeder.
+@ maya=Choctaw ailesinin yanında atalarından gelen gücü keşfeder
+< hawkeye.fisk = Maya, Fisk'i vurmuştur.
+E echo.fisk | 2025 | echo | Fisk geri döner, belediye başkanlığına göz diker | Maya, Fisk'in travmasıyla yüzleşip onu durdurur. Fisk, New York belediye başkanlığı seçimini izleyip aday olmaya karar verir.
+@ maya=Atalarının gücüyle Fisk'in çocukluk travmasına dokunup onu durdurur; kingpin=Belediye başkanlığı seçimini izleyip aday olmaya karar verir
+& nyc
+< echo.tamaha = Fisk onu bulur.
+
+# --- Deadpool & Wolverine ---
+E dw.anchor | 2024 | dw | Paradox evreni budamak ister | Logan'ın ölümünden sonra "çapa varlığını" kaybeden Earth-10005 çözülmektedir; TVA'dan Paradox süreci Zaman Yırtıcısı ile hızlandırmak ister.
+@ paradox=Zaman Yırtıcısı'yla Earth-10005'i hızla silmek ister; deadpool=Avengers'a katılmayı denemiş, reddedilmiştir; mobius=Paradox'un yetkisini aşmasından habersiz TVA'yı yönetir
+& tva
+~ fox
+< fox.logan = Logan'ın ölümü evrenin çapasını yok eder.
+< loki2.god = Loki sonrası yeniden düzenlenen TVA.
+E dw.variant | 2024 | dw | Deadpool bir Wolverine varyantı bulur | Wade, çapa yerine geçecek bir Logan arar ve kendi dünyasını hayal kırıklığına uğratmış bir Wolverine bulur.
+@ deadpool=Evrenini kurtaracak yeni bir çapa olarak başka bir Logan arar; wolverine_v=Kendi dünyasında X-Men'i yüzüstü bırakmanın yüküyle Deadpool'a katılır
+~ fox
+< dw.anchor = Evrenini kurtarmak için.
+E dw.void | 2024 | dw | Boşluk ve Cassandra Nova | Paradox ikiliyi Boşluk'a atar. Xavier'ın ikizi Cassandra Nova orayı yönetir; Elektra, Blade, Gambit, X-23 ve Johnny Storm gibi unutulmuş kahramanlar oradadır.
+@ cassandra=Xavier'ın Boşluk'taki ikizi olarak orayı yönetir; johnny_05=Öldürülür; elektra=Boşluk'taki direnişe katılıp Wade'e yardım eder; blade_snipes=Boşluk'taki direnişe katılıp Wade'e yardım eder; gambit=Boşluk'taki direnişe katılıp Wade'e yardım eder; x23=Boşluk'taki direnişe katılıp Logan'ı tanır
+& void
+< dw.variant = Paradox kontrolü kaybetmek istemez.
+?< loki1.void = Boşluk, TVA'nın budadıklarının çöplüğüdür.
+E dw.time_ripper | 2024 | dw | Zaman Yırtıcısı durdurulur | Wade ve Logan, Yırtıcı'nın enerjisini kendi bedenleriyle emer; Cassandra ölür, Paradox tutuklanır. Logan, Wade'in dünyasında kalır.
+@ deadpool=Zaman Yırtıcısı'nın enerjisini emip evrenini kurtarır; wolverine_v=Yeni bir aile bulur; cassandra=Ölür; paradox=Yetkisini aştığı için tutuklanır; mobius=Paradox'un tutuklanmasını sağlar
+& tva
+~ fox
+< dw.void = İkili Boşluk'tan kaçar.
+
+# --- Agatha All Along ---
+E agatha.road | 2024 | aaa | Cadıların Yolu | Westview'deki büyüsünden kurtulan Agatha, gizemli bir genç ve bir cadı topluluğuyla efsanevi Cadıların Yolu'na çıkar.
+@ agatha=Westview'de kaybettiği gücünü geri almak için Cadıların Yolu'na çıkar; billy=Teen adıyla yola katılır; rio=Ölüm olarak Agatha'nın peşindedir
+< wv.end = Wanda'nın büyüsü çözülür.
+E agatha.billy | 2024 | aaa | Billy'nin kimliği | Teen'in, Wanda'nın oğlu Billy'nin ruhunu bir kazada ölen bir gencin bedenine taşıdığı anlaşılır. Agatha ölür ve hayalet olarak kalır; Billy, Tommy'yi aramaya başlar.
+@ billy=Wanda'nın oğlu Billy'nin ruhunu taşıdığını hatırlar; agatha=Ölümle anlaşıp ölür ve hayalet olarak Billy'nin yanında kalır; rio=Ölüm olarak Agatha'yı yanına alır
+< agatha.road = Yol Billy'nin gücünü uyandırır.
+< wv.end = Wanda'nın çocukları kaybolmuştur.
+
+# --- Daredevil: Born Again S1 ---
+E ddba1.foggy | 2025 | ddba1 | Foggy'nin ölümü | Bullseye, Josie's barında Foggy'yi öldürür; Matt maskeyi bırakır.
+@ foggy=Ölür; bullseye=Josie's barında Foggy'yi vurup öldürür; matt=Foggy'nin ölümünden sonra maskeyi bırakır; karen=Foggy'nin ölümüne tanık olur
+< ddn.s3 = Bullseye'ın kökeni.
+E ddba1.mayor | 2025 | ddba1 | Fisk belediye başkanı olur | Wilson Fisk New York belediye başkanı seçilir ve kanunsuzlara karşı özel bir görev gücü kurar.
+@ kingpin=New York belediye başkanı seçilip kanunsuzlara karşı görev gücü kurar; matt=Fisk'in belediye başkanlığına avukat olarak karşı durur
+& nyc
+< echo.fisk = Fisk aday olmaya karar vermişti.
+E ddba1.muse | 2025 | ddba1 | Muse ve Punisher | Seri katil Muse ortaya çıkar; Matt yeniden kostümü giyer. Polisler Punisher sembolünü kullanmaya başlar; Frank Castle yakalanıp gizli bir tesiste tutulur.
+@ matt=Seri katil Muse'u durdurmak için Daredevil kostümünü yeniden giyer; muse=Öldürülür; punisher=Gizli bir tesiste tutulur, sonra oradan kaçar
+< ddba1.foggy = Matt'in yası.
+E ddba1.army | 2025 | ddba1 | Matt bir ordu kurar | Fisk sıkıyönetime benzer bir düzen kurarken Matt, Hell's Kitchen'da direniş için bir ordu toplamaya başlar.
+@ matt=Hell's Kitchen'da Fisk'e karşı bir direniş ordusu toplar; kingpin=Görev gücüyle şehri sıkıyönetim düzenine sokar; karen=Matt'in Fisk'e karşı direnişine katılır
+< ddba1.mayor = Fisk'in görev gücü.
+< ddba1.muse = Matt yeniden sahadadır.
+
+# --- Brave New World ---
+E bnw.ross | 2025 | bnw | Başkan Ross ve Göksel Ada | Başkan Ross, Tiamut'un Hint Okyanusu'ndaki cesedinden çıkan adamantiyum için uluslararası anlaşma ister; Isaiah suikast girişimiyle suçlanır.
+@ ross=ABD Başkanı olarak Göksel Ada'daki adamantiyum için anlaşma ister; sam=Yeni Captain America olarak Başkan Ross'la çalışmayı kabul eder; isaiah=Zihni kontrol edilip Başkan'a suikast girişiminde kullanılır
+& serum
+< eternals.unimind = Tiamut'un taşlaşmış bedeni.
+> bnw.leader = Ross'un Başkan olması Sterns'ün intikam planını harekete geçirir.
+E bnw.leader | 2025 | bnw | Samuel Sterns'ün planı | Yıllardır tutsak tutulan Sterns, zihin kontrolüyle Ross'u yıkmak ister; Ross'a verdiği haplar onu Red Hulk'a dönüştürmektedir.
+@ sterns=Ross'tan intikam almak için zihin kontrolüyle bir plan kurar; ross=Sterns'ün verdiği haplarla gizlice Red Hulk'a dönüşmektedir
+< ih.sterns = Banner'ın kanıyla dönüşen Sterns.
+E bnw.red_hulk | 2025 | bnw | Red Hulk Beyaz Saray'da | Ross, Red Hulk'a dönüşür; Sam onu durdurur. Ross istifa edip Raft'a girer, Sam Avengers'ı yeniden kurmaya karar verir. Sterns başka Dünyalar'ın geleceği konusunda uyarır.
+@ ross=Red Hulk olur, hapse girer; sam=Avengers'ı yeniden kurmak ister; sterns=Çoklu evren uyarısı yapar; betty=Babası Ross'u Raft'ta ziyaret eder
+& avengers
+< bnw.leader = Sterns'ün tetiklediği dönüşüm.
+< fatws.cap = Sam'in Captain America oluşu.
+
+# --- Thunderbolts* ---
+E tbolts.vault | 2025 | tbolts | O.X.E. kasasında tuzak | Valentina, suç izlerini silmek için Yelena, Walker, Ghost ve Taskmaster'ı aynı kasaya gönderir; Taskmaster ölür, Bob bulunur.
+@ valentina=Suç izlerini silmek için ajanlarını aynı kasaya gönderip tuzak kurar; yelena=Valentina'nın tuzağına düşüp öbür ajanlarla karşılaşır; walker=Valentina'nın tuzağına düşüp öbür ajanlarla karşılaşır; ghost=Valentina'nın tuzağına düşüp öbür ajanlarla karşılaşır; taskmaster=Ölür; bob=Sentry projesinin tek kurtulanı
+& new_avengers
+< bw.yelena_val = Yelena, Valentina için çalışmaktadır.
+< fatws.walker = Walker Valentina'nın adamıdır.
+< aw.janet = Ghost iyileşmiştir.
+E tbolts.void | 2025 | tbolts | Void New York'u gölgeye boğar | Sentry'ye dönüşen Bob'un karanlık yüzü Void, insanları utanç odalarına hapseder. Yelena karanlığa girip Bob'u kurtarır.
+@ bob=Karanlık yüzü Void'e dönüşür, Yelena tarafından kurtarılır; yelena=Void'in karanlığına girip Bob'u yalnızlığından çıkarır; red_guardian=New York'ta sivilleri Void'den korur; bucky=Ekibe katılıp Void'e karşı savaşır; walker=Sivilleri gölgelerden kurtarır; ghost=Sivilleri gölgelerden kurtarır
+& nyc
+< tbolts.vault = Valentina Bob'u silaha dönüştürür.
+E tbolts.new_avengers | 2025 | tbolts | "Yeni Avengers" | Valentina ekibi kamuoyuna "Yeni Avengers" diye tanıtır. On dört ay sonra Fantastic Four'un gemisi Dünya'ya girer.
+@ valentina=Ekibi kamuoyuna "Yeni Avengers" olarak tanıtıp sahiplenir; yelena=Yeni Avengers'ın yüzü olur; bucky=Yeni Avengers'ın üyesi olur
+& new_avengers, fantastic4
+< tbolts.void = Ekip New York'u kurtarır.
+< bnw.red_hulk = Avengers yeniden kurulmamıştır; boşluk doldurulur.
+
+# --- Ironheart ---
+E ironheart.hood | 2025 | ironheart | Riri ve Hood | MIT'den atılan Riri, para için Parker Robbins'in çetesine katılır; Hood'un pelerininin şeytani bir kaynağı vardır.
+@ riri=Yeni zırhını finanse eder; hood=Büyülü pelerinle Riri'nin katıldığı çeteyi yönetir
+< wf.shuri_bp = Riri Wakanda'dan döner.
+E ironheart.mephisto | 2025 | ironheart | Mephisto ile anlaşma | Hood'u durduran Riri, Mephisto'nun teklifiyle karşılaşır ve bir anlaşma yapar.
+@ riri=Mephisto'nun teklifini kabul edip onunla anlaşma yapar; mephisto=Hood'un pelerininin kaynağı olarak Riri'nin karşısına çıkar; hood=Riri'ye yenilir
+< ironheart.hood = Pelerinin kaynağı Mephisto'dur.
+
+# --- X-Men '97 S1 ---
+E x97.genosha | 1997 | x97s1 | Genosha katliamı | Mutantların yurdu Genosha'ya dev bir Sentinel saldırır; Gambit ölür.
+@ magneto_97=Genosha'nın lideri olarak saldırıda yaralanır; gambit=Ölür; bastion=Genosha'ya saldıran Sentinel'in arkasındadır
+& xmen
+E x97.emp | 1997 | x97s1 | Magneto dünyayı karartır | Magneto, dünya çapında bir manyetik darbeyle teknolojiyi kapatır.
+@ magneto_97=Dünya çapında manyetik darbeyle teknolojiyi kapatır; cyclops_97=Magneto'ya karşı X-Men'i yönetir
+< x97.genosha = Katliamın intikamı.
+E x97.scatter | 1997 | x97s1 | X-Men zamana savrulur | Bastion'ın yenilgisinin ardından X-Men'in bir kısmı zamanın farklı noktalarına savrulur; geleceğe Apocalypse gölgesi düşer.
+@ cyclops_97=Bastion'la savaştan sonra zamana savrulur; morph=Bastion'la son savaşta yer alır; apocalypse_97=Savrulan X-Men'in karşısına çıkar; bastion=X-Men'e yenilir
+< x97.emp = Son savaş.
+
+# --- Your Friendly Neighborhood Spider-Man ---
+E yfnsm.osborn | 2025 | yfnsm1 | Peter, Osborn'un stajyeri | Bu evrende Peter Parker'ı ısıran örümcek bir anomaliden gelir; Peter, Norman Osborn'un yanında staja başlar.
+@ peter_yf=Bir anomaliden gelen örümceğin ısırmasıyla Spider-Man olur; norman_yf=Peter'ı stajyer olarak yanına alır

@@ -1,0 +1,85 @@
+# English overlay. O = universe/entity, C = character, P = production, E = event, R = role (event@char), T = trigger reason (from>to)
+O mcu | Sacred Timeline (Earth-616) | The MCU's main timeline, guarded for ages by the TVA.
+O u838 | Earth-838 | The Illuminati-run universe Strange visits in Multiverse of Madness.
+O u828 | Earth-828 | The Fantastic Four's retro-futurist 1960s world.
+O raimi | Raimi universe (Earth-96283) | Tobey Maguire's Spider-Man and Sam Raimi's trilogy.
+O webb | Webb universe (Earth-120703) | Andrew Garfield's Spider-Man and the Amazing Spider-Man films.
+O ssu | Sony's Spider-Man Universe | Venom and Sony's Spider-Man-less villain films.
+O fox | Fox X-Men universe (Earth-10005) | The world of Fox's X-Men and Deadpool films.
+O ff05 | Fox Fantastic Four universe | The 2005–2007 Fantastic Four films.
+O dd03 | Fox Daredevil universe | Daredevil (2003) and Elektra (2005).
+O blade98 | Blade trilogy universe | The 1998–2004 Blade films.
+O whatif | What If…? universes | Alternate timelines watched by Uatu the Watcher.
+O zombie | Zombie universe | What If's zombie-outbreak world, setting of Marvel Zombies.
+O carter | Captain Carter universe | The world where Peggy Carter takes the serum instead of Steve.
+O x97 | X-Men '97 universe | The universe where the 90s animated series continues.
+O yfnsm | Your Friendly Neighborhood Spider-Man universe | Animated universe where Peter grows up beside Norman Osborn.
+O aos | Agents of S.H.I.E.L.D. timeline | The ABC series' branch, with a debated tie to the main line.
+O animverse | Spider-Verse | Sony's animated Spider-Verse multiverse.
+O avengers | Avengers | Team of Earth's mightiest heroes.
+O shield | S.H.I.E.L.D. | International intelligence and security agency.
+O hydra | HYDRA | Organization born of Nazi science that infiltrated S.H.I.E.L.D.
+O tva | TVA | Time Variance Authority; prunes the timeline.
+O guardians | Guardians of the Galaxy | The galaxy's outlaw heroes.
+O ten_rings | Ten Rings organization | Wenwu's thousand-year-old criminal empire.
+O kamar_taj | Kamar-Taj | Temple and order of the masters of the mystic arts.
+O wakanda | Wakanda | Hidden, vibranium-rich African nation.
+O damage_control | Department of Damage Control (DODC) | Government agency that cleans up after superhuman incidents.
+O sword | S.W.O.R.D. | Government agency for space threats.
+O flag_smashers | Flag Smashers | Post-Blip super soldiers who want a borderless world.
+O kree | Kree Empire | Empire ruled by the Supreme Intelligence from Hala.
+O skrull | Skrulls | Shape-shifting race left without a homeworld.
+O nova | Nova Corps | Xandar's galactic police.
+O ravagers | Ravagers | Space pirates, Yondu among them.
+O eternals | Eternals | Immortals placed on Earth by the Celestials.
+O celestials | Celestials | Cosmic beings that use planets as seeds.
+O illuminati | Illuminati (838) | Earth-838's council of heroes.
+O new_avengers | Thunderbolts* / New Avengers | Team that starts in Valentina's hands and finds its own way.
+O hand | The Hand | Ancient criminal order chasing immortality.
+O xmen | X-Men | Charles Xavier's team of mutants.
+O fantastic4 | Fantastic Four | The team of Reed, Sue, Johnny and Ben.
+O kang_council | Council of Kangs | Multiversal council of Kang variants.
+O watchers | Watchers | Beings sworn only to observe the multiverse.
+O red_room | Red Room | Secret program that trains girls as Black Widows.
+O aim | A.I.M. | Aldrich Killian's science organization.
+O talokan | Talokan | Namor's underwater kingdom.
+O asgard | Asgard | Odin's realm; destroyed in Ragnarok.
+O new_asgard | New Asgard | The Asgardians' new home in Norway.
+O sakaar | Sakaar | The garbage world of the universe; the Grandmaster's planet.
+O titan | Titan | Thanos's ruined home planet.
+O vormir | Vormir | Planet where the Soul Stone is hidden.
+O xandar | Xandar | Capital of the Nova Empire.
+O knowhere | Knowhere | Mining colony built inside a Celestial's skull.
+O sokovia | Sokovia | Small Eastern European country.
+O hala | Hala | Home planet of the Kree Empire.
+O ego_planet | Ego's planet | A planet that is a Celestial's own body.
+O nyc | New York | The city where heroes clash most.
+O wundagore | Mount Wundagore | Birthplace of the Darkhold, collapsed on Wanda.
+O westview | Westview | The town Wanda turned into a sitcom.
+O quantum | Quantum Realm | Subatomic world where time and scale break down.
+O void | The Void | Dump at the End of Time for everything the TVA prunes.
+O end_of_time | End of Time | He Who Remains' citadel; later Loki's throne.
+O ta_lo | Ta Lo | Hidden village of mythical creatures.
+O madripoor | Madripoor | Port city of criminals.
+O dark_dimension | Dark Dimension | Dormammu's dimension.
+O space | Space Stone (Tesseract) | One of the six Infinity Stones.
+O mind | Mind Stone | Stone in the Scepter, later in Vision's forehead.
+O reality | Reality Stone (Aether) | Liquid-form Infinity Stone.
+O power | Power Stone (Orb) | Infinity Stone that can burn planets.
+O time | Time Stone | Stone kept in the Eye of Agamotto.
+O soul | Soul Stone | Stone taken in exchange for a loved one's life.
+O gauntlet | Infinity Gauntlet | Glove that lets the six stones be used together.
+O mjolnir | Mjölnir | Thor's hammer; only the worthy can lift it.
+O stormbreaker | Stormbreaker | Axe forged in Nidavellir.
+O cap_shield | Captain America's shield | Vibranium shield passed from Steve to Sam.
+O serum | Super Soldier Serum | Erskine's formula and its copies.
+O vibranium | Vibranium | Metal from the meteorite that fell on Wakanda.
+O darkhold | Darkhold | Book of cursed spells.
+O rings | Ten Rings | Rings granting Wenwu immortality and power.
+O pym | Pym Particles | Particles that change size and open the Quantum Realm.
+O loom | Temporal Loom | Machine that weaves timelines.
+O symbiote | Venom symbiote | Alien organism in search of a host.
+O bangle | Kamala's bangle | Ancient bangle sought by the Clandestines.
+O scarab | Scarab | Golden scarab, key to Ammit's tomb.
+O arc | Arc reactor | Energy source in Tony's chest.
+O nexus | Nexus event | A deviation the TVA prunes; the start of a branch.

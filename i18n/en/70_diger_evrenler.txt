@@ -1,0 +1,118 @@
+P ddn | Daredevil (Netflix, 3 seasons)
+P blade_p | Blade trilogy
+E ddn.s1 | The devil of Hell's Kitchen | Blind lawyer Matt Murdock wages war on Fisk's criminal network by night in a mask; Fisk goes to prison.
+R ddn.s1@matt | Wages war on Fisk's criminal network as a masked vigilante
+R ddn.s1@kingpin | Is arrested on the evidence Matt gathers
+R ddn.s1@karen | Finds the evidence exposing Fisk's crimes
+R ddn.s1@foggy | Founds Nelson & Murdock with Matt
+T av1.nyc>ddn.s1 | Hell's Kitchen is being rebuilt after the Battle of New York.
+E ddn.s3 | Fisk's return and Bullseye's birth | Fisk gets out of prison and turns FBI agent Dex into his weapon; Matt sends Fisk back to prison.
+R ddn.s3@kingpin | Gets out, turns FBI agent Dex into his weapon, then goes back to prison
+R ddn.s3@bullseye | Is born
+R ddn.s3@matt | Teams up with Karen and Foggy to send Fisk back to prison
+R ddn.s3@karen | Becomes Fisk's target and helps Matt
+R ddn.s3@foggy | Leads the legal fight against Fisk
+T ddn.s1>ddn.s3 | Fisk's imprisonment.
+E jj.kilgrave | Jessica and Kilgrave | Detective Jessica Jones confronts Kilgrave, who wrecked her life with mind control, and kills him.
+R jj.kilgrave@jessica | Kills Kilgrave, who controlled her mind
+R jj.kilgrave@luke | Meets Jessica and helps her
+E lc.harlem | Harlem's hero | Luke Cage protects his neighborhood from Harlem's crime bosses.
+R lc.harlem@luke | Protects Harlem from crime bosses with his bulletproof body
+E ifist.danny | The Iron Fist returns | Believed dead, Danny Rand returns from K'un-Lun as the Iron Fist and uncovers the Hand.
+R ifist.danny@danny | Returns from K'un-Lun as the Iron Fist after years presumed dead
+E def.midland | Midland Circle | The four heroes unite against the Hand; Matt is buried with Elektra in the collapsing building and believed dead.
+R def.midland@matt | Is buried with Elektra under the collapsing building and presumed dead
+R def.midland@jessica | Joins the team against the Hand
+R def.midland@luke | Joins the team against the Hand
+R def.midland@danny | Joins the team as the Iron Fist the Hand is after
+R def.midland@elektra | The assassin the Hand resurrected and turned into a weapon
+T ddn.s1>def.midland | Matt's score with the Hand.
+T jj.kilgrave>def.midland | Jessica joins the team.
+T lc.harlem>def.midland | Luke joins the team.
+T ifist.danny>def.midland | The Hand's plan.
+E pun.origin | Frank Castle's war | Uncovering the military conspiracy behind his family's murder, Frank takes revenge as the Punisher.
+R pun.origin@punisher | Unravels the conspiracy that killed his family and takes revenge
+R pun.origin@karen | Helps Frank expose the truth
+T ddn.s1>pun.origin | Frank first appears in Daredevil season 2.
+T pun.origin>ddba1.muse | The Netflix-era Frank Castle reappears in Born Again.
+E aos.tahiti | Coulson's resurrection | In the ABC series, Coulson is revived through the secret TAHITI program; over time the show drifts from the main line.
+R aos.tahiti@coulson | Is revived through the TAHITI program
+R aos.tahiti@daisy | Joins Coulson's team
+T av1.coulson>aos.tahiti | His death in New York.
+E carter.ssr | Peggy after the war | Working at the SSR, Peggy Carter clears Howard Stark's name; the foundations of S.H.I.E.L.D. are laid.
+R carter.ssr@peggy | Works in secret at the SSR to clear Howard's name
+R carter.ssr@howard | Is accused when his weapons are stolen and asks Peggy for help
+T cafa.valkyrie>carter.ssr | Losing Steve.
+E fox.school | Xavier's school and Magneto | The fight over the mutants' future between Xavier's X-Men and Magneto's Brotherhood; Jean returns as the Phoenix.
+R fox.school@xavier_fox | Leads the X-Men to protect mutants
+R fox.school@magneto_fox | Fights for mutant supremacy with the Brotherhood
+R fox.school@wolverine_fox | Joins the X-Men while searching for his past
+R fox.school@jean_fox | Returns with the Phoenix's power
+E fox.firstclass | Charles and Erik part ways | In the Cuban Missile Crisis, young Charles and Erik fight side by side, then split.
+R fox.firstclass@xavier_fox | Fights alongside Erik in the Cuban crisis and is wounded
+R fox.firstclass@magneto_fox | Splits from Charles after the Cuban crisis
+E fox.dofp | Days of Future Past: time is rewritten | From a future destroyed by Sentinels, Logan's mind is sent back to 1973; history changes and a new timeline is born.
+R fox.dofp@wolverine_fox | Has his mind sent to 1973 and changes history
+R fox.dofp@xavier_fox | His younger self trusts Logan and helps change the future
+R fox.dofp@magneto_fox | His younger self fights the Sentinel program
+T fox.firstclass>fox.dofp | Young Charles and Erik.
+T fox.school>fox.dofp | The future of the original team.
+E fox.dp1 | Wade Wilson becomes Deadpool | Lured to Weapon X by the promise of a cancer cure, Wade gains immortality and a ruined face; later he uses Cable's time device.
+R fox.dp1@deadpool | Is born
+E fox.logan | Logan's death | The aging Logan dies protecting his daughter Laura; an X is placed on his grave.
+R fox.logan@wolverine_fox | Dies
+R fox.logan@x23 | Survives thanks to Logan's sacrifice
+R fox.logan@xavier_fox | Dies
+T fox.dofp>fox.logan | The future of the new timeline.
+E fox.phoenix | Dark Phoenix | Jean absorbs a cosmic force in space and loses control.
+R fox.phoenix@jean_fox | Absorbs a cosmic force in space and becomes the Phoenix
+T fox.dofp>fox.phoenix | The new timeline.
+E ff05.origin | Fox's Fantastic Four | A cosmic storm transforms four astronauts; in the second film the Silver Surfer and Galactus arrive.
+R ff05.origin@johnny_05 | Becomes the Human Torch in a cosmic storm
+T ff05.origin>dw.void | Fox's Johnny Storm has been pruned into the Void.
+E dd03.elektra | Elektra dies and returns | Killed by Bullseye, Elektra returns in the second film as a resurrected assassin.
+R dd03.elektra@elektra | Is killed by Bullseye, then returns as a resurrected assassin
+T dd03.elektra>dw.void | Garner's Elektra lives in the Void.
+E blade98.hunter | Blade the vampire hunter | Half-human, half-vampire Blade fights the vampire race.
+R blade98.hunter@blade_snipes | Fights the vampire race as a half-vampire
+T blade98.hunter>dw.void | Snipes's Blade lives in the Void.
+E raimi.goblin | Norman Osborn becomes the Goblin | In the Raimi universe, Norman Osborn becomes the Goblin with an experimental serum; his fight with Peter ends with his own glider killing him.
+R raimi.goblin@goblin | Dies
+R raimi.goblin@peter_raimi | Becomes Spider-Man after a spider bite and fights the Goblin
+T raimi.goblin>nwh.villains | The Goblin is pulled into the main line from just before his death.
+E raimi.ock | The end of Doc Ock | Otto dies drowning his fusion reactor in the river. No Way Home pulls him from just before that moment.
+R raimi.ock@ock | Dies
+R raimi.ock@peter_raimi | Persuades Doc Ock to shut down the reactor
+T raimi.ock>nwh.villains | The villains are pulled from just before their deaths.
+E raimi.sandman | Sandman and the black suit | Peter turns dark in the black symbiote suit; he makes peace with Sandman.
+R raimi.sandman@peter_raimi | Turns dark in the black symbiote suit, then breaks free of it
+R raimi.sandman@sandman | Fights Peter and finally makes peace with him
+T raimi.sandman>nwh.villains | Sandman is also pulled into the main line by Strange's spell.
+E webb.gwen | Gwen Stacy's death | Fighting Electro and the Goblin, Peter fails to catch Gwen as she falls.
+R webb.gwen@gwen | Dies
+R webb.gwen@peter_webb | Fails to catch Gwen as she falls and loses her
+R webb.gwen@electro | Dies
+R webb.gwen@lizard | His fight with Peter in the first film is in the past
+T webb.gwen>nwh.three_peters | Catching MJ years later answers this wound.
+T webb.gwen>nwh.villains | Electro is pulled from just before his death in the Webb universe.
+E ven2.credit | Eddie is pulled into another universe | In the end scene, Eddie and Venom are pulled from a hotel room into another universe by Strange's spell.
+R ven2.credit@eddie | Is pulled from a hotel room into another universe by Strange's spell
+T nwh.spell>ven2.credit | Strange's spell goes wrong.
+T ven2.credit>nwh.venom | Eddie lands on the main line.
+E morb.vulture | The Vulture lands in the SSU | Strange's spell throws Adrian Toomes into Sony's universe, where he meets Morbius.
+R morb.vulture@vulture | Is thrown into Sony's universe by Strange's spell
+R morb.vulture@morbius | Meets the Vulture in the new universe
+T nwh.forget>morb.vulture | The spell displaces those who know Spider-Man.
+E ven3.end | The end of Venom | Back in his universe from the main line, Eddie loses Venom to Knull's hunters.
+R ven3.end@eddie | Loses Venom to Knull's hunters
+T nwh.venom>ven3.end | Eddie was sent back to his universe.
+E itsv.miles | Miles Morales becomes Spider-Man | When Kingpin's collider opens the universes, Miles meets different Spider-People.
+R itsv.miles@miles | Becomes Spider-Man after a spider bite
+R itsv.miles@gwen_sv | Comes from another universe and guides Miles
+E atsv.society | The Spider-Society and canon events | Miles defies Miguel O'Hara's Spider-Society rule of "canon events"; it ends with the Spot and Earth-42.
+R atsv.society@miles | Defies the Spider-Society's "canon event" rule
+R atsv.society@miguel | Tries to stop Miles to protect canon events
+R atsv.society@gwen_sv | Brings Miles to the Spider-Society
+R atsv.society@spot | Grows stronger by punching holes between universes
+T itsv.miles>atsv.society | Miles's origin.
+T nwh.spell>atsv.society | The Society mentions breaks in other universes caused by a spell.

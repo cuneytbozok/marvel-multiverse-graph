@@ -1,0 +1,149 @@
+P ddba2 | Daredevil: Born Again (Season 2)
+P x97s2 | X-Men '97 (Season 2)
+P doomsday | Avengers: Doomsday (December 18, 2026)
+P secretwars | Avengers: Secret Wars (December 17, 2027)
+E ffs.origin | The birth of the Fantastic Four | On Earth-828, four astronauts are exposed to cosmic rays and become the world's beloved heroes.
+R ffs.origin@reed | Gains a stretching body from the cosmic rays
+R ffs.origin@sue | Gains invisibility and force fields from the cosmic rays
+R ffs.origin@johnny | Gains a flaming body from the cosmic rays
+R ffs.origin@ben | Becomes the stone-bodied Thing from the cosmic rays
+E ffs.surfer | The Silver Surfer heralds Galactus | Shalla-Bal announces Earth will be Galactus's meal. Galactus asks for the unborn Franklin in exchange for sparing Earth.
+R ffs.surfer@shalla | Announces Earth's end as Galactus's herald
+R ffs.surfer@galactus | Asks for Franklin in exchange for sparing Earth
+R ffs.surfer@sue | Refuses Galactus's demand while pregnant with Franklin
+R ffs.surfer@reed | Takes the team into space to face Galactus
+T ffs.origin>ffs.surfer | The team goes to space.
+E ffs.franklin | Franklin is born in space | Sue gives birth in space during the escape. Baby Franklin turns out to have a cosmic power.
+R ffs.franklin@franklin | Is born
+R ffs.franklin@sue | Gives birth in space while fleeing Galactus
+R ffs.franklin@reed | Tries to protect his newborn son from Galactus
+R ffs.franklin@johnny | Protects the ship during the escape
+R ffs.franklin@ben | Supports Sue through the birth during the escape
+T ffs.surfer>ffs.franklin | The escape.
+E ffs.galactus_falls | Galactus is driven back | Sue pushes Galactus toward a portal with her power; Shalla-Bal pushes him through and goes with him. Franklin's touch brings back Sue, who died spending her power.
+R ffs.galactus_falls@sue | Dies pushing Galactus away and comes back through Franklin's touch
+R ffs.galactus_falls@shalla | Pushes Galactus through the portal and goes with him
+R ffs.galactus_falls@galactus | Is pushed through a portal to a far corner of space
+R ffs.galactus_falls@franklin | Brings his mother back to life with a touch
+R ffs.galactus_falls@johnny | Persuades Shalla-Bal to turn against Galactus
+T ffs.franklin>ffs.galactus_falls | Galactus comes to Earth.
+E ffs.doom | Doom and Franklin | In a scene set years later, Sue finds Doctor Doom beside Franklin; Doom's mask is in the child's hands.
+R ffs.doom@doom | Appears beside Franklin
+R ffs.doom@franklin | Is seen holding Doom's mask
+R ffs.doom@sue | Finds Doom beside her son
+T ffs.galactus_falls>ffs.doom | Franklin's power has been noticed.
+E ffs.crossing | The Fantastic Four cross into the main line | In the end scene of Thunderbolts*, the Fantastic Four's ship enters Earth-616.
+R ffs.crossing@reed | Crosses into Earth-616 with his team
+R ffs.crossing@sue | Crosses into Earth-616 with her team
+R ffs.crossing@johnny | Crosses into Earth-616 with his team
+R ffs.crossing@ben | Crosses into Earth-616 with his team
+T ffs.galactus_falls>ffs.crossing | The team has saved its own universe.
+T tbolts.new_avengers>ffs.crossing | The ship enters the New Avengers' world.
+E eow.hatut | Hatut Zeraze missions | Wakanda's War Dogs recover vibranium artifacts scattered around the world throughout history; one story is set at Troy.
+R eow.hatut@okoye | Carries on the Hatut Zeraze tradition today
+E mz.survivors | Survivors in the zombie world | Years after the outbreak, Kamala, Kate, Yelena and Red Guardian set out hoping for a cure.
+R mz.survivors@kamala_z | Leads the group that sets out in the zombie world hoping for a cure
+T whatif1.zombies>mz.survivors | The outbreak starts in What If.
+E mz.queen | The Queen of the Dead wins | Zombified Wanda seizes the Hulk's stone energy; Kamala is trapped in an illusion. The Nova Corps quarantines Earth.
+R mz.queen@wanda_z | Seizes the Hulk's stone energy and wins with her zombie army
+R mz.queen@kamala_z | Is trapped in a perfect illusion created by Wanda
+T mz.survivors>mz.queen | The last battle at Kamar-Taj.
+E wm.simon | Simon hides his powers | Actor Simon Williams hides his powers to land a role in Von Kovak's Wonder Man film; Damage Control is watching people with powers.
+R wm.simon@simon | Hides his powers to get a role in the Wonder Man film
+R wm.simon@trevor | Approaches him as a Damage Control informant
+T im3.trevor>wm.simon | Trevor Slattery's acting past.
+T shangchi.talo>wm.simon | Trevor has come back from Ta Lo.
+E wm.set | The set is destroyed | Simon loses control of his power and wrecks the film set; Trevor takes the blame and goes to prison.
+R wm.set@simon | Loses control of his power and wrecks the film set
+R wm.set@trevor | Takes the blame for the destroyed set and goes to prison
+T wm.simon>wm.set | The pressure builds.
+E wm.escape | Simon rescues Trevor | As the film becomes a hit, Simon uses his power deliberately for the first time; he breaks through the prison and flies off with Trevor.
+R wm.escape@simon | Uses his power on purpose for the first time and flies out through the prison
+R wm.escape@trevor | Is rescued from prison by Simon
+T wm.set>wm.escape | Guilt.
+E ddba2.trial | Karen's trial | As Fisk's martial law goes on, Karen is put on trial; Jessica Jones returns and White Tiger steps in.
+R ddba2.trial@karen | Is put on trial under Fisk's order
+R ddba2.trial@jessica | Joins Matt against Fisk
+R ddba2.trial@white_tiger | Steps in as White Tiger with her uncle's amulet
+R ddba2.trial@kingpin | Watches Karen's trial as mayor
+T ddba1.army>ddba2.trial | The resistance grows.
+E ddba2.reveal | "I am Daredevil" | Matt reveals himself as Daredevil at a televised trial and is arrested. Fisk agrees to leave office and avoids prosecution; Bullseye takes aim at him. Luke Cage shows up at Jessica's office.
+R ddba2.reveal@matt | Reveals his identity and goes to prison
+R ddba2.reveal@kingpin | Agrees to give up the mayor's office to avoid prosecution
+R ddba2.reveal@bullseye | Takes aim at Fisk outside the courthouse
+R ddba2.reveal@luke | Returns at Jessica's office at season's end
+R ddba2.reveal@jessica | Reunites with Luke Cage at her old office
+T ddba2.trial>ddba2.reveal | The trial turns into a stage.
+E olk.gnucci | Ma Gnucci's bounty | The matriarch of the Gnucci family puts a bounty on Frank and exposes where he lives. Frank survives with the backing of Little Sicily and leaves a flower on his daughter's grave.
+R olk.gnucci@punisher | Finds a new purpose
+R olk.gnucci@ma_gnucci | Flees after her bounty on Frank fails
+T ddba1.muse>olk.gnucci | Frank has escaped the secret facility.
+E x97s2.apocalypse | Apocalypse at three points in time | Scattered through time, the X-Men face different faces of Apocalypse in the ancient past, the present and the far future.
+R x97s2.apocalypse@apocalypse_97 | Confronts the X-Men at three different points in time
+R x97s2.apocalypse@cyclops_97 | Tries to bring the scattered team back together
+T x97.scatter>x97s2.apocalypse | The X-Men have been scattered.
+E bnd.alone | The forgotten Spider-Man | Four years after No Way Home, Peter protects New York in a loneliness no one remembers, and tracks a new threat.
+R bnd.alone@peter | Protects New York alone, remembered by no one
+R bnd.alone@mj | Peter watches her from afar
+R bnd.alone@ned | Goes on with his life without remembering Peter
+T nwh.forget>bnd.alone | Strange's spell.
+T bnd.alone>bnd.jean | Peter's solo investigation leads him to Jean and Damage Control.
+E bnd.jean | Jean Grey and Damage Control | Damage Control, under Bill Metzger, is experimenting on a young telepath named Jean Grey; her sister Sara died in the same experiments. Jean's power takes over the ninjas of the Hand.
+R bnd.jean@jean_mcu | Is experimented on in Damage Control's lab
+R bnd.jean@metzger | The Damage Control director running the experiments on Jean
+R bnd.jean@peter | Traces Jean's power to Damage Control
+T wm.escape>bnd.jean | Damage Control is hunting people with powers.
+E bnd.hulk | Banner loses control | Bruce Banner's control slips and the Hulk becomes a danger in the city again.
+R bnd.hulk@bruce | Loses control of the Hulk and becomes a danger in the city
+R bnd.hulk@peter | Faces the out-of-control Hulk
+T bnd.jean>bnd.hulk | The chaos grows.
+T bnd.hulk>bnd.final | The chaos carries into the final showdown.
+E bnd.final | Peter takes Frank's bullet | As Jean is about to kill Metzger, Frank Castle fires at her; Peter takes the bullet in the back. A memory of May in Peter's mind calms Jean; she leaves the city and Damage Control is investigated.
+R bnd.final@peter | Takes the bullet Frank fires at Jean in the back and survives
+R bnd.final@punisher | Fires, then sneaks Peter out of the hospital
+R bnd.final@jean_mcu | Is calmed by the memory of May in Peter's mind and leaves the city
+R bnd.final@metzger | Escapes Jean's rage, while his department is put under investigation
+T bnd.jean>bnd.final | Peter goes to rescue Jean.
+T olk.gnucci>bnd.final | Frank's new purpose.
+T nwh.may>bnd.final | May's legacy.
+E bnd.ned | The secret handshake | Peter runs into Ned in a shop; Ned doesn't recognize him but does their secret handshake on instinct.
+R bnd.ned@peter | Runs into Ned in a shop
+R bnd.ned@ned | Seems to remember something
+T nwh.forget>bnd.ned | A crack in the spell.
+E bnd.space | Spider-Man in space | Ned's tracker shows Spider-Man's location first in New York, then in space.
+R bnd.space@peter | His location shows up in space on the tracker
+T bnd.final>bnd.space | The story ties into the coming conflict.
+E vq.tommy | Vision and Tommy | With his memories back, White Vision rebuilds himself and finds Tommy; Tommy accepts he is Wanda's son.
+R vq.tommy@white_vision | Finds Tommy while rebuilding himself with his memories
+R vq.tommy@tommy | Accepts he is Wanda's son and grows stronger as Speed
+T wv.white_vision>vq.tommy | White Vision had flown off with his memories.
+T agatha.billy>vq.tommy | Billy is searching for his brother.
+E vq.client | The Client: Virgil Horton | The Client hunting Vision turns out to be Virgil Horton, grandson of Phineas Horton; Ultron and Jocasta are part of his game.
+R vq.client@virgil | Runs the plan as the Client hunting Vision, and dies in the end
+R vq.client@ultron | Resurfaces in Virgil's game
+R vq.client@jocasta | Rejects Virgil and dies
+R vq.client@white_vision | Becomes the Client's target
+T vq.tommy>vq.client | He follows Vision's trail.
+T aou.battle>vq.client | What's left of Ultron.
+E vq.forever | Vision returns | Vision dies in the London battle; Billy and Tommy combine their powers and bring him back. Vision stops Ultron with a family bond; E.D.I.T.H., F.R.I.D.A.Y. and the other AIs are freed.
+R vq.forever@white_vision | Comes back as the true Vision
+R vq.forever@billy | Combines powers with his brother Tommy to bring Vision back
+R vq.forever@tommy | Combines powers with his brother Billy to bring Vision back
+R vq.forever@ultron | Stops his attack when Vision offers a family bond
+R vq.forever@edith | Is freed from Vision's programming
+T vq.client>vq.forever | The final battle.
+E vq.credits | Ultron and Wanda's return | In the end scenes Ultron holds a device carrying Jocasta's mind; in Wundagore's ruins, Wanda pushes the rocks off herself.
+R vq.credits@ultron | Hides a device carrying Jocasta's consciousness
+R vq.credits@wanda | Pushes the rocks off herself in Wundagore's ruins, showing she's alive
+T mom.wundagore>vq.credits | Wanda was buried under the mountain.
+T vq.forever>vq.credits | A second chance for Ultron.
+E doomsday.setup | Threads leading to Doomsday | The film opens December 18, 2026; the releases that tie into Doctor Doom's multiversal threat connect here.
+R doomsday.setup@doom | Waits as the villain of Avengers: Doomsday
+T ffs.doom>doomsday.setup | Doom reached for Franklin.
+T ffs.crossing>doomsday.setup | The Fantastic Four are on the main line.
+T bnd.space>doomsday.setup | Spider-Man has gone to space.
+T vq.credits>doomsday.setup | Wanda is coming back.
+T quant.council>doomsday.setup | The threat of the Council of Kangs.
+T tbolts.new_avengers>doomsday.setup | The New Avengers have formed.
+E secretwars.setup | Secret Wars | Film scheduled for December 17, 2027.
+T doomsday.setup>secretwars.setup | The sequel to Doomsday.

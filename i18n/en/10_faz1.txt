@@ -1,0 +1,159 @@
+E cafa.tesseract | Schmidt seizes the Tesseract | HYDRA leader Johann Schmidt takes the Tesseract hidden in Tønsberg, Norway, and uses its energy to build weapons far ahead of their time.
+R cafa.tesseract@redskull | Finds the stone and ties it to HYDRA's weapons program
+R cafa.tesseract@zola | Turns the stone's energy into weapons
+E cafa.serum | Steve becomes a super soldier | Erskine picks the frail but brave Steve Rogers for the serum. Right after the procedure a HYDRA agent kills Erskine, and the formula is lost with him.
+R cafa.serum@steve | The only successful subject of the serum
+R cafa.serum@erskine | Is killed
+R cafa.serum@peggy | Backs Steve's selection as the program's officer
+R cafa.serum@howard | Runs the Vita-Ray machine that transforms Steve
+E cafa.rescue | Steve rescues the 107th | Used as a stage mascot, Steve disobeys orders and storms a HYDRA base to rescue the captured Bucky and his unit.
+R cafa.rescue@steve | Raids the base alone
+R cafa.rescue@bucky | Is rescued by Steve while on Zola's experiment table
+R cafa.rescue@redskull | Reveals his red face beneath the mask to Steve during the escape
+T cafa.serum>cafa.rescue | The serum gives Steve the strength for this raid.
+E cafa.bucky_fall | Bucky falls from the train | During the raid to capture Zola, Bucky falls into a ravine. He is believed dead; Zola's experiments actually keep him alive.
+R cafa.bucky_fall@bucky | Falls and is found by HYDRA
+R cafa.bucky_fall@steve | Can't catch Bucky as he falls from the train
+R cafa.bucky_fall@zola | Is captured on the train and forced to reveal HYDRA's secrets
+T cafa.rescue>cafa.bucky_fall | Bucky's earlier experiments let him survive the fall.
+E cafa.valkyrie | Steve puts the plane in the ice | Schmidt touches the Tesseract and vanishes; Steve brings the bomb-laden plane down in the Arctic and freezes. Howard Stark recovers the stone from the ocean.
+R cafa.valkyrie@steve | Crashes the bomber into the Arctic ice, sacrificing himself
+R cafa.valkyrie@redskull | Is flung to Vormir by the Tesseract
+R cafa.valkyrie@howard | Finds the Tesseract while searching the ocean for Steve
+R cafa.valkyrie@peggy | Has her last radio talk with Steve
+T cafa.tesseract>cafa.valkyrie | The Tesseract-powered plane targets the US.
+E cafa.wake | Steve wakes up 70 years later | Found in the ice, Steve wakes in a S.H.I.E.L.D. facility and learns the world moved on for seventy years without him.
+R cafa.wake@steve | Wakes up in a new century
+R cafa.wake@fury | Tells the waking Steve he slept for 70 years
+T cafa.valkyrie>cafa.wake | The plane in the ice is found.
+E im1.cave | Tony is captured in a cave | Attacked in Afghanistan with his own weapons, Tony is captured by the Ten Rings. With Yinsen he builds the arc reactor that stops the shrapnel in his chest, and the first armor.
+R im1.cave@tony | Is captured and builds the armor
+R im1.cave@yinsen | Puts a magnet in Tony's heart and sacrifices himself to cover the escape
+E im1.stark_ind | Stark Industries quits weapons | Back home, Tony announces the company will stop making weapons and develops the Mark II and Mark III armors.
+R im1.stark_ind@tony | Halts his company's weapons production in front of the press
+R im1.stark_ind@pepper | As his assistant, carries the weight of Tony's decision inside the company
+R im1.stark_ind@rhodey | Objects to Tony's decision on behalf of the military
+T im1.cave>im1.stark_ind | Seeing his own weapons in terrorists' hands changes Tony.
+E im1.obadiah | Obadiah's betrayal | It turns out Obadiah arranged Tony's kidnapping. He rips out the arc reactor to power the Iron Monger armor and is defeated.
+R im1.obadiah@obadiah | Dies
+R im1.obadiah@tony | Gets his reactor back and wins
+R im1.obadiah@pepper | Overloads the reactor to stop Obadiah
+R im1.obadiah@coulson | Provides backup on behalf of S.H.I.E.L.D.
+T im1.stark_ind>im1.obadiah | Quitting the arms business pushes Obadiah to act.
+E im1.reveal | "I am Iron Man" | Tony reveals his identity at a press conference. Fury, waiting at his home, mentions the Avengers Initiative.
+R im1.reveal@tony | Says "I am Iron Man" at a press conference
+R im1.reveal@fury | Appears at Tony's home and tells him about the Avengers Initiative
+T im1.obadiah>im1.reveal | After the fight, secrecy becomes impossible.
+E ih.origin | A gamma experiment creates the Hulk | During Ross's attempt to revive the super soldier program, Banner is exposed to gamma radiation and the Hulk emerges.
+R ih.origin@bruce | Is exposed to gamma rays and turns into the Hulk for the first time
+R ih.origin@ross | Runs the program meant to recreate the super soldier serum
+R ih.origin@betty | Is injured during the transformation in the lab
+T cafa.serum>ih.origin | The army's effort to recreate the lost serum is the backdrop of Banner's experiment.
+T ih.origin>shehulk.origin | Bruce's gamma-irradiated blood transforms Jennifer too.
+E ih.blonsky | Blonsky becomes the Abomination | Beaten by the Hulk, soldier Emil Blonsky takes the serum and then Banner's blood, turns into the Abomination and wrecks Harlem.
+R ih.blonsky@blonsky | Becomes the Abomination through serum and Banner's blood, and loses to the Hulk
+R ih.blonsky@bruce | Stops the Abomination wrecking Harlem
+R ih.blonsky@sterns | Gives Banner's blood to Blonsky
+R ih.blonsky@ross | Has Blonsky dosed with serum to capture the Hulk
+T ih.origin>ih.blonsky | Ross empowers Blonsky to catch the Hulk.
+E ih.sterns | Sterns begins to transform | Banner's blood drips into Sterns's open wound and his skull starts to grow.
+R ih.sterns@sterns | His skull starts growing after Banner's blood gets into his wound
+T ih.blonsky>ih.sterns | The blood reaches Sterns in the Harlem chaos.
+E ih.tony_ross | Tony talks to Ross | In a bar, Tony tells Ross a team is being put together.
+R ih.tony_ross@tony | Tells Ross in a bar that a team of superheroes is forming
+R ih.tony_ross@ross | Listens skeptically to Tony's talk of a team
+T ih.tony_ross>av1.assemble | The team Tony mentions to Ross assembles as the Avengers Initiative.
+E im2.vanko | Whiplash attacks in Monaco | Believing Howard shut out his father Anton, Ivan Vanko attacks Tony at the Monaco race with his own arc reactor.
+R im2.vanko@vanko | Attacks Tony at the Monaco race to avenge his father Anton
+R im2.vanko@tony | Survives Vanko's electric whips in his armor on the track
+R im2.vanko@hammer | Breaks Vanko out of prison to use against his rival Tony
+T im1.reveal>im2.vanko | Revealing his identity makes Tony a target.
+E im2.palladium | Palladium poisoning and a new element | The reactor is poisoning Tony. With a clue from a recording Howard left, Tony synthesizes a new element.
+R im2.palladium@tony | Survives reactor poisoning by synthesizing a new element
+R im2.palladium@fury | Brings Tony his father Howard's notes and films
+R im2.palladium@natasha | Watches Tony undercover as Natalie Rushman
+R im2.palladium@howard | Gives Tony the clue to the new element in his recording
+E im2.war_machine | Rhodey becomes War Machine | When a drunk Tony's party turns into a fight, Rhodey takes one of the armors to the military.
+R im2.war_machine@rhodey | Takes one of Tony's armors and hands it to the military
+R im2.war_machine@tony | Loses control in his armor, drunk at his birthday party
+T im2.palladium>im2.war_machine | Lethal poisoning sends Tony spiraling.
+E im2.expo | Stark Expo attack | Vanko hijacks Hammer's drones; Tony and Rhodey stop them together.
+R im2.expo@vanko | Dies
+R im2.expo@tony | Saves the Expo from the hijacked drone army
+R im2.expo@rhodey | Fights the drones beside Tony in the War Machine armor
+R im2.expo@hammer | Is arrested once his deal with Vanko comes out
+R im2.expo@natasha | Infiltrates Hammer's facility and frees Rhodey's armor from Vanko
+T im2.vanko>im2.expo | Hammer's escaped Vanko builds the drone army.
+T im2.war_machine>im2.expo | The War Machine armor is fitted with Hammer's weapons.
+T im2.expo>av1.assemble | After the Expo, Fury brings Tony into the initiative as a consultant.
+E thor1.coronation | Thor's coronation is interrupted | After Frost Giants sneak in, Thor defies orders, attacks Jotunheim and starts a war.
+R thor1.coronation@thor | Defies orders and breaks the peace by attacking Jotunheim
+R thor1.coronation@loki | Secretly lets the Frost Giants in
+R thor1.coronation@odin | Rescues his son on Jotunheim and stops the war
+E thor1.exile | Thor is banished to Earth | Odin strips Thor of his power and Mjölnir and banishes him to Earth. The hammer lands in New Mexico.
+R thor1.exile@thor | Is banished to Earth as a powerless mortal
+R thor1.exile@odin | Punishes Thor's arrogance by taking his power and hammer
+R thor1.exile@jane | Finds Thor after hitting him with her car in the desert
+R thor1.exile@selvig | Studies the sky anomaly with Jane
+R thor1.exile@darcy | Tases Thor at their first meeting
+T thor1.coronation>thor1.exile | The price of the Jotunheim attack.
+E thor1.loki_truth | Loki learns his origin | Loki learns he is Laufey's son, a Frost Giant; when Odin falls into the Odinsleep he takes the throne.
+R thor1.loki_truth@loki | Learns the truth and takes the throne
+R thor1.loki_truth@odin | Falls into the Odinsleep while arguing with Loki
+R thor1.loki_truth@frigga | Leaves the throne to Loki while Odin sleeps
+T thor1.coronation>thor1.loki_truth | Contact on Jotunheim reveals Loki's true nature.
+E thor1.destroyer | The Destroyer and Thor's worthiness | Loki sends the Destroyer to Earth. When Thor sacrifices himself to protect innocents he becomes worthy and calls the hammer back.
+R thor1.destroyer@thor | Becomes worthy of the hammer by sacrificing himself to protect the town
+R thor1.destroyer@loki | Sends the Destroyer armor to Earth to kill Thor
+R thor1.destroyer@coulson | Seals off the hammer's crash site for S.H.I.E.L.D.
+T thor1.exile>thor1.destroyer | Exile humbles Thor.
+T thor1.loki_truth>thor1.destroyer | Loki on the throne tries to destroy Thor.
+E thor1.bifrost | The Bifrost breaks, Loki falls | Thor breaks the Bifrost to stop Loki from destroying Jotunheim. Loki falls into the void, where Thanos will find him.
+R thor1.bifrost@thor | Breaks the bridge and is cut off from Jane
+R thor1.bifrost@loki | Falls from the bridge into the void as the Bifrost breaks
+R thor1.bifrost@odin | Wakes from the Odinsleep and catches his two falling sons
+T thor1.destroyer>thor1.bifrost | Thor's return ruins Loki's plan.
+E thor1.selvig | Fury shows Selvig the Tesseract | In the end scene Fury shows Selvig the Tesseract; an unseen Loki is in Selvig's mind.
+R thor1.selvig@selvig | Agrees to work on Fury's Tesseract project
+R thor1.selvig@fury | Shows Selvig the Tesseract S.H.I.E.L.D. keeps
+R thor1.selvig@loki | Has slipped unseen into Selvig's mind
+T thor1.bifrost>thor1.selvig | Loki survives the void and sets his sights on Earth.
+T cafa.valkyrie>thor1.selvig | The Tesseract Howard found is with S.H.I.E.L.D.
+E av1.loki_arrives | Loki arrives with the Scepter | Backed by Thanos, Loki comes through a Tesseract portal into a S.H.I.E.L.D. facility, steals the stone and takes over Clint's and Selvig's minds with the Scepter.
+R av1.loki_arrives@loki | Comes through the portal and steals the Tesseract from S.H.I.E.L.D.
+R av1.loki_arrives@thanos | Supplies the Scepter and the Chitauri
+R av1.loki_arrives@clint | His mind falls under Loki's control at the Scepter's touch
+R av1.loki_arrives@selvig | Mind-controlled with the Scepter, starts working on the portal
+R av1.loki_arrives@fury | Escapes the collapsing facility, losing the Tesseract
+R av1.loki_arrives@hill | Leads the evacuation of the collapsing facility
+T thor1.selvig>av1.loki_arrives | S.H.I.E.L.D.'s Tesseract tests open a door for Loki.
+E av1.assemble | Fury assembles the team | Fury gathers Natasha, Steve, Bruce and Tony. Loki is caught in Stuttgart; Thor comes to take his brother.
+R av1.assemble@fury | Activates the Avengers Initiative against Loki
+R av1.assemble@natasha | Brings in Bruce, hiding in Kolkata
+R av1.assemble@steve | Becomes the team's field leader
+R av1.assemble@tony | Joins the initiative with the file Coulson brings
+R av1.assemble@bruce | Comes to the helicarrier lab to find the Tesseract
+R av1.assemble@thor | Comes to take his brother Loki back to Asgard
+T im1.reveal>av1.assemble | The candidates for the Avengers Initiative are chosen.
+T cafa.wake>av1.assemble | Steve is now in the modern world.
+T av1.loki_arrives>av1.assemble | Loki's attack makes the initiative necessary.
+E av1.coulson | Coulson dies | Loki attacks the helicarrier, kills Coulson and escapes. Fury uses the death to unite the team.
+R av1.coulson@coulson | Is killed
+R av1.coulson@loki | Kills Coulson and escapes the helicarrier
+R av1.coulson@bruce | Loses control in the attack and turns into the Hulk
+R av1.coulson@natasha | Frees Clint from Loki's control with a blow to the head
+R av1.coulson@clint | Breaks free of Loki's mind control and rejoins the team
+T av1.assemble>av1.coulson | Loki lets himself be captured to split the team from within.
+E av1.nyc | Battle of New York | The Chitauri portal opens and the Avengers fight together for the first time. Tony carries a nuclear missile through the portal and sees Thanos's army; Natasha closes the portal with the Scepter.
+R av1.nyc@tony | Carries the nuclear missile through the portal into space
+R av1.nyc@steve | Directs the street-by-street fight and gives out assignments
+R av1.nyc@thor | Holds off the Chitauri wave with lightning
+R av1.nyc@bruce | Brings out the Hulk on purpose and controls him for the first time
+R av1.nyc@natasha | Closes the portal on Selvig's device with the Scepter
+R av1.nyc@clint | Picks off the Chitauri with arrows from the rooftops
+R av1.nyc@loki | Is beaten by the Hulk and surrenders to the Avengers
+T av1.coulson>av1.nyc | Coulson's death unites the team.
+E av1.after | The Tesseract to Asgard, the Scepter to S.H.I.E.L.D. | Thor takes Loki and the Tesseract to Asgard. The Scepter stays with S.H.I.E.L.D. and will pass to HYDRA inside it. Thanos is told of the failure.
+R av1.after@thor | Takes the stone and Loki away
+R av1.after@thanos | Learns that Loki was defeated
+T av1.nyc>av1.after | The stones are scattered after the battle.
